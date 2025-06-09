@@ -22,6 +22,7 @@ class Receiver(models.Model):
 
 class News(models.Model):
     id = models.IntegerField(primary_key=True)
+    admin_id = models.IntegerField()
     title = models.CharField()
     date = models.DateField()
     text = models.CharField()
@@ -35,6 +36,7 @@ class News(models.Model):
 
 class Event(models.Model):
     id = models.IntegerField(primary_key=True)
+    admin_id = models.IntegerField()
     title = models.CharField()
     date = models.DateField()
     text = models.CharField()
