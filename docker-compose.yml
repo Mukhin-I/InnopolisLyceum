@@ -32,3 +32,19 @@ services:
       - REDIS_ADDR=redis://redis:6379
     depends_on:
       - redis
+
+  db:
+    image: postgres:latest
+    container_name: postgres
+    environment:
+      POSTGRES_DB: innopolis_lyceum
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backups:/backups
+
+volumes:
+  postgres_data:
