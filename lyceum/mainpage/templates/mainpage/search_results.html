@@ -1,0 +1,36 @@
+{% extends "mainpage/base.html" %}
+{% load wagtailcore_tags %}
+
+{% block content %}
+<div class="container my-5">
+    <h1>Результаты поиска</h1>
+    
+    <form action="{% url 'mainpage:search' %}" method="get" class="mb-4">
+        <div class="input-group">
+            <input type="text" name="q" class="form-control" placeholder="Поиск..." value="{{ query }}">
+            <button type="submit" class="btn btn-primary">Найти</button>
+        </div>
+    </form>
+
+    {% if query %}
+        {% if results %}
+            <div class="search-results">
+                {% for result in results %}
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">
+                                <a href="{{ result.url }}">{{ result.title }}</a>
+                            </h5>
+                            {% if result.search_description %}
+                                <p class="card-text">{{ result.search_description }}</p>
+                            {% endif %}
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        {% else %}
+            <p>По вашему запросу ничего не найдено.</p>
+        {% endif %}
+    {% endif %}
+</div>
+{% endblock %} 

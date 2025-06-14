@@ -18,9 +18,26 @@ from django.contrib import admin
 from django.urls import path, include
 from mainpage import views
 from metrics.views import metrics_view
+from django.conf import settings
+from django.conf.urls.static import static
+
+from wagtail.admin import urls as wagtailadmin_urls
+from wagtail import urls as wagtail_urls
+from wagtail.documents import urls as wagtaildocs_urls
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
+    path('django-admin/', admin.site.urls),  # Django админка
+    path('admin/', include(wagtailadmin_urls)),  # Wagtail админка
+    path('documents/', include(wagtaildocs_urls)),  # Документы Wagtail
+    # Кастомные URLs приложений
     path('metrics', metrics_view, name='prometheus-metrics'),
-    path('', views.admins),
+    path('mainpage/', include('mainpage.urls')),  # URLs приложения mainpage
+    # path('', views.admins),
+
+    # Все остальные URL обрабатывает Wagtail
+    path('', include(wagtail_urls)),
 ]
+# Статические файлы в режиме разработки
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
+    urlpatterns += static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)

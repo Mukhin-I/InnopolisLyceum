@@ -39,12 +39,42 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'mainpage',
+
+    # Wagtail apps
+    'wagtail.contrib.forms',
+    'wagtail.contrib.redirects',
+    'wagtail.embeds',
+    'wagtail.sites',
+    'wagtail.users',
+    'wagtail.snippets',
+    'wagtail.documents',
+    'wagtail.images',
+    'wagtail.search',
+    'wagtail.admin',
+    "wagtail_modeladmin",
+    'wagtail',
+    'modelcluster',
+    'taggit',
     'django_extensions',
+
+    'mainpage',
 ]
+
+# Wagtail settings
+WAGTAIL_SITE_NAME = 'Лицей Иннополис'
+WAGTAILADMIN_BASE_URL = 'http://innolyceum.ddns.net'
+WAGTAILSEARCH_BACKENDS = {
+    'default': {
+        'BACKEND': 'wagtail.search.backends.database',
+    }
+}
+# Кеширование страниц Wagtail
+WAGTAIL_CACHE = True
+WAGTAIL_CACHE_TIMEOUT = 600  # 10 минут
 
 MIDDLEWARE = [
     'django_prometheus.middleware.PrometheusBeforeMiddleware',#before
+    'django.middleware.cache.UpdateCacheMiddleware',
     'lyceum.middleware.logging_middleware.RequestLoggingMiddleware',
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
@@ -53,6 +83,8 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'wagtail.contrib.redirects.middleware.RedirectMiddleware',
+    'django.middleware.cache.FetchFromCacheMiddleware',
     'django_prometheus.middleware.PrometheusAfterMiddleware',#after
 ]
 
@@ -100,6 +132,10 @@ CACHES = {
         }
     }
 }
+
+# Время кеширования страниц
+CACHE_MIDDLEWARE_SECONDS = 600  # 10 минут
+CACHE_MIDDLEWARE_KEY_PREFIX = 'lyceum'
 
 # Redis Session Storage
 SESSION_ENGINE = 'django.contrib.sessions.backends.cache'
@@ -185,3 +221,8 @@ LOGGING = {
 
 # Отключить стандартные Django логи
 # LOGGING['root'] = {'handlers': []}
+
+AUTHENTICATION_BACKENDS = [
+    'mainpage.auth_backend.AdminTableBackend',
+    'django.contrib.auth.backends.ModelBackend',
+]
