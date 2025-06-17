@@ -26,8 +26,18 @@ services:
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./backups:/backups
-      - ./init-db.sh:/docker-entrypoint-initdb.d/init-db.sh
-    command: ["postgres", "-c", "max_connections=1000"]
+
+  db-init:
+    image: postgres:17-alpine
+    container_name: db-init
+    depends_on:
+      - db
+    volumes:
+      - ./backups:/backups
+      - ./init-db.sh:/init-db.sh
+    environment:
+      PGPASSWORD: ${DB_PASSWORD}
+    command: ["sh", "/init-db.sh"]
 
   redis-exporter:
     image: oliver006/redis_exporter:latest
@@ -88,12 +98,15 @@ services:
     volumes:
       - ./backup-db.sh:/backup-db.sh
     depends_on:
-      - db
+      - db-init
       - redis
+    entrypoint: ["/bin/sh", "-c"]
     command: >
-      sh -c "python lyceum/manage.py runserver 0.0.0.0:8000 &
-             trap 'sh /backup-db.sh' SIGTERM;
-             wait"
+      "echo 'Starting Django server...' &&
+       python lyceum/manage.py runserver 0.0.0.0:8000 &
+       echo 'Server started, waiting for signals...' &&
+       trap 'echo \"Received SIGTERM, creating backup...\"; sh /backup-db.sh; exit 0' SIGTERM;
+       wait"
 
 volumes:
   postgres_data:
