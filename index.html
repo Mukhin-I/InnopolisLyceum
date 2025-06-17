@@ -19,15 +19,28 @@
       <ul class="list_header">
         <li class="has-submenu">
           <a class="main_link" href="">Главная</a>
-          <ul class="submenu">
-            <li><a href="#" class="menuopen_item">Подпункт 1.1</a></li>
-            <li><a href="#" class="menuopen_item">Подпункт 1.2</a></li>
-            <li><a href="#" class="menuopen_item">Подпункт 1.3</a></li>
-          </ul>
         </li>
-        <li class="has-submenu"><a class="main_link" href="">О лицее</a></li>
-        <li class="has-submenu"><a class="main_link" href="">Образование</a></li>
-        <li class="has-submenu"><a class="main_link" href="">Поступающим</a></li>
+        <li class="has-submenu">
+          <a class="main_link" href="">О лицее</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Общая информация</a></li>
+            <li><a href="#" class="menuopen_item">Педагогический состав</a></li>
+            <li><a href="#" class="menuopen_item">Достижения</a></li>
+          </ul></li>
+        <li class="has-submenu">
+          <a class="main_link" href="">Образование</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Образовательные программы</a></li>
+            <li><a href="#" class="menuopen_item">Распорядок дня</a></li>
+          </ul></li>
+        <li class="has-submenu">
+          <a class="main_link" href="">Поступающим</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Правила приема</a></li>
+            <li><a href="#" class="menuopen_item">Вступительные испытания</a></li>
+            <li><a href="#" class="menuopen_item">Курсы для подготовки</a></li>
+            <li><a href="#" class="menuopen_item">FAQ, контакты</a></li>
+          </ul></li>
         <li class="has-submenu"><a class="main_link" href="">Документы</a></li>
         <li class="has-submenu"><a class="main_link" href="">Новости</a></li>
         <li class="has-submenu"><a class="main_link" href="">Мероприятия</a></li>
@@ -49,7 +62,6 @@
 <div class="container2">
 <div class="container block_container2">
   <img src="images/circles_numbers.svg" alt="" class="circles_container2">
-   <img src="images/square_numbers.svg" alt="" class="square_container2">
   <div class="logo_container2">
   <img src="images/Logo_simple_2 (1) (2) 1.svg" alt="" width="330px" height="90px">
 </div>
@@ -70,6 +82,8 @@
 </div></div>
 <div class="container3">
 <div class="container block_container3">
+  <img class="greenfigure_container3" src="images/Vector 65.svg" alt="">
+  <img class="orangefigure_container3" src="images/Vector 68_new.svg" alt="">
     <section class="video-section">
   <div class="video-container" id="videoContainer">
     <video
@@ -80,18 +94,24 @@
       playsinline
     ></video>
     <div class="play-overlay" id="playOverlay">
-      ▶️
+      ▶
     </div>
   </div>
 </section>
-
+<div class="text_director">
+   <h3 class="title_director">Костанян Арман Артурович</h3>
+   <p class="paragraph_director">Директор лицея Иннополис</p></div>
+   <div class="divparagraph_text_afterdirector">
+    <img src="images/Frame 2609054.svg" alt class="quotes1">
+        <img src="images/Frame 2609054.svg" alt class="quotes2">
+    <p class="paragraph_text_afterdirector">Образование — это не просто знания, а свет, который мы зажигаем в каждом ученике.</p></div></div>
   </div>
 </div></div>
   <script>
 (function() {
   const header = document.querySelector('.header');
   header.style.position = 'relative';
-  header.style.height = '100vh';
+  header.style.height = '900px';
   header.style.overflow = 'hidden';
 
   const videoBg = document.createElement('div');
