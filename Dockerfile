@@ -3,6 +3,9 @@ FROM python:3.11-slim
 # Устанавливаем рабочую директорию
 WORKDIR /app
 
+# Устанавливаем клиент PostgreSQL
+RUN apt-get update && apt-get install -y postgresql-client && rm -rf /var/lib/apt/lists/*
+
 # Копируем зависимости и устанавливаем их
 COPY requirements.txt .
 RUN pip install --upgrade pip \

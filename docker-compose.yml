@@ -12,7 +12,7 @@ services:
       - .env
 
   db:
-    image: postgres:17-alpine
+    image: postgres:latest
     container_name: postgres
     restart: unless-stopped
     env_file:
@@ -26,18 +26,6 @@ services:
     volumes:
       - postgres_data:/var/lib/postgresql/data
       - ./backups:/backups
-
-  db-init:
-    image: postgres:17-alpine
-    container_name: db-init
-    depends_on:
-      - db
-    volumes:
-      - ./backups:/backups
-      - ./init-db.sh:/init-db.sh
-    environment:
-      PGPASSWORD: ${DB_PASSWORD}
-    command: ["sh", "/init-db.sh"]
 
   redis-exporter:
     image: oliver006/redis_exporter:latest
@@ -97,12 +85,16 @@ services:
       REDIS_PASSWORD: ${REDIS_PASSWORD}
     volumes:
       - ./backup-db.sh:/backup-db.sh
+      - ./init-db.sh:/init-db.sh
+      - ./backups:/backups
     depends_on:
-      - db-init
+      - db
       - redis
     entrypoint: ["/bin/sh", "-c"]
     command: >
-      "echo 'Starting Django server...' &&
+      "echo 'Initializing database...' &&
+       sh /init-db.sh &&
+       echo 'Starting Django server...' &&
        python lyceum/manage.py runserver 0.0.0.0:8000 &
        echo 'Server started, waiting for signals...' &&
        trap 'echo \"Received SIGTERM, creating backup...\"; sh /backup-db.sh; exit 0' SIGTERM;

@@ -1,22 +1,18 @@
 #!/bin/bash
 
-echo "=== Starting database backup script ==="
-echo "Current directory: $(pwd)"
-echo "Contents of /backups:"
-ls -la /backups
+echo "=== Starting database backup ==="
 
-# Создаем имя файла бэкапа с текущей датой и временем
-BACKUP_FILE="/backups/backup_$(date +%Y%m%d_%H%M%S).backup"
-echo "Will create backup file: $BACKUP_FILE"
+# Создаем имя файла с текущей датой и временем
+BACKUP_FILE="/backups/DbBackup_$(date +%Y%m%d_%H%M%S).sql"
 
-# Создаем бэкап
-echo "Creating backup..."
-pg_dump -h db -U postgres -Fc innopolis_lyceum > "$BACKUP_FILE"
-echo "Backup created successfully"
+echo "Creating SQL dump..."
+PGPASSWORD=$DB_PASSWORD pg_dump -h db -U $DB_USER $DB_NAME > "$BACKUP_FILE"
 
-# Удаляем старые бэкапы, оставляя только последние 5
-echo "Cleaning up old backups..."
-ls -t /backups/*.backup | tail -n +6 | xargs -r rm
-echo "Old backups cleaned up"
+if [ $? -eq 0 ]; then
+    echo "Backup completed successfully: $BACKUP_FILE"
+else
+    echo "Error creating backup"
+    exit 1
+fi
 
-echo "=== Backup completed ===" 
+echo "=== Database backup completed ===" 
