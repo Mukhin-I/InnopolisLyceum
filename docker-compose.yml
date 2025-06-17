@@ -25,6 +25,9 @@ services:
       - "5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
+      - ./backups:/backups
+      - ./init-db.sh:/docker-entrypoint-initdb.d/init-db.sh
+    command: ["postgres", "-c", "max_connections=1000"]
 
   redis-exporter:
     image: oliver006/redis_exporter:latest
@@ -82,9 +85,15 @@ services:
       DB_PORT: 5432
       REDIS_URL: ${REDIS_URL}
       REDIS_PASSWORD: ${REDIS_PASSWORD}
+    volumes:
+      - ./backup-db.sh:/backup-db.sh
     depends_on:
       - db
       - redis
+    command: >
+      sh -c "python lyceum/manage.py runserver 0.0.0.0:8000 &
+             trap 'sh /backup-db.sh' SIGTERM;
+             wait"
 
 volumes:
   postgres_data:

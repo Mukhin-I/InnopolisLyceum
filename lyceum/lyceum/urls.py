@@ -31,7 +31,7 @@ urlpatterns = [
     path('documents/', include(wagtaildocs_urls)),  # Документы Wagtail
     # Кастомные URLs приложений
     path('metrics', metrics_view, name='prometheus-metrics'),
-    path('mainpage/', include('mainpage.urls')),  # URLs приложения mainpage
+    path('', include('mainpage.urls')),  # URLs приложения mainpage
     # path('', views.admins),
 
     # Все остальные URL обрабатывает Wagtail

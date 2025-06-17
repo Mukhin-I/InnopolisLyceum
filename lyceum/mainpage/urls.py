@@ -9,7 +9,7 @@ urlpatterns = [
     path('admins/<int:admin_id>/', views.admin_detail, name='admin_detail'),
 
     # AJAX эндпоинты
-    path('ajax/news/', views.news_ajax_load, name='news_ajax'),
+    path('news/', views.news_ajax_load, name='news'),
 
     # Кастомный поиск
     path('search/', views.search_view, name='search'),
