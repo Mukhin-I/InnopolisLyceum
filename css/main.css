@@ -559,6 +559,11 @@ a {
     font-weight: 500;
     font-size: 13px;
     color: #0136B5;
+    transition: 0.4s ease;
+}
+
+.faq-more:hover {
+    padding-bottom: 5px;
 }
 
 .faq-cards-row {
@@ -569,6 +574,9 @@ a {
 
 .faq-popups {
     margin-top: 44px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
 }
 
 .faq-popup {
@@ -656,4 +664,52 @@ a {
     align-items: center;
     justify-content: space-between;
     padding-bottom: 8px;
+}
+
+.more-questions-banner {
+    background: url('../img/faqBannerBg.png') no-repeat center top / cover;
+    padding-top: 27px;
+    padding-bottom: 20px;
+    border-radius: 16px;
+    margin-top: 21px;
+    width: 686px;
+}
+
+.banner-title {
+    font-weight: 700;
+    font-size: 16px;
+    color: #fff;
+    text-align: center;
+}
+
+.banner-desc {
+    font-weight: 400;
+    font-size: 13px;
+    color: #fff;
+    width: 368px;
+    text-align: center;
+    margin: 17px auto 14px auto;
+}
+
+.banner-btn {
+    display: block;
+    width: 108px;
+    padding: 5px 22px;
+    border-radius: 4px;
+    background: #fff;
+    transition: 0.3s ease;
+    font-weight: 500;
+    font-size: 12px;
+    color: #0136B5;
+    margin: 0 auto;
+}
+
+.banner-btn:hover {
+    box-shadow: 0 10px 20px 0 rgba(255, 255, 255, 0.6);
+}
+
+.faq-section-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
