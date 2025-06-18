@@ -27,6 +27,7 @@
 
 html{
     scroll-behavior: smooth;
+      max-width: 1600px;
 }
 
 *{
@@ -44,6 +45,7 @@ h1, h2, h3, h4, h5, h6{
 body{
     font-style: normal;
     color: #1d1d1d;
+  
 }
 
 a {
@@ -149,6 +151,13 @@ a {
 }
 .hero_text span {
     color: #f0c000;
+}
+
+.sticker_educ{
+  transform: rotate(8deg);
+  position: absolute;
+  right: 25%;
+  bottom: 4%;
 }
 
 .hero_paragraph_first {
