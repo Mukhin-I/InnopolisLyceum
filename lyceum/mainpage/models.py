@@ -154,41 +154,21 @@ class NewsIndexPage(Page):
 
 # Главная страница
 class HomePage(Page):
-    hero_title = models.CharField(
-        "Заголовок героевого блока", max_length=255, blank=True,
-        default="Инновационный лицей будущего"
-    )
-    hero_subtitle = models.CharField(
-        "Подзаголовок героевого блока", max_length=255, blank=True,
-        default="Премиум образование"
-    )
-    hero_description = models.TextField(
-        "Описание героевого блока", blank=True,
-        default="Мы создаем образовательную экосистему, где традиции академического excellence сочетаются с передовыми педагогическими технологиями. Наш подход формирует не просто знания, а критическое мышление и способность к инновациям."
-    )
+    hero_title = models.CharField("Заголовок", max_length=255, default="Инновационный лицей будущего")
+    hero_subtitle = models.CharField("Подзаголовок", max_length=255, default="Премиум образование")
+    hero_description = models.TextField("Описание", default="Мы создаем образовательную экосистему, где традиции академического excellence сочетаются с передовыми педагогическими технологиями. Наш подход формирует не просто знания, а критическое мышление и способность к инновациям.")
     hero_image = models.ForeignKey(
-        'wagtailimages.Image',
-        null=True,
-        blank=True,
-        on_delete=models.SET_NULL,
-        related_name='+',
-        verbose_name="Главное изображение"
+        'wagtailimages.Image', null=True, blank=True, on_delete=models.SET_NULL, related_name='+'
     )
-    # Преимущества (статистика)
+
     advantages = StreamField([
         ('advantage', blocks.StructBlock([
-            ('icon', blocks.CharBlock(label="Иконка (fa-class)", required=False)),
+            ('icon', blocks.CharBlock(label="Иконка (fa-class)")),
             ('number', blocks.CharBlock(label="Число/текст")),
             ('desc', blocks.CharBlock(label="Описание")),
         ])),
-    ], blank=True, verbose_name="Преимущества",
-        default=[
-            {"type": "advantage", "value": {"icon": "fa-solid fa-trophy", "number": "10+", "desc": "Лет образовательного опыта"}},
-            {"type": "advantage", "value": {"icon": "fa-solid fa-graduation-cap", "number": "99%", "desc": "Поступаемость в ТОП-вузы"}},
-            {"type": "advantage", "value": {"icon": "fa-solid fa-chalkboard-teacher", "number": "10+", "desc": "Экспертов-преподавателей"}},
-        ]
-    )
-    # Секция мероприятий
+    ], blank=True, use_json_field=True, verbose_name="Преимущества")
+
     events = StreamField([
         ('event', blocks.StructBlock([
             ('image', ImageChooserBlock(label="Изображение")),
@@ -197,35 +177,16 @@ class HomePage(Page):
             ('desc', blocks.TextBlock(label="Описание")),
             ('time', blocks.CharBlock(label="Время")),
             ('location', blocks.CharBlock(label="Место")),
-            ('link', blocks.URLBlock(label="Ссылка на подробнее", required=False)),
+            ('link', blocks.URLBlock(label="Ссылка", required=False)),
         ])),
-    ], blank=True, verbose_name="Мероприятия",
-        default=[
-            {"type": "event", "value": {
-                "image": None, "date": "15 июня", "title": "Научная конференция 'Будущее науки'",
-                "desc": "Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.",
-                "time": "10:00 - 16:00", "location": "Актовый зал", "link": "#"
-            }},
-            {"type": "event", "value": {
-                "image": None, "date": "20 июня", "title": "День открытых дверей",
-                "desc": "Приглашаем всех желающих познакомиться с лицеем, преподавателями и программами обучения.",
-                "time": "12:00 - 15:00", "location": "Главный корпус", "link": "#"
-            }}
-        ]
-    )
-    # Секция FAQ
+    ], blank=True, use_json_field=True, verbose_name="Мероприятия")
+
     faq = StreamField([
         ('faq_item', blocks.StructBlock([
             ('question', blocks.CharBlock(label="Вопрос")),
             ('answer', blocks.TextBlock(label="Ответ")),
         ])),
-    ], blank=True, verbose_name="FAQ",
-        default=[
-            {"type": "faq_item", "value": {"question": "Как поступить в лицей?", "answer": "Для поступления необходимо успешно пройти вступительные испытания и соответствовать требованиям выбранной программы."}},
-            {"type": "faq_item", "value": {"question": "Какие есть варианты оплаты?", "answer": "Мы предлагаем гибкие условия оплаты: единовременная оплата со скидкой, рассрочка. Также доступны различные стипендии и гранты."}},
-            {"type": "faq_item", "value": {"question": "Есть ли общежитие?", "answer": "Да, лицей предоставляет комфортабельные общежития для иногородних обучающихся. Стоимость проживания - от 1500 руб./мес."}},
-        ]
-    )
+    ], blank=True, use_json_field=True, verbose_name="FAQ")
 
     content_panels = Page.content_panels + [
         FieldPanel('hero_title'),
@@ -237,33 +198,6 @@ class HomePage(Page):
         FieldPanel('faq'),
     ]
 
-    def get_context(self, request):
-        context = super().get_context(request)
-
-        # Добавляем активные объявления
-        announcements = cache.get('active_announcements')
-        if announcements is None:
-            announcements = Announcement.objects.filter(is_active=True)[:3]
-            cache.set('active_announcements', announcements, 300)  # 5 минут
-        context['announcements'] = announcements
-
-        # Добавляем последние новости
-        latest_news = cache.get('latest_news')
-        if latest_news is None:
-            try:
-                news_index = NewsIndexPage.objects.live().first()
-                if news_index:
-                    latest_news = news_index.get_children().live().order_by('-first_published_at')[:3]
-                else:
-                    latest_news = []
-            except:
-                latest_news = []
-            cache.set('latest_news', latest_news, 600)  # 10 минут
-        context['latest_news'] = latest_news
-
-        return context
-
-    # Ограничиваем количество главных страниц
     max_count = 1
 
     class Meta:

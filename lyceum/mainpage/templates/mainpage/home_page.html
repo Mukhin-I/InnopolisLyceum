@@ -1,3 +1,4 @@
+{% load static wagtailimages_tags %}
 <!doctype html>
 <html lang="ru">
 <head>
@@ -5,14 +6,13 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <link rel="icon" type="image/x-icon" href="img/x-icon.png">
+    <link rel="icon" type="image/x-icon" href="{% static 'mainpage/img/x-icon.png' %}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="stylesheet" href="css/main.css">
-    <script src="index.js" defer></script>
-    <title>Главная</title>
+    <link rel="stylesheet" href="{% static 'mainpage/css/main.css' %}">
+    <title>{{ page.hero_title }}</title>
 </head>
 <body>
     <div class="header">
@@ -63,6 +63,10 @@
     Образование <span>нового</span> уровня для <span>будущих</span> лидеров
   </h1>
   <p class="hero_paragraph_second">Где академические знания сочетаются с инновациями, а ученики становятся творцами своего будущего. Присоединяйтесь к сообществу лицеистов!</p>
+  {% if page.hero_image %}
+    {% image page.hero_image original as hero_img %}
+    <img src="{{ hero_img.url }}" alt="Hero" style="max-width: 400px;">
+  {% endif %}
   </div>
 </div>
 </div>
@@ -70,46 +74,38 @@
     <section class="about-block" id="about-block">
         <div class="container">
             <div class="premium-tag">
-                <p>Премиум образование</p>
+                <p>{{ page.hero_subtitle }}</p>
             </div>
             <div class="offer-wrapper">
                 <div class="offer">
                     <div class="title">
-                        <h1 class="offer-title">Инновационный лицей будущего</h1>
+                        <h1 class="offer-title">{{ page.hero_title }}</h1>
                         <div class="underscore"></div>
                     </div>
-                    <p class="offer-text">Мы создаем образовательную экосистему, где традиции академического excellence сочетаются с передовыми педагогическими технологиями. Наш подход формирует не просто знания, а критическое мышление и способность к инновациям.</p>
+                    <p class="offer-text">{{ page.hero_description }}</p>
                     <div class="offer-stats">
+                        {% for block in page.advantages %}
                         <div class="stat-box">
                             <div class="numbers">
-                                <img src="img/trophy.svg" alt="trophy">
-                                <h2>10+</h2>
+                                {% if block.value.icon %}
+                                    <i class="{{ block.value.icon }}"></i>
+                                {% elif block.value.icon_img %}
+                                    <img src="{% static 'mainpage/img/' %}{{ block.value.icon_img }}" alt="icon">
+                                {% endif %}
+                                <h2>{{ block.value.number }}</h2>
                             </div>
-                            <p class="stat-desc">Лет образовательного опыта</p>
+                            <p class="stat-desc">{{ block.value.desc }}</p>
                         </div>
-                        <div class="stat-box">
-                            <div class="numbers">
-                                <img src="img/academyCap.svg" alt="academy cap">
-                                <h2>99%</h2>
-                            </div>
-                            <p class="stat-desc">Поступаемость в ТОП-вузы</p>
-                        </div>
-                        <div class="stat-box">
-                            <div class="numbers">
-                                <img src="img/teacher.svg" alt="teacher">
-                                <h2>10+</h2>
-                            </div>
-                            <p class="stat-desc">Экспертов-преподавателей</p>
-                        </div>
+                        {% endfor %}
                     </div>
-                    <a href="about.html" class="want-learn">Хочу учиться <i class="fas fa-arrow-right"></i></a>
+                    <a href="#" class="want-learn">Хочу учиться <i class="fas fa-arrow-right"></i></a>
                 </div>
                 <div class="photo-collage">
-                    <img src="img/offer-main.png" alt="" class="photo-item">
-                    <img src="img/offer3.png" alt="" style="position: absolute; top: 26px; left: 900px" class="photo-item">
-                    <img src="img/offer5.png" alt="" class="photo-item" style="position: absolute; top: 235px; left: 555px;">
-                    <img src="img/offer2.png" alt="" style="position: absolute; top: 215px; left: 700px;" class="photo-item">
-                    <img src="img/offer4.png" alt="" class="photo-item" style="position: absolute; top: 360px; left: 570px">
+                    <img src="{% static 'mainpage/img/offer-main.png' %}" alt="" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer3.png' %}" alt="" style="position: absolute; top: 125px;" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer5.png' %}" alt="" class="photo-item" style="position: absolute; top: 349px; left: 780px;">
+                    <img src="{% static 'mainpage/img/offer2.png' %}" alt="" style="position: absolute; top: 326px; left: 950px;" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer4.png' %}" alt="" class="photo-item" style="position: absolute; top: 417px; left: 834px">
                 </div>
             </div>
             <div class="stats-section">
@@ -183,86 +179,35 @@
     <p class="text_paragraph_container2">олимпиад</p></div>
   </div>
 </div></div>
-    <section class="coming-events">
-        <div class="container">
-            <h1>Ближайшие мероприятия</h1>
-            <div class="title-underscore"></div>
-            <p class="event-offer-text">Участвуйте в жизни лицея и развивайтесь вместе с нами</p>
-            <div class="event-cards-row">
-                <div class="event-card">
-                    <img src="img/cardBack.png" alt="" class="event-image">
-                    <div class="event-card-content">
-                        <div class="event-date">
-                            <p>15 июня</p>
-                        </div>
-                        <h2 class="event-title">Научная конференция "Будущее науки"</h2>
-                        <p class="event-desc">Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.</p>
-                        <div class="event-meta">
-                            <div class="event-time">
-                                <i class="fa-solid fa-clock"></i>
-                                <p>10:00 - 16:00</p>
-                            </div>
-                            <div class="event-location">
-                                <i class="fa-solid fa-location-dot"></i>
-                                <p>Актовый зал</p>
-                            </div>
-                        </div>
-                        <a href="eventpage.html" class="event-more">Подробнее <i class="fas fa-arrow-right"></i></a>
-                    </div>
+    <section class="advantages">
+        <h2>Преимущества</h2>
+        <div class="advantages-list">
+            {% for block in page.advantages %}
+                <div class="advantage">
+                    <i class="{{ block.value.icon }}"></i>
+                    <span>{{ block.value.number }}</span>
+                    <p>{{ block.value.desc }}</p>
                 </div>
-                <div class="event-card">
-                    <img src="img/cardBack.png" alt="" class="event-image">
-                    <div class="event-card-content">
-                        <div class="event-date">
-                            <p>15 июня</p>
-                        </div>
-                        <h2 class="event-title">Научная конференция "Будущее науки"</h2>
-                        <p class="event-desc">Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.</p>
-                        <div class="event-meta">
-                            <div class="event-time">
-                                <i class="fa-solid fa-clock"></i>
-                                <p>10:00 - 16:00</p>
-                            </div>
-                            <div class="event-location">
-                                <i class="fa-solid fa-location-dot"></i>
-                                <p>Актовый зал</p>
-                            </div>
-                        </div>
-                        <a href="eventpage.html" class="event-more">Подробнее <i class="fas fa-arrow-right"></i></a>
-                    </div>
+            {% endfor %}
+        </div>
+    </section>
+    <section class="events">
+        <h2>Ближайшие мероприятия</h2>
+        <div class="events-list">
+            {% for block in page.events %}
+                <div class="event">
+                    {% if block.value.image %}
+                        {% image block.value.image original as event_img %}
+                        <img src="{{ event_img.url }}" alt="Event" style="max-width: 200px;">
+                    {% endif %}
+                    <h3>{{ block.value.title }}</h3>
+                    <p><b>{{ block.value.date }}</b> | {{ block.value.time }} | {{ block.value.location }}</p>
+                    <p>{{ block.value.desc }}</p>
+                    {% if block.value.link %}
+                        <a href="{{ block.value.link }}">Подробнее</a>
+                    {% endif %}
                 </div>
-                <div class="event-card">
-                    <img src="img/cardBack.png" alt="" class="event-image">
-                    <div class="event-card-content">
-                        <div class="event-date">
-                            <p>15 июня</p>
-                        </div>
-                        <h2 class="event-title">Научная конференция "Будущее науки"</h2>
-                        <p class="event-desc">Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.</p>
-                        <div class="event-meta">
-                            <div class="event-time">
-                                <i class="fa-solid fa-clock"></i>
-                                <p>10:00 - 16:00</p>
-                            </div>
-                            <div class="event-location">
-                                <i class="fa-solid fa-location-dot"></i>
-                                <p>Актовый зал</p>
-                            </div>
-                        </div>
-                        <a href="eventpage.html" class="event-more">Подробнее <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-            </div>
-            <div class="telegram-cta">
-                <div class="telegram-text-wrapper">
-                    <img src="img/telegramIcon.svg" alt="telegram">
-                    <div class="telegram-text">
-                        <h2>Больше мероприятий в нашем Telegram</h2>
-                        <p>Будьте в курсе всех событий лицея - подпишитесь на наш канал</p>
-                    </div>
-                </div>
-                <a href="https://t.me/innolyceum">Подписаться <i class="fa-solid fa-angle-right"></i></a>
-            </div>
+            {% endfor %}
         </div>
     </section>
     <section class="video-section">
@@ -330,97 +275,14 @@
 </div>
 
     <section class="faq">
-        <div class="container">
-            <h1 class="faq-sec-title">Вопросы и <span>ответы</span></h1>
-            <div class="faq-section-wrapper">
-                <div class="faq-side">
-                    <div class="faq-cards-row">
-                        <div class="faq-card">
-                            <div class="faq-text">
-                                <div class="faq-icon" style="background: #E91E63;"><i class="fa-solid fa-question"></i></div>
-                                <h3 class="faq-title">Как поступить в лицей?</h3>
-                                <p class="faq-desc">Для поступления необходимо успешно пройти вступительные испытания и соответствовать требованиям выбранной программы.</p>
-                            </div>
-                            <a href="#"><p class="faq-more">Подробнее →</p></a>
-                        </div>
-                        <div class="faq-card">
-                            <div class="faq-text">
-                                <div class="faq-icon" style="background: #FBC600;"><i class="fa-solid fa-ruble-sign"></i></div>
-                                <h3 class="faq-title">Какие есть варианты оплаты?</h3>
-                                <p class="faq-desc">Мы предлагаем гибкие условия оплаты: единовременная оплата со скидкой, рассрочка. Также доступны различные стипендии и гранты.</p>
-                            </div>
-                            <a href="#"><p class="faq-more">Подробнее →</p></a>
-                        </div>
-                        <div class="faq-card">
-                            <div class="faq-text">
-                                <div class="faq-icon" style="background: #5CA241;"><i class="fa-solid fa-house"></i></div>
-                                <h3 class="faq-title">Есть ли общежитие?</h3>
-                                <p class="faq-desc">Да, лицей предоставляет комфортабельные общежития для иногородних обучающихся. Стоимость проживания - от 1500 руб./мес.</p>
-                            </div>
-                            <a href="#"><p class="faq-more">Подробнее →</p></a>
-                        </div>
-                    </div>
-                    <div class="faq-popups">
-                        <div class="faq-popup">
-                            <div class="popup-top">
-                                <div class="popup-meta">
-                                    <div class="popup-icon">
-                                        <i class="fa-solid fa-question"></i>
-                                    </div>
-                                    <h3 class="popup-title">Как поступить в лицей?</h3>
-                                </div>
-                                <label  for="toggle1" class="extend-popup">
-                                    <img src="img/plus.svg" alt="">
-                                </label>
-                            </div>
-                            <input type="checkbox" id="toggle1" class="popup-toggle" hidden>  <!-- Чекбокс -->
-                            <div class="popup-answer">
-                                <p>Для поступления в лицей нужно подать заявление, пройти тестирование и собеседование.</p>
-                            </div>
-                        </div>
-                        <div class="faq-popup">
-                            <div class="popup-top">
-                                <div class="popup-meta">
-                                    <div class="popup-icon">
-                                        <i class="fa-solid fa-question"></i>
-                                    </div>
-                                    <h3 class="popup-title">Как поступить в лицей?</h3>
-                                </div>
-                                <label  for="toggle2" class="extend-popup">
-                                    <img src="img/plus.svg" alt="">
-                                </label>
-                            </div>
-                            <input type="checkbox" id="toggle2" class="popup-toggle" hidden>  <!-- Чекбокс -->
-                            <div class="popup-answer">
-                                <p>Для поступления в лицей нужно подать заявление, пройти тестирование и собеседование.</p>
-                            </div>
-                        </div>
-                        <div class="faq-popup">
-                            <div class="popup-top">
-                                <div class="popup-meta">
-                                    <div class="popup-icon">
-                                        <i class="fa-solid fa-question"></i>
-                                    </div>
-                                    <h3 class="popup-title">Как поступить в лицей?</h3>
-                                </div>
-                                <label  for="toggle3" class="extend-popup">
-                                    <img src="img/plus.svg" alt="">
-                                </label>
-                            </div>
-                            <input type="checkbox" id="toggle3" class="popup-toggle" hidden>  <!-- Чекбокс -->
-                            <div class="popup-answer">
-                                <p>Для поступления в лицей нужно подать заявление, пройти тестирование и собеседование.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="more-questions-banner">
-                        <h3 class="banner-title">Остались вопросы?</h3>
-                        <p class="banner-desc">Наша команда с радостью ответит на любые ваши вопросы - свяжитесь с нами удобным способом</p>
-                        <a href="#" class="banner-btn">Связаться</a>
-                    </div>
+        <h2>FAQ</h2>
+        <div class="faq-list">
+            {% for block in page.faq %}
+                <div class="faq-item">
+                    <strong>{{ block.value.question }}</strong>
+                    <p>{{ block.value.answer }}</p>
                 </div>
-                <img src="img/faq-illustration.png" alt="">
-            </div>
+            {% endfor %}
         </div>
     </section>
     <section class="contacts">
@@ -597,8 +459,13 @@
             <p class="contacts-info-text">По всем вопросам Вы можете обратиться в <span>приемную директора</span> по телефону <a href="tel:+79271234567">+7 (927) 555 35-35</a> или написав на почту <a href="mailto:director@mail.ru">director@mail.ru</a></p>
         </div>
     </section>
-    <script src="index.js"></script>
-      <script>
+    <script>
+        // Можно добавить свой JS-код здесь или в static/mainpage/js/main.js
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Главная страница загружена!');
+        });
+    </script>
+    <script>
 (function() {
   const header = document.querySelector('.header');
   header.style.position = 'relative';
