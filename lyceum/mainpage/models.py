@@ -154,44 +154,87 @@ class NewsIndexPage(Page):
 
 # Главная страница
 class HomePage(Page):
-    # Героевая секция
-    hero_title = models.CharField("Заголовок героевой секции", max_length=200, blank=True)
-    hero_subtitle = RichTextField("Подзаголовок", blank=True)
+    hero_title = models.CharField(
+        "Заголовок героевого блока", max_length=255, blank=True,
+        default="Инновационный лицей будущего"
+    )
+    hero_subtitle = models.CharField(
+        "Подзаголовок героевого блока", max_length=255, blank=True,
+        default="Премиум образование"
+    )
+    hero_description = models.TextField(
+        "Описание героевого блока", blank=True,
+        default="Мы создаем образовательную экосистему, где традиции академического excellence сочетаются с передовыми педагогическими технологиями. Наш подход формирует не просто знания, а критическое мышление и способность к инновациям."
+    )
     hero_image = models.ForeignKey(
         'wagtailimages.Image',
         null=True,
         blank=True,
         on_delete=models.SET_NULL,
         related_name='+',
-        verbose_name="Изображение героевой секции"
+        verbose_name="Главное изображение"
+    )
+    # Преимущества (статистика)
+    advantages = StreamField([
+        ('advantage', blocks.StructBlock([
+            ('icon', blocks.CharBlock(label="Иконка (fa-class)", required=False)),
+            ('number', blocks.CharBlock(label="Число/текст")),
+            ('desc', blocks.CharBlock(label="Описание")),
+        ])),
+    ], blank=True, verbose_name="Преимущества",
+        default=[
+            {"type": "advantage", "value": {"icon": "fa-solid fa-trophy", "number": "10+", "desc": "Лет образовательного опыта"}},
+            {"type": "advantage", "value": {"icon": "fa-solid fa-graduation-cap", "number": "99%", "desc": "Поступаемость в ТОП-вузы"}},
+            {"type": "advantage", "value": {"icon": "fa-solid fa-chalkboard-teacher", "number": "10+", "desc": "Экспертов-преподавателей"}},
+        ]
+    )
+    # Секция мероприятий
+    events = StreamField([
+        ('event', blocks.StructBlock([
+            ('image', ImageChooserBlock(label="Изображение")),
+            ('date', blocks.CharBlock(label="Дата")),
+            ('title', blocks.CharBlock(label="Заголовок")),
+            ('desc', blocks.TextBlock(label="Описание")),
+            ('time', blocks.CharBlock(label="Время")),
+            ('location', blocks.CharBlock(label="Место")),
+            ('link', blocks.URLBlock(label="Ссылка на подробнее", required=False)),
+        ])),
+    ], blank=True, verbose_name="Мероприятия",
+        default=[
+            {"type": "event", "value": {
+                "image": None, "date": "15 июня", "title": "Научная конференция 'Будущее науки'",
+                "desc": "Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.",
+                "time": "10:00 - 16:00", "location": "Актовый зал", "link": "#"
+            }},
+            {"type": "event", "value": {
+                "image": None, "date": "20 июня", "title": "День открытых дверей",
+                "desc": "Приглашаем всех желающих познакомиться с лицеем, преподавателями и программами обучения.",
+                "time": "12:00 - 15:00", "location": "Главный корпус", "link": "#"
+            }}
+        ]
+    )
+    # Секция FAQ
+    faq = StreamField([
+        ('faq_item', blocks.StructBlock([
+            ('question', blocks.CharBlock(label="Вопрос")),
+            ('answer', blocks.TextBlock(label="Ответ")),
+        ])),
+    ], blank=True, verbose_name="FAQ",
+        default=[
+            {"type": "faq_item", "value": {"question": "Как поступить в лицей?", "answer": "Для поступления необходимо успешно пройти вступительные испытания и соответствовать требованиям выбранной программы."}},
+            {"type": "faq_item", "value": {"question": "Какие есть варианты оплаты?", "answer": "Мы предлагаем гибкие условия оплаты: единовременная оплата со скидкой, рассрочка. Также доступны различные стипендии и гранты."}},
+            {"type": "faq_item", "value": {"question": "Есть ли общежитие?", "answer": "Да, лицей предоставляет комфортабельные общежития для иногородних обучающихся. Стоимость проживания - от 1500 руб./мес."}},
+        ]
     )
 
-    # Основной контент
-    body = StreamField([
-        ('heading', blocks.CharBlock(label="Заголовок", form_classname="title")),
-        ('paragraph', blocks.RichTextBlock(label="Абзац")),
-        ('image', ImageChooserBlock(label="Изображение")),
-        ('two_columns', blocks.StructBlock([
-            ('left_column', blocks.RichTextBlock(label="Левая колонка")),
-            ('right_column', blocks.RichTextBlock(label="Правая колонка")),
-        ], label="Две колонки")),
-        ('call_to_action', blocks.StructBlock([
-            ('title', blocks.CharBlock(label="Заголовок")),
-            ('text', blocks.RichTextBlock(label="Текст")),
-            ('button_text', blocks.CharBlock(label="Текст кнопки")),
-            ('button_link', blocks.URLBlock(label="Ссылка кнопки", required=False)),
-        ], label="Призыв к действию")),
-    ], blank=True, verbose_name="Основной контент")
-
-    # Настройки отображения в админке
     content_panels = Page.content_panels + [
-        MultiFieldPanel([
-            FieldPanel('hero_title'),
-            FieldPanel('hero_subtitle'),
-            FieldPanel('hero_image'),
-        ], heading="Героевая секция", classname="collapsible"),
-
-        FieldPanel('body'),
+        FieldPanel('hero_title'),
+        FieldPanel('hero_subtitle'),
+        FieldPanel('hero_description'),
+        FieldPanel('hero_image'),
+        FieldPanel('advantages'),
+        FieldPanel('events'),
+        FieldPanel('faq'),
     ]
 
     def get_context(self, request):
@@ -225,3 +268,7 @@ class HomePage(Page):
 
     class Meta:
         verbose_name = "Главная страница"
+
+
+class TestModel(models.Model):
+    name = models.CharField(max_length=100)

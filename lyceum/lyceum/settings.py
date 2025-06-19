@@ -59,6 +59,7 @@ INSTALLED_APPS = [
     'django_extensions',
 
     'mainpage',
+    'testapp.apps.TestappConfig',
 ]
 
 # Wagtail settings
