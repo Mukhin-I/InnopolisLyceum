@@ -1502,3 +1502,112 @@ a {
     color: #00A2DC;
     font-weight: 500;
 }
+
+.roadmap{
+   position: relative;
+   min-height: 1800px;
+}
+
+.container1{
+    max-width: 1143px;
+    min-height: 900px;
+    margin: 0 auto;
+}
+
+.picture_1{
+  position: absolute;
+  bottom: 20%;
+  right: -30px;
+}
+
+.picture_2{
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.picture_3{
+  position: absolute;
+  bottom: 90px;
+  left: 0;
+}
+
+.steps_enrollment_text{
+  font-size: 60px;
+  text-align: center;
+  padding-top: 63px;
+}
+
+.info_text{
+  font-size: 30px;
+  text-align: center;
+  color: #0136B5;
+  display: inline-block;
+  max-width: 296px;
+  padding-bottom: 10px;
+}
+
+.date_text{
+  font-size: 30px;
+  display: inline-block;
+  text-align: center;
+}
+
+.table1 {
+  top: 12%;
+  right:4%;
+}
+
+.table5 {
+  bottom: 9%;
+  right:10%;
+}
+
+.table3 {
+  top: 48.5%;
+  right:12%;
+}
+
+
+.table4 {
+  bottom: 26.5%;
+  left:12%;
+}
+
+.table2 {
+  top: 31%;
+  left:10%;
+}
+
+
+.table{
+  position: absolute;
+  border-radius: 25px;
+  border: 1.5px solid #0136B5;
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.circles_roadmap{
+ position: absolute;
+ left: 47%;
+ top: 15%;
+}
+
+.button_enrollment{
+  font-family: 'Montserrat', sans-serif;
+  background-color: #0136B5;
+  color: white;
+  border-radius: 25px;
+  font-size: 30px;
+  text-align: center;
+  padding: 27px 31px;
+  cursor: pointer;
+  position: absolute;
+ bottom: 0;
+ left: 37%;
+ margin-bottom: 30px;
+}
