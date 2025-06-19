@@ -713,3 +713,433 @@ a {
     align-items: center;
     justify-content: space-between;
 }
+
+.contacts {
+    background: url('../img/contactsBg.png') no-repeat center top / cover;
+    padding-top: 60px;
+    padding-bottom: 90px;
+}
+
+.contacts-sec-title {
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 27px;
+    color: #000;
+}
+
+.contacts-sec-underscore {
+    background: #00A2DC;
+    width: 65px;
+    height: 3px;
+    margin-top: 15px;
+    border-radius: 500px;
+}
+
+.contacts-subhead {
+    margin-top: 24px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 27px;
+    color: #000;
+    width: 509px;
+}
+
+.map {
+    width: 588px;
+    height: 450px;
+    position: relative;
+}
+
+.map-window img {
+    border-radius: 27px 27px 0 0;
+}
+
+.map-legend {
+    z-index: 2;
+    width: 100%;
+    background: rgba(248, 250, 252, 1);
+    border-radius: 0 0 27px 27px;
+    padding: 10px 28px 11px 19px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.map-icon {
+    width: 45px;
+    height: 45px;
+    padding: 10px;
+    border-radius: 11px;
+    background: #fff;
+}
+
+.map-address {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 27px;
+    color: #000;
+}
+
+.address {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contacts-content-wrapper {
+    margin-top: 62px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.open-route {
+    width: 138px;
+    padding: 4px 18px;
+    background: #00A2DC;
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.4s ease;
+}
+
+.open-route:hover {
+    box-shadow: 0 10px 20px 0 rgba(0, 162, 220, 0.5);
+}
+
+.open-route i {
+    width: 20px;
+    height: 20px;
+    color: #fff;
+}
+
+.open-route p {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 27px;
+    color: #fff;
+}
+
+.contacts-left {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.educ-dept-wrap {
+    width: 588px;
+    background: #F8FAFC;
+    border-radius: 23px;
+    padding: 21px 103px 39px 24px;
+}
+
+.educ-icon {
+    background: #5CA241;
+    border-radius: 500px;
+    width: 49px;
+    height: 49px;
+    padding: 12px 11px;
+}
+
+.educ-title {
+    font-weight: 700;
+    font-size: 16px;
+    color: #000;
+}
+
+.educ-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.educ-staff-wrap {
+    width: 270px;
+    padding: 0 83px 20px 8px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.09);
+    margin-top: 17px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.staff-avatar {
+    width: 33px;
+    height: 33px;
+    border-radius: 500px;
+}
+
+.staff-avatar img {
+    width: 33px;
+    height: 33px;
+    border-radius: 500px;
+}
+
+.staff-position {
+    font-weight: 400;
+    font-size: 10px;
+    color: rgba(0, 0, 0, 0.55);
+}
+
+.staff-name {
+    font-weight: 500;
+    font-size: 14px;
+    color: #000;
+}
+
+.staff-creds {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.educ-meta-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.educ-meta-content a {
+    font-weight: 500;
+    font-size: 13px;
+    color: #000;
+    transition: 0.4s ease;
+}
+
+.educ-meta-content a:hover {
+    color: #5CA241;
+}
+
+.educ-meta-content i {
+    color: #5CA241;
+    width: 20px;
+    height: 20px;
+}
+
+.educ-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.contact-document-wrap {
+    width: 146px;
+    background: #fff;
+    border-radius: 6px;
+    padding: 8px 6px 6px 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-doc-icon {
+    display: block;
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    padding: 5px 4px 4px 5px;
+    transition: 0.4s ease;
+}
+
+.icon-green {
+    background: #5CA241;
+}
+
+.icon-yellow {
+    background: #FBC600;
+}
+
+.icon-yellow:hover {
+    box-shadow: 0 2px 12.9px 0 rgba(251, 198, 0, 0.8);
+}
+
+.icon-green:hover {
+    box-shadow: 0 2px 12.9px 0 rgba(92, 162, 65, 0.8);
+}
+
+.contacts-doc-desc h4 {
+    font-weight: 500;
+    font-size: 11px;
+    color: #000;
+}
+
+.contacts-doc-desc a {
+    font-weight: 400;
+    font-size: 10px;
+    color: rgba(0, 0, 0, 0.58);
+    transition: 0.4s ease;
+}
+
+.contacts-doc-desc a:hover {
+    color: #00A2DC;
+}
+
+.contacts-doc-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.educ-documents {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.educ-meta-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 8px;
+}
+
+.contact-right-wrap {
+    background: #F8FAFC;
+    border-radius: 13px;
+    width: 392px;
+    padding: 21px 24px 24px 24px;
+}
+.enroll-icon {
+    background: #FBC600;
+}
+
+.enroll-staff-wrap {
+    width: 344px;
+    margin-top: 21px;
+}
+
+.enroll-meta-content i {
+    color: #FBC600;
+}
+
+.enroll-meta-content a:hover {
+    color: #FBC600;
+}
+
+.enroll-meta-content {
+    padding-left: 8px;
+}
+
+.enroll-meta {
+    margin-top: 21px;
+}
+
+.working-hours-wrap {
+    margin-top: 15px;
+    padding-left: 8px;
+}
+
+.working-hours-wrap i {
+    color: #FBC600;
+    width: 20px;
+    height: 20px;
+}
+
+.working-hours-content h3 {
+    font-weight: 700;
+    font-size: 13px;
+    color: #000;
+}
+
+.schedule {
+    width: 205px;
+    background: #fff;
+    border-radius: 11px;
+    padding: 10px 71px 9px 12px;
+}
+
+.weekdays p {
+    font-weight: 500;
+    font-size: 13px;
+    color: #000;
+}
+
+.weekdays {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hours p {
+    font-weight: 400;
+    font-size: 11px;
+    color: rgba(0, 0, 0, 0.56);
+}
+
+.hours {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.schedule {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+}
+
+.working-hours-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.career-icon {
+    background: #E91E63;
+}
+
+.career-meta-content i {
+    color: #E91E63;
+}
+
+.career-meta-content a:hover {
+    color: #E91E63;
+}
+
+.enroll-documents {
+    flex-direction: row;
+    align-items: center;
+    gap: 31px;
+    margin-top: 21px;
+}
+
+.icon-red {
+    background: #E91E63;
+}
+
+.icon-red:hover {
+    box-shadow: 0 2px 12.9px 0 rgba(233, 30, 99, 0.8);
+}
+
+.icon-blue {
+    background: #00A2DC;
+}
+
+.icon-blue:hover {
+    box-shadow: 0 2px 12.9px 0 rgba(0, 162, 220, 0.8);
+}
+
+.contacts-right {
+    display: flex;
+    flex-direction: column;
+    gap: 66px;
+}
+
+.contacts-info-text {
+    font-weight: 400;
+    font-size: 14px;
+    color: #000;
+    margin-top: 48px;
+}
+
+.contacts-info-text a {
+    color: #00A2DC;
+    font-weight: 500;
+}
+
+.contacts-info-text span {
+    color: #00A2DC;
+    font-weight: 500;
+}
