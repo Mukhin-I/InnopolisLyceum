@@ -14,6 +14,109 @@
     <title>Главная</title>
 </head>
 <body>
+    <div class="header">
+  <div class="container">
+  <div class="contacts_header">
+     <a class="contacts_header_links" href="tel:+71234567890">+7 (123) 456 78 90</a>
+     <a class="contacts_header_links" href="mailto:lyceum@mail.ru">lyceum@mail.ru</a>
+  </div>
+ <div class="content">
+      <a class="image_logo" href=""><img src="images/Logo_white.png" alt="" width="196px" height="74px"></a>
+     <nav class="navigation_header">
+      <ul class="list_header">
+        <li class="has-submenu">
+          <a class="main_link" href="">Главная</a>
+        </li>
+        <li class="has-submenu">
+          <a class="main_link" href="">О лицее</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Общая информация</a></li>
+            <li><a href="#" class="menuopen_item">Педагогический состав</a></li>
+            <li><a href="#" class="menuopen_item">Достижения</a></li>
+          </ul></li>
+        <li class="has-submenu">
+          <a class="main_link" href="">Образование</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Образовательные программы</a></li>
+            <li><a href="#" class="menuopen_item">Распорядок дня</a></li>
+          </ul></li>
+        <li class="has-submenu">
+          <a class="main_link" href="">Поступающим</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Правила приема</a></li>
+            <li><a href="#" class="menuopen_item">Вступительные испытания</a></li>
+            <li><a href="#" class="menuopen_item">Курсы для подготовки</a></li>
+            <li><a href="#" class="menuopen_item">FAQ, контакты</a></li>
+          </ul></li>
+        <li class="has-submenu"><a class="main_link" href="">Документы</a></li>
+        <li class="has-submenu"><a class="main_link" href="">Новости</a></li>
+        <li class="has-submenu"><a class="main_link" href="">Мероприятия</a></li>
+      </ul>
+      <a href="#"><img class="images_lic" src="images/user (2) 1.svg" alt="" width="30px" height="25px"></a>
+     </nav>
+  </div>
+  <div class="content_inside_header">
+ <div class="hero_text">
+  <p class="hero_paragraph_first">Гордость, знания, успех</p>
+  <h1>
+    Образование <span>нового</span> уровня для <span>будущих</span> лидеров
+  </h1>
+  <p class="hero_paragraph_second">Где академические знания сочетаются с инновациями, а ученики становятся творцами своего будущего. Присоединяйтесь к сообществу лицеистов!</p>
+  </div>
+</div>
+</div>
+</div>
+<div class="container2">
+<div class="container block_container2">
+  <img src="images/circles_numbers.svg" alt="" class="circles_container2">
+  <div class="logo_container2">
+  <img src="images/Logo_simple_2 (1) (2) 1.svg" alt="" width="330px" height="90px">
+</div>
+  <div class="text_container2">
+    <div class="text_oneblock">
+    <span class="text_span_container2">165</span>
+    <p class="text_paragraph_container2">учеников</p></div>
+    <div class="text_oneblock">
+    <span class="text_span_container2">240</span>
+    <p class="text_paragraph_container2">учителей</p></div>
+    <div class="text_oneblock">
+    <span class="text_span_container2">42</span>
+    <p class="text_paragraph_container2">100-бальных результата</p></div>
+    <div class="text_oneblock">
+    <span class="text_span_container2">36</span>
+    <p class="text_paragraph_container2">олимпиад</p></div>
+  </div>
+</div></div>
+<div class="container3">
+<div class="container block_container3">
+  <img class="greenfigure_container3" src="images/Vector 65.svg" alt="">
+  <img class="orangefigure_container3" src="images/Vector 68_new.svg" alt="">
+    <section class="video-section">
+  <div class="video-container" id="videoContainer">
+    <video
+      id="heroVideo"
+      src="video/innopolis.mp4"
+      muted
+      loop
+      playsinline
+    ></video>
+    <div class="play-overlay" id="playOverlay">
+      ▶
+    </div>
+  </div>
+</section>
+<div class="text_director">
+   <h3 class="title_director">Костанян Арман Артурович</h3>
+   <p class="paragraph_director">Директор лицея Иннополис</p></div>
+   <div class="divparagraph_text_afterdirector">
+    <img src="images/Frame 2609054.svg" alt class="quotes1">
+        <img src="images/Frame 2609054.svg" alt class="quotes2">
+    <p class="paragraph_text_afterdirector">Образование — это не просто знания, а свет, который мы зажигаем в каждом ученике.</p>
+    <img class="sticker_educ" src="images/brand_style-01.png" alt="" width="240px" height="85px">
+</div>
+  </div>
+  </div>
+</div></div>
     <section class="about-block">
         <div class="container">
             <div class="premium-tag">
@@ -458,5 +561,63 @@
             <p class="contacts-info-text">По всем вопросам Вы можете обратиться в <span>приемную директора</span> по телефону <a href="tel:+79271234567">+7 (927) 555 35-35</a> или написав на почту <a href="mailto:director@mail.ru">director@mail.ru</a></p>
         </div>
     </section>
+      <script>
+(function() {
+  const header = document.querySelector('.header');
+  header.style.position = 'relative';
+  header.style.height = '900px';
+  header.style.overflow = 'hidden';
+
+  const videoBg = document.createElement('div');
+  Object.assign(videoBg.style, {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    width: '100%',
+    height: '100%',
+    overflow: 'hidden',
+    zIndex: '0'
+  });
+
+  const video = document.createElement('video');
+  video.src = 'video/innopolis.mp4';
+  video.muted = true;
+  video.autoplay = true;
+  video.playsInline = true;
+  Object.assign(video.style, {
+    position: 'absolute',
+    top: '50%',
+    left: '50%',
+    minWidth: '100%',
+    minHeight: '100%',
+    transform: 'translate(-50%, -50%)',
+    objectFit: 'cover'
+  });
+
+  const darkOverlay = document.createElement('div');
+  Object.assign(darkOverlay.style, {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    width: '100%',
+    height: '100%',
+    backgroundColor: 'rgba(0, 0, 0, 0.35)',
+    zIndex: '1'
+  });
+
+  video.addEventListener('ended', () => {
+    video.currentTime = 0;
+    video.play();
+  });
+
+  videoBg.appendChild(video);
+  header.prepend(videoBg);
+  header.prepend(darkOverlay);
+
+  video.play().catch(() => {
+    console.warn('Автовоспроизведение не сработало.');
+  });
+})();
+</script>
 </body>
 </html>
