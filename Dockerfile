@@ -14,6 +14,8 @@ RUN pip install --upgrade pip \
 # Копируем весь код
 COPY . .
 
+RUN python lyceum/manage.py collectstatic --noinput
+
 # Запускаем dev‑сервер или gunicorn
 CMD ["python", "lyceum/manage.py", "runserver", "0.0.0.0:8000"]
 # или для продакшена:

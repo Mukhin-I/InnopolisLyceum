@@ -27,6 +27,7 @@ from wagtail.documents import urls as wagtaildocs_urls
 
 urlpatterns = [
     path('django-admin/', admin.site.urls),  # Django админка
+    path('inno/', views.mainpage),
     path('admin/', include(wagtailadmin_urls)),  # Wagtail админка
     path('documents/', include(wagtaildocs_urls)),  # Документы Wagtail
     # Кастомные URLs приложений

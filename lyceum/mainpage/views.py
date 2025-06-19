@@ -81,3 +81,6 @@ def search_view(request):
         'query': query,
         'results': results,
     })
+
+def mainpage(request):
+    return render(request, 'index.html')
