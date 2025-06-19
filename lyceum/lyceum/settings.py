@@ -12,6 +12,7 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 
 from pathlib import Path
 from decouple import config
+from os import getenv
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -21,10 +22,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = config('SECRET_KEY', default='django-insecure-change-me')
+SECRET_KEY = config("DJANGO_SECRET_KEY")
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = config('DEBUG', default=True, cast=bool)
+DEBUG = config("DEBUG", default=False, cast=bool)
 
 ALLOWED_HOSTS = config('ALLOWED_HOSTS', default='localhost,127.0.0.1', cast=lambda v: [s.strip() for s in v.split(',')])
 
@@ -39,12 +40,42 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'mainpage',
+
+    # Wagtail apps
+    'wagtail.contrib.forms',
+    'wagtail.contrib.redirects',
+    'wagtail.embeds',
+    'wagtail.sites',
+    'wagtail.users',
+    'wagtail.snippets',
+    'wagtail.documents',
+    'wagtail.images',
+    'wagtail.search',
+    'wagtail.admin',
+    "wagtail_modeladmin",
+    'wagtail',
+    'modelcluster',
+    'taggit',
     'django_extensions',
+
+    'mainpage',
 ]
+
+# Wagtail settings
+WAGTAIL_SITE_NAME = 'Лицей Иннополис'
+WAGTAILADMIN_BASE_URL = 'http://innolyceum.ddns.net'
+WAGTAILSEARCH_BACKENDS = {
+    'default': {
+        'BACKEND': 'wagtail.search.backends.database',
+    }
+}
+# Кеширование страниц Wagtail
+WAGTAIL_CACHE = True
+WAGTAIL_CACHE_TIMEOUT = 600  # 10 минут
 
 MIDDLEWARE = [
     'django_prometheus.middleware.PrometheusBeforeMiddleware',#before
+    'django.middleware.cache.UpdateCacheMiddleware',
     'lyceum.middleware.logging_middleware.RequestLoggingMiddleware',
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
@@ -53,6 +84,8 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'wagtail.contrib.redirects.middleware.RedirectMiddleware',
+    'django.middleware.cache.FetchFromCacheMiddleware',
     'django_prometheus.middleware.PrometheusAfterMiddleware',#after
 ]
 
@@ -79,27 +112,35 @@ WSGI_APPLICATION = 'lyceum.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
+# Настройки базы данных
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': config('DB_NAME', default='innolyceum'),
-        'USER': config('DB_USER', default='postgres'),
-        'PASSWORD': config('DB_PASSWORD', default='password'),
-        'HOST': config('DB_HOST', default='localhost'),
-        'PORT': config('DB_PORT', default='5432'),
+        'NAME': config("DB_NAME"),
+        'USER': config("DB_USER"),
+        'PASSWORD': config("DB_PASSWORD"),
+        'HOST': config("DB_HOST", default="127.0.0.1"),
+        'PORT': config("DB_PORT", default="5432"),
     }
 }
 
 # Redis Cache
 CACHES = {
-    'default': {
-        'BACKEND': 'django_redis.cache.RedisCache',
-        'LOCATION': config('REDIS_URL', default='redis://127.0.0.1:6379/1'),
-        'OPTIONS': {
-            'CLIENT_CLASS': 'django_redis.client.DefaultClient',
-        }
+    "default": {
+        "BACKEND": "django_redis.cache.RedisCache",
+        # хост – имя сервиса, порт – стандартный
+        "LOCATION": "redis://redis:6379/1",
+        "OPTIONS": {
+            "CLIENT_CLASS": "django_redis.client.DefaultClient",
+            # пароль берём из .env
+            "PASSWORD": config("REDIS_PASSWORD"),
+        },
     }
 }
+
+# Время кеширования страниц
+CACHE_MIDDLEWARE_SECONDS = 600  # 10 минут
+CACHE_MIDDLEWARE_KEY_PREFIX = 'lyceum'
 
 # Redis Session Storage
 SESSION_ENGINE = 'django.contrib.sessions.backends.cache'
@@ -185,3 +226,8 @@ LOGGING = {
 
 # Отключить стандартные Django логи
 # LOGGING['root'] = {'handlers': []}
+
+AUTHENTICATION_BACKENDS = [
+    'mainpage.auth_backend.AdminTableBackend',
+    'django.contrib.auth.backends.ModelBackend',
+]

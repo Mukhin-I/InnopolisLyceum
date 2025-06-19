@@ -1,0 +1,37 @@
+{% extends "mainpage/base.html" %}
+{% load wagtailcore_tags wagtailimages_tags %}
+
+{% block content %}
+<div class="container my-5">
+    <article class="news-detail">
+        <h1 class="mb-4">{{ page.title }}</h1>
+        
+        <div class="meta text-muted mb-4">
+            <span class="date">{{ page.publication_date|date:"d.m.Y" }}</span>
+            {% if page.author %}
+            <span class="author ms-3">Автор: {{ page.author }}</span>
+            {% endif %}
+        </div>
+
+        <div class="intro mb-4">
+            {{ page.intro|richtext }}
+        </div>
+
+        <div class="body">
+            {% for block in page.body %}
+                {% if block.block_type == 'paragraph' %}
+                    <div class="mb-4">{{ block.value|richtext }}</div>
+                {% elif block.block_type == 'image' %}
+                    <div class="text-center mb-4">
+                        {% image block.value max-800x600 class="img-fluid" %}
+                    </div>
+                {% elif block.block_type == 'quote' %}
+                    <blockquote class="blockquote mb-4">
+                        {{ block.value }}
+                    </blockquote>
+                {% endif %}
+            {% endfor %}
+        </div>
+    </article>
+</div>
+{% endblock %} 
