@@ -154,50 +154,6 @@ class NewsIndexPage(Page):
 
 # Главная страница
 class HomePage(Page):
-    hero_title = models.CharField("Заголовок", max_length=255, default="Инновационный лицей будущего")
-    hero_subtitle = models.CharField("Подзаголовок", max_length=255, default="Премиум образование")
-    hero_description = models.TextField("Описание", default="Мы создаем образовательную экосистему, где традиции академического excellence сочетаются с передовыми педагогическими технологиями. Наш подход формирует не просто знания, а критическое мышление и способность к инновациям.")
-    hero_image = models.ForeignKey(
-        'wagtailimages.Image', null=True, blank=True, on_delete=models.SET_NULL, related_name='+'
-    )
-
-    advantages = StreamField([
-        ('advantage', blocks.StructBlock([
-            ('icon', blocks.CharBlock(label="Иконка (fa-class)")),
-            ('number', blocks.CharBlock(label="Число/текст")),
-            ('desc', blocks.CharBlock(label="Описание")),
-        ])),
-    ], blank=True, use_json_field=True, verbose_name="Преимущества")
-
-    events = StreamField([
-        ('event', blocks.StructBlock([
-            ('image', ImageChooserBlock(label="Изображение")),
-            ('date', blocks.CharBlock(label="Дата")),
-            ('title', blocks.CharBlock(label="Заголовок")),
-            ('desc', blocks.TextBlock(label="Описание")),
-            ('time', blocks.CharBlock(label="Время")),
-            ('location', blocks.CharBlock(label="Место")),
-            ('link', blocks.URLBlock(label="Ссылка", required=False)),
-        ])),
-    ], blank=True, use_json_field=True, verbose_name="Мероприятия")
-
-    faq = StreamField([
-        ('faq_item', blocks.StructBlock([
-            ('question', blocks.CharBlock(label="Вопрос")),
-            ('answer', blocks.TextBlock(label="Ответ")),
-        ])),
-    ], blank=True, use_json_field=True, verbose_name="FAQ")
-
-    content_panels = Page.content_panels + [
-        FieldPanel('hero_title'),
-        FieldPanel('hero_subtitle'),
-        FieldPanel('hero_description'),
-        FieldPanel('hero_image'),
-        FieldPanel('advantages'),
-        FieldPanel('events'),
-        FieldPanel('faq'),
-    ]
-
     max_count = 1
 
     class Meta:
