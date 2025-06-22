@@ -1581,6 +1581,11 @@ color: #FBC600;
   border: 1.5px solid #0136B5;
   border-radius: 25px;
   text-align: center;
+  transition: 0.6 ease; 
+}
+
+.roadmap__content:hover {             
+    box-shadow: 0 10px 20px 0 rgba(1, 54, 181, 0.1);
 }
 
 .roadmap__content p{
