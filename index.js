@@ -120,3 +120,23 @@ document.addEventListener('DOMContentLoaded', () => {
   io.observe(section);
 });
 
+
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  const items = document.querySelectorAll('.roadmap__item');
+  const options = { threshold: 0.5 }; 
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      const idx = Array.from(items).indexOf(el);
+      el.style.setProperty('--delay', `${idx * 0.2}s`);
+      el.classList.add('visible');
+      obs.unobserve(el);
+    });
+  }, options);
+
+  items.forEach(item => observer.observe(item));
+});
