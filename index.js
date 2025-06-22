@@ -1,3 +1,60 @@
+(function() {
+  const header = document.querySelector('.header');
+  header.style.position = 'relative';
+  header.style.height = '900px';
+  header.style.overflow = 'hidden';
+
+  const videoBg = document.createElement('div');
+  Object.assign(videoBg.style, {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    width: '100%',
+    height: '100%',
+    overflow: 'hidden',
+    zIndex: '0'
+  });
+
+  const video = document.createElement('video');
+  video.src = 'video/video.mp4';
+  video.muted = true;
+  video.autoplay = true;
+  video.playsInline = true;
+  Object.assign(video.style, {
+    position: 'absolute',
+    top: '50%',
+    left: '50%',
+    minWidth: '100%',
+    minHeight: '100%',
+    transform: 'translate(-50%, -50%)',
+    objectFit: 'cover'
+  });
+
+  const darkOverlay = document.createElement('div');
+  Object.assign(darkOverlay.style, {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    width: '100%',
+    height: '100%',
+    backgroundColor: 'rgba(0, 0, 0, 0.35)',
+    zIndex: '1'
+  });
+
+  video.addEventListener('ended', () => {
+    video.currentTime = 0;
+    video.play();
+  });
+
+  videoBg.appendChild(video);
+  header.prepend(videoBg);
+  header.prepend(darkOverlay);
+
+  video.play().catch(() => {
+    console.warn('Автовоспроизведение не сработало.');
+  });
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('.has-submenu').forEach(item => {
     const submenu = item.querySelector('.submenu');
@@ -27,3 +84,39 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+  const counters = document.querySelectorAll('.text_span_numbers');
+  const duration = 2000; 
+
+  function startAllCounters() {
+    counters.forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      let count = 0;
+      const stepTime = Math.max(Math.floor(duration / target), 10);
+
+      function update() {
+        count += 1;
+        counter.textContent = count;
+        if (count < target) {
+          setTimeout(update, stepTime);
+        }
+      }
+
+      update();
+    });
+  }
+
+  const section = document.querySelector('.numbers_section');
+  const io = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        startAllCounters();
+        obs.disconnect(); 
+      }
+    });
+  }, { threshold: 0.5 });
+
+  io.observe(section);
+});
+

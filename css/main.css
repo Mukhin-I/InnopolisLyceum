@@ -14,6 +14,10 @@ h1, h2, h3, h4, h5, h6{
     padding: 0;
 }
 
+html, body {
+  overflow-x: hidden;
+}
+
 body{
     font-family: 'Montserrat', sans-serif;
     font-style: normal;
@@ -129,12 +133,14 @@ a {
 .hero_text_title {
     font-size: 48px;
     text-align: left;
+    font-weight: 700;
     padding-bottom: 24px;
     max-width: 865px;
 }
 
 .hero_text span {
     color: #f0c000;
+    font-weight: 700;
 }
 
 .sticker_educ{
@@ -149,12 +155,14 @@ a {
     font-size: 15px;
     margin-bottom: 11px;
     z-index: 2;
+    font-weight: 400;
 }
 
 .hero_paragraph_second {
     text-align: left;
     font-size: 22px;
     max-width: 865px;
+    font-weight: 400;
 }
 
 .header {
@@ -171,6 +179,10 @@ a {
     color: white;
 }
 
+.numbers_section{
+    background: url('../img/numbers_background.svg') no-repeat center top / cover;
+}
+
 .text_numbers{
     color: white;
     display: flex;
@@ -178,13 +190,23 @@ a {
     margin-bottom: 250px;
 }
 
+
 .text_span_numbers{
     font-size: 96px;
-    padding-bottom: 30px;
+   display: inline-block;
+   margin-bottom: 30px;
+    font-weight: 600;
+    width: 3.1ch;
 }
 
 .text_oneblock{
     text-align: center;
+     transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.text_oneblock:hover{
+color: #FBC600;      
+  transform: scale(1.1);
 }
 
 .logo_numbers{
@@ -193,33 +215,16 @@ a {
 
 .text_paragraph_numbers{
     font-size: 30px;
+    font-weight: 400;
 }
 
 .numbers_section{
-    background-color: #0136B5;
     padding: 80px 0;
     position: relative;
     height: 600px;
     overflow: hidden;
 }
 
-.circles_numbers{
-    position: absolute;
-    display: inline-block;
-    z-index:1;
-    top: 0;
-    right:-170px;
-    width: 411px;
-    height: 494px;
-}
-
-/* .square_numbers{
-  position: absolute;
-  bottom: -100px;
-  left: -180px;
-  width: 500px;
-  height: 400px;
-} */
 
 .block_numbers{
     display: flex;
@@ -274,26 +279,10 @@ a {
     margin: 0;
     padding-bottom: 0px;
 }
-.block_director_video{
-    background-color: #fff;
-    margin-bottom: 70px;
-}
 .director_video{
-    position: relative;
+    background: url('../img/video_background.svg') no-repeat center top / cover;
 }
 
-.orangefigure_director_video{
-    position: absolute;
-    left:-50px;
-    bottom:-50px;
-}
-
-
-.greenfigure_director_video{
-    position: absolute;
-    right: 0;
-    bottom:0px;
-}
 
 .video-section {
     display: flex;
@@ -305,10 +294,10 @@ a {
 .video-container {
     position: relative;
     width: 100%;
-    max-width: 1143px;
+    max-height: 530px;
     aspect-ratio: 16/9;
     overflow: hidden;
-    border-radius: 20px;
+    border-radius: 30px;
     box-shadow: 0 20px 40px rgba(0,0,0,0.15);
     cursor: pointer;
 }
@@ -335,48 +324,44 @@ a {
     opacity: 0;
 }
 
-
 .title_director{
     color: #0136B5;
     font-size: 24px;
-    margin-left: 25px;
+    margin-left: 26px;
 }
 
 .paragraph_director{
-    color: #000000;
+    color: gray;
     font-size: 14px;
+    font-weight: 400;
     margin-left: 25px;
-    margin-bottom: 35px;
 }
 .text_director{
     border-left: 3px solid #0136B5;
+    height: 66px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.divparagraph_text_afterdirector {
+  padding: 18px 40px;
+  margin-top: 18px;
+  margin-bottom: 56px;
+  background-image:
+    url('../img/one_quote.svg'),
+    url('../img/one_quote.svg');
+  background-repeat: no-repeat, no-repeat;
+  background-position: top left, bottom right;
+  background-size: 39px 36px, 39px 36px;
+  max-width: 500px;
 }
 .paragraph_text_afterdirector{
     color: #000000;
     font-size: 20px;
-    max-width: 470px;
-    margin-left: 26px;
-    margin-bottom: 70px;
-    position: relative;
-    padding-top: 30px;
-    padding-left: 15px;
-}
+    font-weight: 500;
+} 
 
-.quotes{
-    position: absolute;
-    top: 100%;
-    left: 470px;
-}
-
-.quotes1{
-    position: absolute;
-    top: 100%;
-    left: 470px;
-}
-
-.quotes2{
-    position: absolute;
-}
 
 /*------------------------------------------------------------------------------------------*/
 
@@ -582,6 +567,7 @@ a {
     width: fit-content;
     transition: 0.6s ease;
 }
+
 
 .stat-block:hover {
     box-shadow: 0 10px 20px 0 rgba(1, 54, 181, 0.1);
@@ -1488,7 +1474,7 @@ a {
     margin-top: 48px;
 }
 
-.contacts-info-text a {
+.contacts-info-text a{
     color: #00A2DC;
     font-weight: 500;
 }
@@ -1499,13 +1485,13 @@ a {
 }
 
 .roadmap{
+  background: url('../img/road_map_background.svg') no-repeat center top / cover;
    position: relative;
    min-height: 1800px;
 }
 
 .block_roadmap{
     max-width: 1143px;
-    min-height: 900px;
     margin: 0 auto;
 }
 
