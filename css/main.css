@@ -69,44 +69,35 @@ a {
 }
 
 .content {
-    position: relative;
-    z-index: 1;
-    color: white;
     display: flex;
-    flex-direction: row;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    max-width: 1143px;
 }
 
-.images_lic{
-    margin-left: 40px;
-}
 
 .list_header {
     display: flex;
-    flex-direction: row;
     list-style-type: none;
     font-size: 45px;
     gap: 15px;
     align-items: center;
     justify-content: center;
-    margin-left: 40px;
 }
 
 .navigation_header {
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-direction: row;
-    font-weight: 700;
-    gap: 20px;
+    font-weight: 700; 
 }
-
+.menuopen_item:hover{
+    font-weight: 700;
+}
 .contacts_header {
     display: flex;
-    flex-direction: row;
     justify-content: end;
-    margin-top: 54px;
+    margin: 54px auto 0;  
 }
 
 .main_link {
@@ -116,7 +107,8 @@ a {
     font-size: 14px;
 }
 
-.main_link:hover {
+.main_link:hover,
+.has-submenu:hover > .main_link {
     color: #FBC600;
     text-decoration: 2px underline;
     text-underline-offset: 5px;
@@ -134,17 +126,13 @@ a {
     width: 865px;
 }
 
-.hero_text h1 {
+.hero_text_title {
     font-size: 48px;
     text-align: left;
     padding-bottom: 24px;
+    max-width: 865px;
 }
 
-.has-submenu{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
 .hero_text span {
     color: #f0c000;
 }
@@ -166,7 +154,7 @@ a {
 .hero_paragraph_second {
     text-align: left;
     font-size: 22px;
-    width: 865px;
+    max-width: 865px;
 }
 
 .header {
@@ -183,14 +171,14 @@ a {
     color: white;
 }
 
-.text_container2{
+.text_numbers{
     color: white;
     display: flex;
     gap: 132px;
     margin-bottom: 250px;
 }
 
-.text_span_container2{
+.text_span_numbers{
     font-size: 96px;
     padding-bottom: 30px;
 }
@@ -199,15 +187,15 @@ a {
     text-align: center;
 }
 
-.logo_container2{
+.logo_numbers{
     margin-bottom: 78px;
 }
 
-.text_paragraph_container2{
+.text_paragraph_numbers{
     font-size: 30px;
 }
 
-.container2{
+.numbers_section{
     background-color: #0136B5;
     padding: 80px 0;
     position: relative;
@@ -215,7 +203,7 @@ a {
     overflow: hidden;
 }
 
-.circles_container2{
+.circles_numbers{
     position: absolute;
     display: inline-block;
     z-index:1;
@@ -225,7 +213,7 @@ a {
     height: 494px;
 }
 
-/* .square_container2{
+/* .square_numbers{
   position: absolute;
   bottom: -100px;
   left: -180px;
@@ -233,24 +221,32 @@ a {
   height: 400px;
 } */
 
-.block_container2{
+.block_numbers{
     display: flex;
     flex-direction: column;
     align-items: center;
 }
+
+.has-submenu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+     padding-bottom: 10px; 
+}
+
 .submenu {
     display: none;
     position: absolute;
     top: 100%;
-    left: 1px;
+    left: 50%;              
+    transform: translateX(-50%); 
     margin: 0;
     list-style: none;
     background: #fff;
-    border: 1px solid #ddd;
-    max-width: 200px;
     z-index: 10;
-    border-radius: 16px;
-    padding: 15px 25px;
+    border-radius: 6px;
+    padding: 9.5px 8.5px;
 }
 
 
@@ -261,38 +257,39 @@ a {
 .menuopen_item{
     color: black;
     font-size: 14px;
+    font-weight: 400;
     position: relative;
-    max-width: 120px;
-}
-
-.submenu a.menuopen_item {
+    max-width: 146px;
+    padding-bottom: 15px;      
+    margin-bottom: 15px;  
     text-decoration: none;
-    display: inline-block;      /* чтобы ширину можно было задать */
-    width: 120px;               /* вот это — длина линии для всех */
-    text-align: left;         /* центрируем текст внутри */
-    padding-bottom: 25px;        /* отступ над линией, по желанию */
+    display: block;      
+    width: 146px;              
+    text-align: left;       
     border-bottom: 1px solid black;
 }
 
 .submenu li:last-child > a.menuopen_item {
     border-bottom: none;
+    margin: 0;
+    padding-bottom: 0px;
 }
-.block_container3{
+.block_director_video{
     background-color: #fff;
     margin-bottom: 70px;
 }
-.container3{
+.director_video{
     position: relative;
 }
 
-.orangefigure_container3{
+.orangefigure_director_video{
     position: absolute;
     left:-50px;
     bottom:-50px;
 }
 
 
-.greenfigure_container3{
+.greenfigure_director_video{
     position: absolute;
     right: 0;
     bottom:0px;
@@ -657,7 +654,6 @@ a {
     align-items: center;
     justify-content: space-between;
 }
-
 .event-card {
     width: 359px;
     height: 415px;
@@ -1458,7 +1454,6 @@ a {
 }
 
 .enroll-documents {
-    flex-direction: row;
     align-items: center;
     gap: 31px;
     margin-top: 21px;
@@ -1508,7 +1503,7 @@ a {
    min-height: 1800px;
 }
 
-.container1{
+.block_roadmap{
     max-width: 1143px;
     min-height: 900px;
     margin: 0 auto;

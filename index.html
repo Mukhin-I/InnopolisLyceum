@@ -15,7 +15,8 @@
     <title>Главная</title>
 </head>
 <body>
-    <div class="header">
+    
+<section class="header">
   <div class="container">
   <div class="contacts_header">
      <a class="contacts_header_links" href="tel:+71234567890">+7 (123) 456 78 90</a>
@@ -31,43 +32,45 @@
         <li class="has-submenu">
           <a class="main_link" href="#about-block">О лицее</a>
         <ul class="submenu">
-            <li><a href="#" class="menuopen_item">Общая информация</a></li>
-            <li><a href="#" class="menuopen_item">Педагогический состав</a></li>
-            <li><a href="#" class="menuopen_item">Достижения</a></li>
+            <li><a href="main_information.html" class="menuopen_item">Общая информация</a></li>
+            <li><a href="teaching_staff.html" class="menuopen_item">Педагогический состав</a></li>
+            <li><a href="achievements.html" class="menuopen_item">Достижения</a></li>
           </ul></li>
         <li class="has-submenu">
           <a class="main_link" href="">Образование</a>
         <ul class="submenu">
-            <li><a href="#" class="menuopen_item">Образовательные программы</a></li>
-            <li><a href="#" class="menuopen_item">Распорядок дня</a></li>
+            <li><a href="educational_programs.html" class="menuopen_item">Образовательные программы</a></li>
+            <li><a href="day_schedule.html" class="menuopen_item">Распорядок дня</a></li>
           </ul></li>
         <li class="has-submenu">
           <a class="main_link" href="">Поступающим</a>
         <ul class="submenu">
-            <li><a href="#" class="menuopen_item">Правила приема</a></li>
-            <li><a href="#" class="menuopen_item">Вступительные испытания</a></li>
-            <li><a href="#" class="menuopen_item">Курсы для подготовки</a></li>
-            <li><a href="#" class="menuopen_item">FAQ, контакты</a></li>
+            <li><a href="admission_rules.html" class="menuopen_item">Правила приема</a></li>
+            <li><a href="entrance_examinations.html" class="menuopen_item">Вступительные испытания</a></li>
+            <li><a href="training_courses.html" class="menuopen_item">Курсы для подготовки</a></li>
+            <li><a href="faq.html" class="menuopen_item">FAQ</a></li>
           </ul></li>
         <li class="has-submenu"><a class="main_link" href="">Документы</a></li>
         <li class="has-submenu"><a class="main_link" href="">Новости</a></li>
         <li class="has-submenu"><a class="main_link" href="">Мероприятия</a></li>
+        <li class="has-submenu"><a class="main_link" href="">Контакты</a></li>
       </ul>
-      <a href="#"><img class="images_lic" src="img/user (2) 1.svg" alt="" width="30px" height="25px"></a>
      </nav>
+    <a href="#"><img class="images_lic" src="img/user (2) 1.svg" alt="" width="30px" height="25px"></a>
   </div>
   <div class="content_inside_header">
  <div class="hero_text">
   <p class="hero_paragraph_first">Гордость, знания, успех</p>
-  <h1>
+  <h1 class="hero_text_title ">
     Образование <span>нового</span> уровня для <span>будущих</span> лидеров
   </h1>
   <p class="hero_paragraph_second">Где академические знания сочетаются с инновациями, а ученики становятся творцами своего будущего. Присоединяйтесь к сообществу лицеистов!</p>
   </div>
 </div>
 </div>
-</div>
-    <section class="about-block" id="about-block">
+</section>
+
+<section class="about-block" id="about-block">
         <div class="container">
             <div class="premium-tag">
                 <p>Премиум образование</p>
@@ -161,29 +164,32 @@
                 </div>
             </div>
         </div>
-    </section>
-<div class="container2">
-<div class="container block_container2">
-  <img src="img/circles_numbers.svg" alt="" class="circles_container2">
-  <div class="logo_container2">
+</section>
+
+<section class="numbers_section">
+<div class="container block_numbers">
+  <img src="img/circles_numbers.svg" alt="" class="circles_numbers">
+  <div class="logo_numbers">
   <img src="img/Logo_simple_2 (1) (2) 1.svg" alt="" width="330px" height="90px">
 </div>
-  <div class="text_container2">
+  <div class="text_numbers">
     <div class="text_oneblock">
-    <span class="text_span_container2">165</span>
-    <p class="text_paragraph_container2">учеников</p></div>
+    <span class="text_span_numbers">165</span>
+    <p class="text_paragraph_numbers">учеников</p></div>
     <div class="text_oneblock">
-    <span class="text_span_container2">240</span>
-    <p class="text_paragraph_container2">учителей</p></div>
+    <span class="text_span_numbers">240</span>
+    <p class="text_paragraph_numbers">учителей</p></div>
     <div class="text_oneblock">
-    <span class="text_span_container2">42</span>
-    <p class="text_paragraph_container2">100-бальных результата</p></div>
+    <span class="text_span_numbers">42</span>
+    <p class="text_paragraph_numbers">100-бальных результата</p></div>
     <div class="text_oneblock">
-    <span class="text_span_container2">36</span>
-    <p class="text_paragraph_container2">олимпиад</p></div>
+    <span class="text_span_numbers">36</span>
+    <p class="text_paragraph_numbers">олимпиад</p></div>
   </div>
-</div></div>
-    <section class="coming-events">
+</div>
+</section>
+
+<section class="coming-events">
         <div class="container">
             <h1>Ближайшие мероприятия</h1>
             <div class="title-underscore"></div>
@@ -264,8 +270,9 @@
                 <a href="https://t.me/innolyceum">Подписаться <i class="fa-solid fa-angle-right"></i></a>
             </div>
         </div>
-    </section>
-    <section class="video-section">
+</section>
+
+<section class="video-section">
         <div class="video-container" id="videoContainer">
             <video
                     id="heroVideo"
@@ -278,26 +285,26 @@
                 ▶
             </div>
         </div>
-    </section>
-<div class="container3">
-<div class="container block_container3">
-  <img class="greenfigure_container3" src="img/Vector 65.svg" alt="">
-  <img class="orangefigure_container3" src="img/Vector 68_new.svg" alt="">
+</section>
+<section class="director_video">
+<div class="container block_director_video">
+  <img class="greenfigure_director_video" src="img/Vector 65.svg" alt="">
+  <img class="orangefigure_director_video" src="img/Vector 68_new.svg" alt="">
 <div class="text_director">
    <h3 class="title_director">Костанян Арман Артурович</h3>
-   <p class="paragraph_director">Директор лицея Иннополис</p></div>
+   <p class="paragraph_director">Директор лицея Иннополис</p>
+</div>
    <div class="divparagraph_text_afterdirector">
     <img src="img/Frame 2609054.svg" alt class="quotes1">
         <img src="img/Frame 2609054.svg" alt class="quotes2">
     <p class="paragraph_text_afterdirector">Образование — это не просто знания, а свет, который мы зажигаем в каждом ученике.</p>
     <img class="sticker_educ" src="img/brand_style-01.png" alt="" width="240px" height="85px">
+   </div>
 </div>
-  </div>
-  </div>
-</div></div>
+</section>
 
-<div class="roadmap">
-<div class="container container1">
+<section class="roadmap">
+<div class="container block_roadmap">
       <img src="img/lines1.svg" class="picture_1" alt="">
       <img src="img/lines1_new.svg" class="picture_2" alt="">
       <img src="img/lines2.svg" class="picture_3" alt="">
@@ -327,9 +334,9 @@
             <button class="button_enrollment">Хочу поступить!</button>
       </div>
 </div>
-</div>
+</section>
 
-    <section class="faq">
+<section class="faq">
         <div class="container">
             <h1 class="faq-sec-title">Вопросы и <span>ответы</span></h1>
             <div class="faq-section-wrapper">
@@ -422,8 +429,9 @@
                 <img src="img/faq-illustration.png" alt="">
             </div>
         </div>
-    </section>
-    <section class="contacts">
+</section>
+
+<section class="contacts">
         <div class="container">
             <h1 class="contacts-sec-title">Контакты лицея</h1>
             <div class="contacts-sec-underscore"></div>
@@ -596,9 +604,10 @@
             </div>
             <p class="contacts-info-text">По всем вопросам Вы можете обратиться в <span>приемную директора</span> по телефону <a href="tel:+79271234567">+7 (927) 555 35-35</a> или написав на почту <a href="mailto:director@mail.ru">director@mail.ru</a></p>
         </div>
-    </section>
-    <script src="index.js"></script>
-      <script>
+</section>
+
+<script src="index.js"></script>
+<script>
 (function() {
   const header = document.querySelector('.header');
   header.style.position = 'relative';
