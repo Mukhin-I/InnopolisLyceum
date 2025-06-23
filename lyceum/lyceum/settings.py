@@ -54,6 +54,7 @@ INSTALLED_APPS = [
     'wagtail.admin',
     "wagtail_modeladmin",
     'wagtail',
+    'wagtailmedia',
     'modelcluster',
     'taggit',
     'django_extensions',
@@ -71,7 +72,7 @@ WAGTAILSEARCH_BACKENDS = {
     }
 }
 # Кеширование страниц Wagtail
-WAGTAIL_CACHE = True
+WAGTAIL_CACHE = False
 WAGTAIL_CACHE_TIMEOUT = 600  # 10 минут
 
 MIDDLEWARE = [
