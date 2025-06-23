@@ -1515,7 +1515,7 @@ color: #FBC600;
   max-width: 600px;
   display: flex;
   flex-direction: column;
-  gap: 120px;   
+  gap: 100px;   
   margin-bottom: 120px; 
 }
 .roadmap__list::before {
@@ -1758,6 +1758,8 @@ color: #FBC600;
     font-size: 14px;
     transition: 0.2s ease;
     display: inline-block;
+    text-decoration: none;
+    color: black;
 }
 
 .second_list_item:hover{
