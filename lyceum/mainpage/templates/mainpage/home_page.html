@@ -1,4 +1,4 @@
-{% load static wagtailimages_tags %}
+{% load static %}
 <!doctype html>
 <html lang="ru">
 <head>
@@ -12,7 +12,8 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <link rel="stylesheet" href="{% static 'mainpage/css/main.css' %}">
-    <title>{{ page.hero_title }}</title>
+    <script src="{% static 'mainpage/js/index.js' %}" defer></script>
+    <title>Лицей Иннополис - Образование нового уровня</title>
 </head>
 <body>
     <div class="header">
@@ -59,9 +60,10 @@
   <div class="content_inside_header">
  <div class="hero_text">
   <p class="hero_paragraph_first">Гордость, знания, успех</p>
-  <h1>Образование <span>нового</span> уровня для <span>будущих</span> лидеров</h1>
+  <h1>
+    Образование <span>нового</span> уровня для <span>будущих</span> лидеров
+  </h1>
   <p class="hero_paragraph_second">Где академические знания сочетаются с инновациями, а ученики становятся творцами своего будущего. Присоединяйтесь к сообществу лицеистов!</p>
-  <img src="{% static 'mainpage/img/hero-image.jpg' %}" alt="Hero" style="max-width: 400px;">
   </div>
 </div>
 </div>
@@ -69,15 +71,15 @@
     <section class="about-block" id="about-block">
         <div class="container">
             <div class="premium-tag">
-                <p>{{ page.hero_subtitle }}</p>
+                <p>Премиум образование</p>
             </div>
             <div class="offer-wrapper">
                 <div class="offer">
                     <div class="title">
-                        <h1 class="offer-title">{{ page.hero_title }}</h1>
+                        <h1 class="offer-title">Инновационный лицей будущего</h1>
                         <div class="underscore"></div>
                     </div>
-                    <p class="offer-text">{{ page.hero_description }}</p>
+                    <p class="offer-text">Мы создаем образовательную экосистему, где традиции академического excellence сочетаются с передовыми педагогическими технологиями. Наш подход формирует не просто знания, а критическое мышление и способность к инновациям.</p>
                     <div class="offer-stats">
                         <div class="stat-box">
                             <div class="numbers">
@@ -101,14 +103,14 @@
                             <p class="stat-desc">Экспертов-преподавателей</p>
                         </div>
                     </div>
-                    <a href="#" class="want-learn">Хочу учиться <i class="fas fa-arrow-right"></i></a>
+                    <a href="about.html" class="want-learn">Хочу учиться <i class="fas fa-arrow-right"></i></a>
                 </div>
                 <div class="photo-collage">
                     <img src="{% static 'mainpage/img/offer-main.png' %}" alt="" class="photo-item">
-                    <img src="{% static 'mainpage/img/offer3.png' %}" alt="" style="position: absolute; top: 125px;" class="photo-item">
-                    <img src="{% static 'mainpage/img/offer5.png' %}" alt="" class="photo-item" style="position: absolute; top: 349px; left: 780px;">
-                    <img src="{% static 'mainpage/img/offer2.png' %}" alt="" style="position: absolute; top: 326px; left: 950px;" class="photo-item">
-                    <img src="{% static 'mainpage/img/offer4.png' %}" alt="" class="photo-item" style="position: absolute; top: 417px; left: 834px">
+                    <img src="{% static 'mainpage/img/offer3.png' %}" alt="" style="position: absolute; top: 26px; left: 900px" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer5.png' %}" alt="" class="photo-item" style="position: absolute; top: 235px; left: 555px;">
+                    <img src="{% static 'mainpage/img/offer2.png' %}" alt="" style="position: absolute; top: 215px; left: 700px;" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer4.png' %}" alt="" class="photo-item" style="position: absolute; top: 360px; left: 570px">
                 </div>
             </div>
             <div class="stats-section">
@@ -268,7 +270,11 @@
         <div class="video-container" id="videoContainer">
             <video
                     id="heroVideo"
-                    src="{% static 'mainpage/innopolis.mp4' %}"
+                    {% if page.director_video %}
+                        src="{{ page.director_video.file.url }}"
+                    {% else %}
+                        src="{% static 'mainpage/video/innopolis.mp4' %}"
+                    {% endif %}
                     muted
                     loop
                     playsinline
@@ -287,7 +293,7 @@
    <p class="paragraph_director">Директор лицея Иннополис</p></div>
    <div class="divparagraph_text_afterdirector">
     <img src="{% static 'mainpage/img/Frame 2609054.svg' %}" alt class="quotes1">
-    <img src="{% static 'mainpage/img/Frame 2609054.svg' %}" alt class="quotes2">
+        <img src="{% static 'mainpage/img/Frame 2609054.svg' %}" alt class="quotes2">
     <p class="paragraph_text_afterdirector">Образование — это не просто знания, а свет, который мы зажигаем в каждом ученике.</p>
     <img class="sticker_educ" src="{% static 'mainpage/img/brand_style-01.png' %}" alt="" width="240px" height="85px">
 </div>
@@ -304,24 +310,24 @@
       <div class="tables">
              <img src="{% static 'mainpage/img/Frame 8785.svg' %}" class="circles_roadmap" alt="">
              <div class="table table1">
-              <h3 class="info_text">День открытых дверей</h3>
-              <p class="date_text">26.05.2026</p>
+              <h3 class="info_text">{{ page.roadmap_title1 }}</h3>
+              <p class="date_text">{{ page.roadmap_date1|date:'d.m.Y' }}</p>
              </div>
              <div class="table table2">
-              <h3 class="info_text">Регистрация</h3>
-              <p class="date_text">26.06.2026</p>
+              <h3 class="info_text">{{ page.roadmap_title2 }}</h3>
+              <p class="date_text">{{ page.roadmap_date2|date:'d.m.Y' }}</p>
              </div>
              <div class="table table3">
-              <h3 class="info_text">1 тур</h3>
-              <p class="date_text">26.07.2026</p>
+              <h3 class="info_text">{{ page.roadmap_title3 }}</h3>
+              <p class="date_text">{{ page.roadmap_date3|date:'d.m.Y' }}</p>
              </div>
              <div class="table table4">
-              <h3 class="info_text">2 тур</h3>
-              <p class="date_text">26.08.2026</p>
+              <h3 class="info_text">{{ page.roadmap_title4 }}</h3>
+              <p class="date_text">{{ page.roadmap_date4|date:'d.m.Y' }}</p>
              </div>
              <div class="table table5">
-              <h3 class="info_text">Вы - лицеист!</h3>
-              <p class="date_text">Поздравляем!</p>
+              <h3 class="info_text">{{ page.roadmap_title5 }}</h3>
+              <p class="date_text">{{ page.roadmap_text5 }}</p>
              </div>
             <button class="button_enrollment">Хочу поступить!</button>
       </div>
@@ -337,80 +343,50 @@
                         <div class="faq-card">
                             <div class="faq-text">
                                 <div class="faq-icon" style="background: #E91E63;"><i class="fa-solid fa-question"></i></div>
-                                <h3 class="faq-title">Как поступить в лицей?</h3>
-                                <p class="faq-desc">Для поступления необходимо успешно пройти вступительные испытания и соответствовать требованиям выбранной программы.</p>
+                                <h3 class="faq-title">{{ page.faq1_title }}</h3>
+                                <p class="faq-desc">{{ page.faq1 }}</p>
                             </div>
                             <a href="#"><p class="faq-more">Подробнее →</p></a>
                         </div>
                         <div class="faq-card">
                             <div class="faq-text">
                                 <div class="faq-icon" style="background: #FBC600;"><i class="fa-solid fa-ruble-sign"></i></div>
-                                <h3 class="faq-title">Какие есть варианты оплаты?</h3>
-                                <p class="faq-desc">Мы предлагаем гибкие условия оплаты: единовременная оплата со скидкой, рассрочка. Также доступны различные стипендии и гранты.</p>
+                                <h3 class="faq-title">{{ page.faq2_title }}</h3>
+                                <p class="faq-desc">{{ page.faq2 }}</p>
                             </div>
                             <a href="#"><p class="faq-more">Подробнее →</p></a>
                         </div>
                         <div class="faq-card">
                             <div class="faq-text">
                                 <div class="faq-icon" style="background: #5CA241;"><i class="fa-solid fa-house"></i></div>
-                                <h3 class="faq-title">Есть ли общежитие?</h3>
-                                <p class="faq-desc">Да, лицей предоставляет комфортабельные общежития для иногородних обучающихся. Стоимость проживания - от 1500 руб./мес.</p>
+                                <h3 class="faq-title">{{ page.faq3_title }}</h3>
+                                <p class="faq-desc">{{ page.faq3 }}</p>
                             </div>
                             <a href="#"><p class="faq-more">Подробнее →</p></a>
                         </div>
                     </div>
                     <div class="faq-popups">
-                        <div class="faq-popup">
-                            <div class="popup-top">
-                                <div class="popup-meta">
-                                    <div class="popup-icon">
-                                        <i class="fa-solid fa-question"></i>
+                        {% if page.extra_faq %}
+                            {% for block in page.extra_faq %}
+                                <div class="faq-popup">
+                                    <div class="popup-top">
+                                        <div class="popup-meta">
+                                            <div class="popup-icon">
+                                                <i class="fa-solid fa-question"></i>
+                                            </div>
+                                            <h3 class="popup-title">{{ block.value.question }}</h3>
+                                        </div>
+                                        <label for="toggle_extra_{{ forloop.counter }}" class="extend-popup">
+                                            <img src="{% static 'mainpage/img/plus.svg' %}" alt="">
+                                        </label>
                                     </div>
-                                    <h3 class="popup-title">Как поступить в лицей?</h3>
-                                </div>
-                                <label for="toggle1" class="extend-popup">
-                                    <img src="{% static 'mainpage/img/plus.svg' %}" alt="">
-                                </label>
-                            </div>
-                            <input type="checkbox" id="toggle1" class="popup-toggle" hidden>
-                            <div class="popup-answer">
-                                <p>Для поступления в лицей нужно подать заявление, пройти тестирование и собеседование.</p>
-                            </div>
-                        </div>
-                        <div class="faq-popup">
-                            <div class="popup-top">
-                                <div class="popup-meta">
-                                    <div class="popup-icon">
-                                        <i class="fa-solid fa-question"></i>
+                                    <input type="checkbox" id="toggle_extra_{{ forloop.counter }}" class="popup-toggle" hidden>
+                                    <div class="popup-answer">
+                                        <p>{{ block.value.answer }}</p>
                                     </div>
-                                    <h3 class="popup-title">Как поступить в лицей?</h3>
                                 </div>
-                                <label for="toggle2" class="extend-popup">
-                                    <img src="{% static 'mainpage/img/plus.svg' %}" alt="">
-                                </label>
-                            </div>
-                            <input type="checkbox" id="toggle2" class="popup-toggle" hidden>
-                            <div class="popup-answer">
-                                <p>Для поступления в лицей нужно подать заявление, пройти тестирование и собеседование.</p>
-                            </div>
-                        </div>
-                        <div class="faq-popup">
-                            <div class="popup-top">
-                                <div class="popup-meta">
-                                    <div class="popup-icon">
-                                        <i class="fa-solid fa-question"></i>
-                                    </div>
-                                    <h3 class="popup-title">Как поступить в лицей?</h3>
-                                </div>
-                                <label for="toggle3" class="extend-popup">
-                                    <img src="{% static 'mainpage/img/plus.svg' %}" alt="">
-                                </label>
-                            </div>
-                            <input type="checkbox" id="toggle3" class="popup-toggle" hidden>
-                            <div class="popup-answer">
-                                <p>Для поступления в лицей нужно подать заявление, пройти тестирование и собеседование.</p>
-                            </div>
-                        </div>
+                            {% endfor %}
+                        {% endif %}
                     </div>
                     <div class="more-questions-banner">
                         <h3 class="banner-title">Остались вопросы?</h3>
@@ -431,7 +407,6 @@
                 <div class="contacts-left">
                     <div class="map">
                         <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A8027fe6b963f45ef53bbde7f9310b8ab14512678906aad7ca391cda867c39282&amp;source=constructor" width="588" height="384" frameborder="0"></iframe>
-<!--                        <a class="map-window" href="https://yandex.ru/maps/?um=constructor%3A8027fe6b963f45ef53bbde7f9310b8ab14512678906aad7ca391cda867c39282&amp;source=constructorStatic" target="_blank"><img src="https://api-maps.yandex.ru/services/constructor/1.0/static/?um=constructor%3A8027fe6b963f45ef53bbde7f9310b8ab14512678906aad7ca391cda867c39282&amp;width=588&amp;height=384&amp;lang=ru_RU" alt="" style="border: 0;" /></a>-->
                         <div class="map-legend">
                             <div class="address">
                                 <div class="map-icon">
@@ -463,7 +438,6 @@
                                 <p class="staff-name">Наталья Сидорова</p>
                             </div>
                         </div>
-<!--                        bottom of the block-->
                         <div class="educ-meta-wrap">
                             <div class="educ-meta">
                                 <div class="educ-meta-content">
@@ -597,7 +571,7 @@
         </div>
     </section>
     <script src="{% static 'mainpage/js/main.js' %}"></script>
-    <script>
+      <script>
 (function() {
   const header = document.querySelector('.header');
   header.style.position = 'relative';
@@ -616,7 +590,7 @@
   });
 
   const video = document.createElement('video');
-  video.src = "{% static 'mainpage/innopolis.mp4' %}";
+  video.src = "{% if page.background_video %}{{ page.background_video.file.url }}{% else %}{% static 'mainpage/video/innopolis.mp4' %}{% endif %}";
   video.muted = true;
   video.autoplay = true;
   video.playsInline = true;
