@@ -1,0 +1,117 @@
+{% extends "mainpage/base.html" %}
+{% load static %}
+{% load wagtailcore_tags wagtailimages_tags %}
+
+{% block title %}{{ page.title }} | Лицей Иннополис{% endblock %}
+
+{% block meta_tags %}
+    {% if page.search_description %}
+        <meta name="description" content="{{ page.search_description }}">
+    {% endif %}
+    <meta name="keywords" content="событие, лицей, иннополис, {{ page.title }}">
+{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-lg-8 mx-auto">
+            <!-- Заголовок события -->
+            <div class="event-header mb-4">
+                <h1 class="display-4">{{ page.title }}</h1>
+                <div class="event-meta">
+                    <div class="event-date">
+                        <i class="fa-solid fa-calendar"></i>
+                        <span>{{ page.event_date|date:"d E Y" }}</span>
+                    </div>
+                    {% if page.event_time %}
+                    <div class="event-time">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>{{ page.event_time|time:"H:i" }}</span>
+                    </div>
+                    {% endif %}
+                    {% if page.location %}
+                    <div class="event-location">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>{{ page.location }}</span>
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- Краткое описание -->
+            {% if page.intro %}
+            <div class="event-intro mb-4">
+                {{ page.intro|richtext }}
+            </div>
+            {% endif %}
+
+            <!-- Основное содержание -->
+            {% if page.body %}
+            <div class="event-content">
+                {% include_block page.body %}
+            </div>
+            {% endif %}
+
+            <!-- Кнопка возврата -->
+            <div class="mt-5">
+                <a href="{% pageurl page.get_parent %}" class="btn btn-primary">
+                    <i class="fas fa-arrow-left"></i> Назад к событиям
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+    .event-header {
+        border-bottom: 2px solid #007bff;
+        padding-bottom: 1rem;
+    }
+    
+    .event-meta {
+        display: flex;
+        gap: 2rem;
+        margin-top: 1rem;
+        flex-wrap: wrap;
+    }
+    
+    .event-meta > div {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        color: #666;
+    }
+    
+    .event-meta i {
+        color: #007bff;
+    }
+    
+    .event-intro {
+        background-color: #f8f9fa;
+        padding: 1.5rem;
+        border-radius: 0.5rem;
+        border-left: 4px solid #007bff;
+    }
+    
+    .event-content {
+        line-height: 1.8;
+    }
+    
+    .event-content img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 0.5rem;
+        margin: 1rem 0;
+    }
+    
+    .event-content blockquote {
+        border-left: 4px solid #007bff;
+        padding-left: 1rem;
+        margin: 1rem 0;
+        font-style: italic;
+        color: #666;
+    }
+</style>
+{% endblock %} 

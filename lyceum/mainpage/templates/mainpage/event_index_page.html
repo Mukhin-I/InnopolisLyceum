@@ -1,0 +1,140 @@
+{% extends "mainpage/base.html" %}
+{% load static %}
+{% load wagtailcore_tags wagtailimages_tags %}
+
+{% block title %}{{ page.title }} | Лицей Иннополис{% endblock %}
+
+{% block meta_tags %}
+    {% if page.search_description %}
+        <meta name="description" content="{{ page.search_description }}">
+    {% endif %}
+    <meta name="keywords" content="события, лицей, иннополис, мероприятия">
+{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <!-- Заголовок страницы -->
+    <div class="row mb-5">
+        <div class="col-12 text-center">
+            <h1 class="display-4">{{ page.title }}</h1>
+            {% if page.intro %}
+            <div class="lead mt-3">
+                {{ page.intro|richtext }}
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Список событий -->
+    <div class="row">
+        {% for event in event_pages %}
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="card h-100 shadow-sm">
+                {% if event.specific.get_cover_image %}
+                    <img src="{{ event.specific.get_cover_image.url }}" class="card-img-top" alt="{{ event.title }}">
+                {% else %}
+                    <img src="{% static 'mainpage/img/cardBack.png' %}" class="card-img-top" alt="Событие">
+                {% endif %}
+                
+                <div class="card-body">
+                    <div class="event-date mb-2">
+                        <small class="text-muted">
+                            <i class="fa-solid fa-calendar"></i>
+                            {{ event.specific.event_date|date:"d E Y" }}
+                        </small>
+                    </div>
+                    
+                    <h5 class="card-title">{{ event.title }}</h5>
+                    
+                    {% if event.specific.intro %}
+                    <p class="card-text">{{ event.specific.intro|striptags|truncatewords:20 }}</p>
+                    {% endif %}
+                    
+                    {% if event.specific.location %}
+                    <div class="event-location mb-2">
+                        <small class="text-muted">
+                            <i class="fa-solid fa-location-dot"></i>
+                            {{ event.specific.location }}
+                        </small>
+                    </div>
+                    {% endif %}
+                </div>
+                
+                <div class="card-footer bg-transparent">
+                    <a href="{% pageurl event %}" class="btn btn-primary btn-sm">
+                        Подробнее <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        {% empty %}
+        <div class="col-12 text-center">
+            <div class="alert alert-info">
+                <i class="fa-solid fa-info-circle"></i>
+                Пока нет запланированных событий. Следите за обновлениями!
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- Пагинация -->
+    {% if event_pages.has_other_pages %}
+    <div class="row mt-5">
+        <div class="col-12">
+            <nav aria-label="Навигация по событиям">
+                <ul class="pagination justify-content-center">
+                    {% if event_pages.has_previous %}
+                    <li class="page-item">
+                        <a class="page-link" href="?page={{ event_pages.previous_page_number }}">Предыдущая</a>
+                    </li>
+                    {% endif %}
+                    
+                    {% for num in event_pages.paginator.page_range %}
+                    <li class="page-item {% if event_pages.number == num %}active{% endif %}">
+                        <a class="page-link" href="?page={{ num }}">{{ num }}</a>
+                    </li>
+                    {% endfor %}
+                    
+                    {% if event_pages.has_next %}
+                    <li class="page-item">
+                        <a class="page-link" href="?page={{ event_pages.next_page_number }}">Следующая</a>
+                    </li>
+                    {% endif %}
+                </ul>
+            </nav>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}
+
+{% block extra_css %}
+<style>
+    .card {
+        transition: transform 0.2s ease-in-out;
+    }
+    
+    .card:hover {
+        transform: translateY(-5px);
+    }
+    
+    .card-img-top {
+        height: 200px;
+        object-fit: cover;
+    }
+    
+    .event-date, .event-location {
+        font-size: 0.9rem;
+    }
+    
+    .card-title {
+        color: #333;
+        font-weight: 600;
+    }
+    
+    .card-text {
+        color: #666;
+        line-height: 1.5;
+    }
+</style>
+{% endblock %} 
