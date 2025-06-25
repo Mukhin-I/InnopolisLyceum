@@ -1,96 +1,633 @@
-{% extends "mainpage/base.html" %}
-{% load wagtailcore_tags wagtailimages_tags %}
-
-{% block content %}
-    <!-- Героевая секция -->
-    {% if page.hero_title or page.hero_image %}
-    <section class="hero bg-primary text-white py-5">
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="icon" type="image/x-icon" href="{% static 'mainpage/img/x-icon.png' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'mainpage/css/main.css' %}">
+    <script src="{% static 'mainpage/js/index.js' %}" defer></script>
+    <title>Лицей Иннополис - Образование нового уровня</title>
+</head>
+<body>
+    <div class="header">
+  <div class="container">
+  <div class="contacts_header">
+     <a class="contacts_header_links" href="tel:+71234567890">+7 (123) 456 78 90</a>
+     <a class="contacts_header_links" href="mailto:lyceum@mail.ru">lyceum@mail.ru</a>
+  </div>
+ <div class="content">
+      <a class="image_logo" href=""><img src="{% static 'mainpage/img/Logo_white.png' %}" alt="" width="196px" height="74px"></a>
+     <nav class="navigation_header">
+      <ul class="list_header">
+        <li class="has-submenu">
+          <a class="main_link" href="">Главная</a>
+        </li>
+        <li class="has-submenu">
+          <a class="main_link" href="#about-block">О лицее</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Общая информация</a></li>
+            <li><a href="#" class="menuopen_item">Педагогический состав</a></li>
+            <li><a href="#" class="menuopen_item">Достижения</a></li>
+          </ul></li>
+        <li class="has-submenu">
+          <a class="main_link" href="">Образование</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Образовательные программы</a></li>
+            <li><a href="#" class="menuopen_item">Распорядок дня</a></li>
+          </ul></li>
+        <li class="has-submenu">
+          <a class="main_link" href="">Поступающим</a>
+        <ul class="submenu">
+            <li><a href="#" class="menuopen_item">Правила приема</a></li>
+            <li><a href="#" class="menuopen_item">Вступительные испытания</a></li>
+            <li><a href="#" class="menuopen_item">Курсы для подготовки</a></li>
+            <li><a href="#" class="menuopen_item">FAQ, контакты</a></li>
+          </ul></li>
+        <li class="has-submenu"><a class="main_link" href="">Документы</a></li>
+        <li class="has-submenu"><a class="main_link" href="">Новости</a></li>
+        <li class="has-submenu"><a class="main_link" href="">Мероприятия</a></li>
+      </ul>
+      <a href="#"><img class="images_lic" src="{% static 'mainpage/img/user (2) 1.svg' %}" alt="" width="30px" height="25px"></a>
+     </nav>
+  </div>
+  <div class="content_inside_header">
+ <div class="hero_text">
+  <p class="hero_paragraph_first">Гордость, знания, успех</p>
+  <h1>
+    Образование <span>нового</span> уровня для <span>будущих</span> лидеров
+  </h1>
+  <p class="hero_paragraph_second">Где академические знания сочетаются с инновациями, а ученики становятся творцами своего будущего. Присоединяйтесь к сообществу лицеистов!</p>
+  </div>
+</div>
+</div>
+</div>
+    <section class="about-block" id="about-block">
         <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    {% if page.hero_title %}
-                        <h1 class="display-4">{{ page.hero_title }}</h1>
-                    {% endif %}
-                    {% if page.hero_subtitle %}
-                        <div class="lead">{{ page.hero_subtitle|richtext }}</div>
-                    {% endif %}
+            <div class="premium-tag">
+                <p>Премиум образование</p>
+            </div>
+            <div class="offer-wrapper">
+                <div class="offer">
+                    <div class="title">
+                        <h1 class="offer-title">Инновационный лицей будущего</h1>
+                        <div class="underscore"></div>
+                    </div>
+                    <p class="offer-text">Мы создаем образовательную экосистему, где традиции академического excellence сочетаются с передовыми педагогическими технологиями. Наш подход формирует не просто знания, а критическое мышление и способность к инновациям.</p>
+                    <div class="offer-stats">
+                        <div class="stat-box">
+                            <div class="numbers">
+                                <img src="{% static 'mainpage/img/trophy.svg' %}" alt="trophy">
+                                <h2>10+</h2>
+                            </div>
+                            <p class="stat-desc">Лет образовательного опыта</p>
+                        </div>
+                        <div class="stat-box">
+                            <div class="numbers">
+                                <img src="{% static 'mainpage/img/academyCap.svg' %}" alt="academy cap">
+                                <h2>99%</h2>
+                            </div>
+                            <p class="stat-desc">Поступаемость в ТОП-вузы</p>
+                        </div>
+                        <div class="stat-box">
+                            <div class="numbers">
+                                <img src="{% static 'mainpage/img/teacher.svg' %}" alt="teacher">
+                                <h2>10+</h2>
+                            </div>
+                            <p class="stat-desc">Экспертов-преподавателей</p>
+                        </div>
+                    </div>
+                    <a href="about.html" class="want-learn">Хочу учиться <i class="fas fa-arrow-right"></i></a>
                 </div>
-                {% if page.hero_image %}
-                <div class="col-lg-6">
-                    {% image page.hero_image max-500x400 class="img-fluid rounded" %}
+                <div class="photo-collage">
+                    <img src="{% static 'mainpage/img/offer-main.png' %}" alt="" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer3.png' %}" alt="" style="position: absolute; top: 26px; left: 900px" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer5.png' %}" alt="" class="photo-item" style="position: absolute; top: 235px; left: 555px;">
+                    <img src="{% static 'mainpage/img/offer2.png' %}" alt="" style="position: absolute; top: 215px; left: 700px;" class="photo-item">
+                    <img src="{% static 'mainpage/img/offer4.png' %}" alt="" class="photo-item" style="position: absolute; top: 360px; left: 570px">
                 </div>
-                {% endif %}
+            </div>
+            <div class="stats-section">
+                <div class="stats-row">
+                    <div class="stat-block">
+                        <div class="left">
+                            <h3>20 567 м<sup>2</sup></h3>
+                            <p>Площадь лицея</p>
+                        </div>
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <div class="stat-block">
+                        <div class="left">
+                            <h3>2</h3>
+                            <p>Бассейна</p>
+                        </div>
+                        <i class="fa-solid fa-person-swimming"></i>
+                    </div>
+                    <div class="stat-block">
+                        <div class="left">
+                            <h3>77</h3>
+                            <p>Кабинетов</p>
+                        </div>
+                        <i class="fa-solid fa-cube"></i>
+                    </div>
+                </div>
+                <div class="stats-row">
+                    <div class="stat-block">
+                        <div class="left">
+                            <h3>2</h3>
+                            <p>Спортзала</p>
+                        </div>
+                        <i class="fa-solid fa-person-running"></i>
+                    </div>
+                    <div class="stat-block">
+                        <div class="left">
+                            <h3>5</h3>
+                            <p>Разовое питание</p>
+                        </div>
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div class="stat-block">
+                        <div class="left">
+                            <h3>9 656</h3>
+                            <p>Книг в библиотеке</p>
+                        </div>
+                        <i class="fa-solid fa-book"></i>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
-    {% endif %}
-    
-    <!-- Объявления -->
-    {% if announcements %}
-    <section class="announcements py-4 bg-warning">
+<div class="container2">
+<div class="container block_container2">
+  <img src="{% static 'mainpage/img/circles_numbers.svg' %}" alt="" class="circles_container2">
+  <div class="logo_container2">
+  <img src="{% static 'mainpage/img/Logo_simple_2 (1) (2) 1.svg' %}" alt="" width="330px" height="90px">
+</div>
+  <div class="text_container2">
+    <div class="text_oneblock">
+    <span class="text_span_container2">165</span>
+    <p class="text_paragraph_container2">учеников</p></div>
+    <div class="text_oneblock">
+    <span class="text_span_container2">240</span>
+    <p class="text_paragraph_container2">учителей</p></div>
+    <div class="text_oneblock">
+    <span class="text_span_container2">42</span>
+    <p class="text_paragraph_container2">100-бальных результата</p></div>
+    <div class="text_oneblock">
+    <span class="text_span_container2">36</span>
+    <p class="text_paragraph_container2">олимпиад</p></div>
+  </div>
+</div></div>
+    <section class="coming-events">
         <div class="container">
-            <h2>Важные объявления</h2>
-            {% for announcement in announcements %}
-                <div class="alert alert-info">
-                    <h5>{{ announcement.title }}</h5>
-                    {{ announcement.content|richtext }}
+            <h1>Ближайшие мероприятия</h1>
+            <div class="title-underscore"></div>
+            <p class="event-offer-text">Участвуйте в жизни лицея и развивайтесь вместе с нами</p>
+            <div class="event-cards-row">
+                <div class="event-card">
+                    <img src="{% static 'mainpage/img/cardBack.png' %}" alt="" class="event-image">
+                    <div class="event-card-content">
+                        <div class="event-date">
+                            <p>15 июня</p>
+                        </div>
+                        <h2 class="event-title">Научная конференция "Будущее науки"</h2>
+                        <p class="event-desc">Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.</p>
+                        <div class="event-meta">
+                            <div class="event-time">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>10:00 - 16:00</p>
+                            </div>
+                            <div class="event-location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <p>Актовый зал</p>
+                            </div>
+                        </div>
+                        <a href="eventpage.html" class="event-more">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
                 </div>
-            {% endfor %}
+                <div class="event-card">
+                    <img src="{% static 'mainpage/img/cardBack.png' %}" alt="" class="event-image">
+                    <div class="event-card-content">
+                        <div class="event-date">
+                            <p>15 июня</p>
+                        </div>
+                        <h2 class="event-title">Научная конференция "Будущее науки"</h2>
+                        <p class="event-desc">Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.</p>
+                        <div class="event-meta">
+                            <div class="event-time">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>10:00 - 16:00</p>
+                            </div>
+                            <div class="event-location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <p>Актовый зал</p>
+                            </div>
+                        </div>
+                        <a href="eventpage.html" class="event-more">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <img src="{% static 'mainpage/img/cardBack.png' %}" alt="" class="event-image">
+                    <div class="event-card-content">
+                        <div class="event-date">
+                            <p>15 июня</p>
+                        </div>
+                        <h2 class="event-title">Научная конференция "Будущее науки"</h2>
+                        <p class="event-desc">Ежегодная конференция с участием ведущих ученых и презентацией исследовательских проектов наших учеников.</p>
+                        <div class="event-meta">
+                            <div class="event-time">
+                                <i class="fa-solid fa-clock"></i>
+                                <p>10:00 - 16:00</p>
+                            </div>
+                            <div class="event-location">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <p>Актовый зал</p>
+                            </div>
+                        </div>
+                        <a href="eventpage.html" class="event-more">Подробнее <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="telegram-cta">
+                <div class="telegram-text-wrapper">
+                    <img src="{% static 'mainpage/img/telegramIcon.svg' %}" alt="telegram">
+                    <div class="telegram-text">
+                        <h2>Больше мероприятий в нашем Telegram</h2>
+                        <p>Будьте в курсе всех событий лицея - подпишитесь на наш канал</p>
+                    </div>
+                </div>
+                <a href="https://t.me/innolyceum">Подписаться <i class="fa-solid fa-angle-right"></i></a>
+            </div>
         </div>
     </section>
-    {% endif %}
-    
-    <!-- Основной контент -->
-    <div class="container my-5">
-        {% for block in page.body %}
-            {% if block.block_type == 'heading' %}
-                <h2>{{ block.value }}</h2>
-            {% elif block.block_type == 'paragraph' %}
-                <div class="mb-4">{{ block.value|richtext }}</div>
-            {% elif block.block_type == 'image' %}
-                <div class="text-center mb-4">
-                    {% image block.value max-800x600 class="img-fluid" %}
-                </div>
-            {% elif block.block_type == 'two_columns' %}
-                <div class="row mb-4">
-                    <div class="col-md-6">{{ block.value.left_column|richtext }}</div>
-                    <div class="col-md-6">{{ block.value.right_column|richtext }}</div>
-                </div>
-            {% elif block.block_type == 'call_to_action' %}
-                <div class="bg-light p-4 rounded mb-4 text-center">
-                    <h3>{{ block.value.title }}</h3>
-                    {{ block.value.text|richtext }}
-                    {% if block.value.button_link %}
-                        <a href="{{ block.value.button_link }}" class="btn btn-primary">
-                            {{ block.value.button_text }}
-                        </a>
+    <section class="video-section">
+        <div class="video-container" id="videoContainer">
+            <video
+                    id="heroVideo"
+                    {% if page.director_video %}
+                        src="{{ page.director_video.file.url }}"
+                    {% else %}
+                        src="{% static 'mainpage/video/innopolis.mp4' %}"
                     {% endif %}
-                </div>
-            {% endif %}
-        {% endfor %}
-    </div>
-    
-    <!-- Последние новости -->
-    {% if latest_news %}
-    <section class="latest-news py-5 bg-light">
+                    muted
+                    loop
+                    playsinline
+            ></video>
+            <div class="play-overlay" id="playOverlay">
+                ▶
+            </div>
+        </div>
+    </section>
+<div class="container3">
+<div class="container block_container3">
+  <img class="greenfigure_container3" src="{% static 'mainpage/img/Vector 65.svg' %}" alt="">
+  <img class="orangefigure_container3" src="{% static 'mainpage/img/Vector 68_new.svg' %}" alt="">
+<div class="text_director">
+   <h3 class="title_director">Костанян Арман Артурович</h3>
+   <p class="paragraph_director">Директор лицея Иннополис</p></div>
+   <div class="divparagraph_text_afterdirector">
+    <img src="{% static 'mainpage/img/Frame 2609054.svg' %}" alt class="quotes1">
+        <img src="{% static 'mainpage/img/Frame 2609054.svg' %}" alt class="quotes2">
+    <p class="paragraph_text_afterdirector">Образование — это не просто знания, а свет, который мы зажигаем в каждом ученике.</p>
+    <img class="sticker_educ" src="{% static 'mainpage/img/brand_style-01.png' %}" alt="" width="240px" height="85px">
+</div>
+  </div>
+  </div>
+</div></div>
+
+<div class="roadmap">
+<div class="container container1">
+      <img src="{% static 'mainpage/img/lines1.svg' %}" class="picture_1" alt="">
+      <img src="{% static 'mainpage/img/lines1_new.svg' %}" class="picture_2" alt="">
+      <img src="{% static 'mainpage/img/lines2.svg' %}" class="picture_3" alt="">
+      <h2 class="steps_enrollment_text">Этапы поступления</h2>
+      <div class="tables">
+             <img src="{% static 'mainpage/img/Frame 8785.svg' %}" class="circles_roadmap" alt="">
+             <div class="table table1">
+              <h3 class="info_text">{{ page.roadmap_title1 }}</h3>
+              <p class="date_text">{{ page.roadmap_date1|date:'d.m.Y' }}</p>
+             </div>
+             <div class="table table2">
+              <h3 class="info_text">{{ page.roadmap_title2 }}</h3>
+              <p class="date_text">{{ page.roadmap_date2|date:'d.m.Y' }}</p>
+             </div>
+             <div class="table table3">
+              <h3 class="info_text">{{ page.roadmap_title3 }}</h3>
+              <p class="date_text">{{ page.roadmap_date3|date:'d.m.Y' }}</p>
+             </div>
+             <div class="table table4">
+              <h3 class="info_text">{{ page.roadmap_title4 }}</h3>
+              <p class="date_text">{{ page.roadmap_date4|date:'d.m.Y' }}</p>
+             </div>
+             <div class="table table5">
+              <h3 class="info_text">{{ page.roadmap_title5 }}</h3>
+              <p class="date_text">{{ page.roadmap_text5 }}</p>
+             </div>
+            <button class="button_enrollment">Хочу поступить!</button>
+      </div>
+</div>
+</div>
+
+    <section class="faq">
         <div class="container">
-            <h2>Последние новости</h2>
-            <div class="row">
-                {% for news in latest_news %}
-                <div class="col-md-4 mb-4">
-                    <div class="card">
-                        <div class="card-body">
-                            <h5 class="card-title">
-                                <a href="{{ news.url }}">{{ news.title }}</a>
-                            </h5>
-                            <p class="card-text">{{ news.specific.intro|richtext|truncatewords:20 }}</p>
-                            <small class="text-muted">{{ news.first_published_at|date:"d.m.Y" }}</small>
+            <h1 class="faq-sec-title">Вопросы и <span>ответы</span></h1>
+            <div class="faq-section-wrapper">
+                <div class="faq-side">
+                    <div class="faq-cards-row">
+                        <div class="faq-card">
+                            <div class="faq-text">
+                                <div class="faq-icon" style="background: #E91E63;"><i class="fa-solid fa-question"></i></div>
+                                <h3 class="faq-title">{{ page.faq1_title }}</h3>
+                                <p class="faq-desc">{{ page.faq1 }}</p>
+                            </div>
+                            <a href="#"><p class="faq-more">Подробнее →</p></a>
+                        </div>
+                        <div class="faq-card">
+                            <div class="faq-text">
+                                <div class="faq-icon" style="background: #FBC600;"><i class="fa-solid fa-ruble-sign"></i></div>
+                                <h3 class="faq-title">{{ page.faq2_title }}</h3>
+                                <p class="faq-desc">{{ page.faq2 }}</p>
+                            </div>
+                            <a href="#"><p class="faq-more">Подробнее →</p></a>
+                        </div>
+                        <div class="faq-card">
+                            <div class="faq-text">
+                                <div class="faq-icon" style="background: #5CA241;"><i class="fa-solid fa-house"></i></div>
+                                <h3 class="faq-title">{{ page.faq3_title }}</h3>
+                                <p class="faq-desc">{{ page.faq3 }}</p>
+                            </div>
+                            <a href="#"><p class="faq-more">Подробнее →</p></a>
+                        </div>
+                    </div>
+                    <div class="faq-popups">
+                        {% if page.extra_faq %}
+                            {% for block in page.extra_faq %}
+                                <div class="faq-popup">
+                                    <div class="popup-top">
+                                        <div class="popup-meta">
+                                            <div class="popup-icon">
+                                                <i class="fa-solid fa-question"></i>
+                                            </div>
+                                            <h3 class="popup-title">{{ block.value.question }}</h3>
+                                        </div>
+                                        <label for="toggle_extra_{{ forloop.counter }}" class="extend-popup">
+                                            <img src="{% static 'mainpage/img/plus.svg' %}" alt="">
+                                        </label>
+                                    </div>
+                                    <input type="checkbox" id="toggle_extra_{{ forloop.counter }}" class="popup-toggle" hidden>
+                                    <div class="popup-answer">
+                                        <p>{{ block.value.answer }}</p>
+                                    </div>
+                                </div>
+                            {% endfor %}
+                        {% endif %}
+                    </div>
+                    <div class="more-questions-banner">
+                        <h3 class="banner-title">Остались вопросы?</h3>
+                        <p class="banner-desc">Наша команда с радостью ответит на любые ваши вопросы - свяжитесь с нами удобным способом</p>
+                        <a href="#" class="banner-btn">Связаться</a>
+                    </div>
+                </div>
+                <img src="{% static 'mainpage/img/faq-illustration.png' %}" alt="">
+            </div>
+        </div>
+    </section>
+    <section class="contacts">
+        <div class="container">
+            <h1 class="contacts-sec-title">Контакты лицея</h1>
+            <div class="contacts-sec-underscore"></div>
+            <p class="contacts-subhead">Свяжитесь с нами любым удобным способом. Мы всегда рады ответить на ваши вопросы и помочь с поступлением!</p>
+            <div class="contacts-content-wrapper">
+                <div class="contacts-left">
+                    <div class="map">
+                        <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A8027fe6b963f45ef53bbde7f9310b8ab14512678906aad7ca391cda867c39282&amp;source=constructor" width="588" height="384" frameborder="0"></iframe>
+                        <div class="map-legend">
+                            <div class="address">
+                                <div class="map-icon">
+                                    <img src="{% static 'mainpage/img/mapicon.png' %}" alt="">
+                                </div>
+                                <p class="map-address">Иннополис, Квантовый бульвар 1</p>
+                            </div>
+                            <a href="https://yandex.ru/maps/-/CHW-zJp-" target="_blank">
+                                <div class="open-route">
+                                    <i class="fa-solid fa-route"></i>
+                                    <p>Маршрут</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="educ-dept-wrap">
+                        <div class="educ-top">
+                            <div class="educ-icon">
+                                <img src="{% static 'mainpage/img/openbook.svg' %}" alt="">
+                            </div>
+                            <h2 class="educ-title">Учебно-методический отдел</h2>
+                        </div>
+                        <div class="educ-staff-wrap">
+                            <div class="staff-avatar">
+                                <img src="{% static 'mainpage/img/avatar.png' %}" alt="">
+                            </div>
+                            <div class="staff-creds">
+                                <p class="staff-position">Руководитель</p>
+                                <p class="staff-name">Наталья Сидорова</p>
+                            </div>
+                        </div>
+                        <div class="educ-meta-wrap">
+                            <div class="educ-meta">
+                                <div class="educ-meta-content">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <a href="tel:+79271234577">+1 (234) 567-89-10</a>
+                                </div>
+                                <div class="educ-meta-content">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <a href="mailto:educ@mail.ru">educ@mail.ru</a>
+                                </div>
+                            </div>
+                            <div class="educ-documents">
+                                <div class="contact-document-wrap">
+                                    <a href="" class="contact-doc-icon icon-green">
+                                        <img src="{% static 'mainpage/img/doc.svg' %}" alt="">
+                                    </a>
+                                    <div class="contacts-doc-desc">
+                                        <h4>Методисты</h4>
+                                        <a href="mailto:a@mail.ru">methods@mail.ru</a>
+                                    </div>
+                                </div>
+                                <div class="contact-document-wrap">
+                                    <a href="" class="contact-doc-icon icon-yellow">
+                                        <img src="{% static 'mainpage/img/doc.svg' %}" alt="">
+                                    </a>
+                                    <div class="contacts-doc-desc">
+                                        <h4>Распорядок</h4>
+                                        <a href="mailto:a@mail.ru">schedule@mail.ru</a>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-                {% endfor %}
+                <div class="contacts-right">
+                    <div class="contact-right-wrap">
+                        <div class="educ-top">
+                            <div class="educ-icon enroll-icon">
+                                <img src="{% static 'mainpage/img/enrollcap.svg' %}" alt="">
+                            </div>
+                            <h2 class="educ-title">Приемная комиссия</h2>
+                        </div>
+                        <div class="educ-staff-wrap enroll-staff-wrap">
+                            <div class="staff-avatar">
+                                <img src="{% static 'mainpage/img/avatar.png' %}" alt="">
+                            </div>
+                            <div class="staff-creds">
+                                <p class="staff-position">Руководитель</p>
+                                <p class="staff-name">Наталья Сидорова</p>
+                            </div>
+                        </div>
+                        <div class="educ-meta enroll-meta">
+                            <div class="educ-meta-content enroll-meta-content">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+79271234577">+1 (234) 567-89-10</a>
+                            </div>
+                            <div class="educ-meta-content enroll-meta-content">
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:educ@mail.ru">enroll@mail.ru</a>
+                            </div>
+                        </div>
+                        <div class="working-hours-wrap">
+                            <i class="fa-solid fa-clock"></i>
+                            <div class="working-hours-content">
+                                <h3>Часы работы</h3>
+                                <div class="schedule">
+                                    <div class="weekdays">
+                                        <p>Пн-Чт:</p>
+                                        <p>Пт:</p>
+                                        <p>Сб-Вс</p>
+                                    </div>
+                                    <div class="hours">
+                                        <p>9:00 - 16:00</p>
+                                        <p>9:00 - 15:40</p>
+                                        <p>Выходной</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-right-wrap">
+                        <div class="educ-top">
+                            <div class="educ-icon career-icon">
+                                <img src="{% static 'mainpage/img/group.svg' %}" alt="">
+                            </div>
+                            <h2 class="educ-title">Отдел Кадров</h2>
+                        </div>
+                        <div class="educ-staff-wrap enroll-staff-wrap">
+                            <div class="staff-avatar">
+                                <img src="{% static 'mainpage/img/avatar.png' %}" alt="">
+                            </div>
+                            <div class="staff-creds">
+                                <p class="staff-position">Руководитель</p>
+                                <p class="staff-name">Наталья Сидорова</p>
+                            </div>
+                        </div>
+                        <div class="educ-meta enroll-meta">
+                            <div class="educ-meta-content career-meta-content">
+                                <i class="fa-solid fa-phone"></i>
+                                <a href="tel:+79271234577">+1 (234) 567-89-10</a>
+                            </div>
+                            <div class="educ-meta-content career-meta-content">
+                                <i class="fa-solid fa-envelope"></i>
+                                <a href="mailto:educ@mail.ru">job@mail.ru</a>
+                            </div>
+                        </div>
+                        <div class="educ-documents enroll-documents">
+                            <div class="contact-document-wrap">
+                                <a href="" class="contact-doc-icon icon-red">
+                                    <img src="{% static 'mainpage/img/doc.svg' %}" alt="">
+                                </a>
+                                <div class="contacts-doc-desc">
+                                    <h4>Трудоустройство</h4>
+                                    <a href="mailto:a@mail.ru">rabota@mail.ru</a>
+                                </div>
+                            </div>
+                            <div class="contact-document-wrap">
+                                <a href="" class="contact-doc-icon icon-blue">
+                                    <img src="{% static 'mainpage/img/info.svg' %}" alt="">
+                                </a>
+                                <div class="contacts-doc-desc">
+                                    <h4>Консультации</h4>
+                                    <a href="mailto:a@mail.ru">consult@mail.ru</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
+            <p class="contacts-info-text">По всем вопросам Вы можете обратиться в <span>приемную директора</span> по телефону <a href="tel:+79271234567">+7 (927) 555 35-35</a> или написав на почту <a href="mailto:director@mail.ru">director@mail.ru</a></p>
         </div>
     </section>
-    {% endif %}
-{% endblock %}
+    <script src="{% static 'mainpage/js/main.js' %}"></script>
+      <script>
+(function() {
+  const header = document.querySelector('.header');
+  header.style.position = 'relative';
+  header.style.height = '900px';
+  header.style.overflow = 'hidden';
+
+  const videoBg = document.createElement('div');
+  Object.assign(videoBg.style, {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    width: '100%',
+    height: '100%',
+    overflow: 'hidden',
+    zIndex: '0'
+  });
+
+  const video = document.createElement('video');
+  video.src = "{% if page.background_video %}{{ page.background_video.file.url }}{% else %}{% static 'mainpage/video/innopolis.mp4' %}{% endif %}";
+  video.muted = true;
+  video.autoplay = true;
+  video.playsInline = true;
+  Object.assign(video.style, {
+    position: 'absolute',
+    top: '50%',
+    left: '50%',
+    minWidth: '100%',
+    minHeight: '100%',
+    transform: 'translate(-50%, -50%)',
+    objectFit: 'cover'
+  });
+
+  const darkOverlay = document.createElement('div');
+  Object.assign(darkOverlay.style, {
+    position: 'absolute',
+    top: '0',
+    left: '0',
+    width: '100%',
+    height: '100%',
+    backgroundColor: 'rgba(0, 0, 0, 0.35)',
+    zIndex: '1'
+  });
+
+  video.addEventListener('ended', () => {
+    video.currentTime = 0;
+    video.play();
+  });
+
+  videoBg.appendChild(video);
+  header.prepend(videoBg);
+  header.prepend(darkOverlay);
+
+  video.play().catch(() => {
+    console.warn('Автовоспроизведение не сработало.');
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,6 +1,6 @@
 from django.http import HttpResponse, JsonResponse
 from django.shortcuts import render
-from .models import Admin, HomePage
+from .models import Admin
 
 from django.core.cache import cache
 import logging
@@ -82,5 +82,5 @@ def search_view(request):
         'results': results,
     })
 
-def mainpage(request):
+def inno(request):
     return render(request, 'index.html')
