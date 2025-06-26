@@ -37,7 +37,7 @@
     left: '0',
     width: '100%',
     height: '100%',
-    backgroundColor: 'rgba(0, 0, 0, 0.35)',
+    backgroundColor: 'rgba(0, 0, 0, 0.5)',
     zIndex: '1'
   });
 
@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 document.addEventListener('DOMContentLoaded', () => {
   const items = document.querySelectorAll('.roadmap__item');
-  const options = { threshold: 0.5 }; 
+  const options = { threshold: 0.3 }; 
 
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
