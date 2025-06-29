@@ -640,7 +640,7 @@ color: #FBC600;
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 33px;
+    gap: 60px 33px;
 }
 .event-card{
     width: 359px;
@@ -1834,7 +1834,7 @@ align-items: end;
     width: 359px;
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0px 5px 12px rgba(0,0,0,0.15);
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
     position: relative;
     box-sizing: border-box;
     display: flex;
@@ -1879,9 +1879,6 @@ align-items: end;
     cursor: pointer;
     color: white;
     transition: 0.5s ease;
-}
-
-.button-all-news a{
     text-decoration: none;
    color: white;
     font-weight: 500;
@@ -1904,7 +1901,6 @@ align-items: end;
     line-height: 144%;
     margin-top: 53px;
     display: block;
-    margin-left: 10px;
 }
 
 .news-more:hover > i{
@@ -2023,8 +2019,67 @@ align-items: end;
     font-size: 24px;
     font-weight: 400;
     color: white;
+    margin-top: 14px;
 }
 
 .news_newpage .telegram-cta{
     margin-bottom: 75px;
+}
+
+.last_news{
+    margin-top: 90px;
+}
+
+.news_newpage .title-underscore-news{
+     background: linear-gradient(90deg, #0136B5 62%, #00A2DC);
+}
+
+.main_news_сard{
+    width: 100%;
+    display: flex;
+    margin-top: 42px;
+    box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
+    border-radius: 21px;
+    padding: 30px 33px;
+}
+
+.main_news_card_imgcontainer{
+    width: 491px;
+    height: 343px;
+}
+.main_news_card_photo{
+    border-radius: 13px;
+}
+
+.main_news__card_text{
+    margin-left: 48px;
+    max-width: 468px;
+}
+
+.gradient_main_news_card{
+    display: inline-block;
+    background: linear-gradient(90deg, #E91E63, #EC7D00);
+    padding: 7px 308px 7px 20px;
+    border-radius: 43px;
+    color: white;
+    font-weight: 500;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.title_main_news_card{
+    background: linear-gradient(45deg, #000000, #0136B5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.paragraph_main_news_card{
+    color: rgba(0, 0, 0, 0.56);
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 87px;
 }
