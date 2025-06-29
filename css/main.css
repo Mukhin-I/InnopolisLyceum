@@ -638,6 +638,7 @@ color: #FBC600;
 .event-cards-row, .news-cards-row {
     margin-top: 75px;
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 33px;
 }
@@ -1872,15 +1873,20 @@ align-items: end;
 
 .button-all-news{
     background: linear-gradient(90deg, #0136B5 55%, #00A2DC);
-    color: white;
     padding: 10px 43px;
-    font-weight: 500;
-    font-size: 16px;
-    font-family: 'Montserrat';
     border-radius: 8px;
     margin-top: 52px;
     cursor: pointer;
+    color: white;
     transition: 0.5s ease;
+}
+
+.button-all-news a{
+    text-decoration: none;
+   color: white;
+    font-weight: 500;
+    font-size: 16px;
+    font-family: 'Montserrat';
 }
 
 .button-all-news i{
@@ -1994,4 +2000,31 @@ align-items: end;
 .news_card_date i{
     color: #00A2DC;
     margin-right: 5px;
+}
+
+.header_news{
+    background: url('../img/news_page_new.svg') no-repeat center top / cover;
+}
+
+.news_newpage{
+    background: url('../img/news_background_new.svg') no-repeat center top / cover;
+}
+
+.news_text_title{
+    font-size: 48px;
+    font-weight: 700;
+    color: white;
+}
+.news_text{
+    margin-top: 68px;
+    margin-bottom: 125px;
+}
+.news_paragraph{
+    font-size: 24px;
+    font-weight: 400;
+    color: white;
+}
+
+.news_newpage .telegram-cta{
+    margin-bottom: 75px;
 }
