@@ -976,8 +976,8 @@ color: #FBC600;
 }
 .news-card-badge {
     position: absolute;
-    top: 18px;
-    right: 18px;
+    top: 18px;    
+    right: 18px;  
     background: #E91E63;
     color: #fff;
     font-size: 14px;
@@ -1093,7 +1093,7 @@ color: #FBC600;
     top: 0;
     left: 0;
     width: 100%;
-    height: 100%;
+    height: 100%; 
     pointer-events: none;
 }
 .photo_up img {
@@ -1794,7 +1794,7 @@ color: #FBC600;
   padding: 27px 31px;
   font-weight: 700;
   cursor: pointer;
-}
+} 
 
 .roadmap {
   position: relative;
@@ -1873,7 +1873,7 @@ color: #FBC600;
   transform: translateY(-50%);
   width: auto;
   max-width: 450px;
-  padding: 28px 10px;
+  padding: 28px 10px; 
   font-size: 25px;
   font-weight: 700;
   color: #0136B5;
@@ -2051,7 +2051,7 @@ color: #FBC600;
   padding: 27px 31px;
   font-weight: 700;
   cursor: pointer;
-}
+} 
 
 
 .lyceum-image-stats {
@@ -2296,7 +2296,7 @@ color: #FBC600;
 
 .checkin_footer:hover{
     box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.25);
-}
+} 
 
 .input_container{
     margin-top: 20px;
