@@ -1,0 +1,49 @@
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<project version=\"4\">\r\n  <component name=\"AutoImportSettings\">\r\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\r\n  </component>\r\n  <component name=\"ChangeListManager\">\r\n    <list default=\"true\" id=\"277ab239-ef59-4874-8d94-974e46666e76\" name=\"Changes\" comment=\"mvp1 ready version\" />\r\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\r\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\r\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\r\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\r\n  </component>\r\n  <component name=\"Git.Settings\">\r\n    <option name=\"RECENT_BRANCH_BY_REPOSITORY\">\r\n      <map>\r\n        <entry key=\"$PROJECT_DIR$\" value=\"MVP1\" />\r\n      </map>\r\n    </option>\r\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\r\n  </component>\r\n  <component name=\"ProjectColorInfo\">{\r\n  &quot;associatedIndex&quot;: 2\r\n}</component>\r\n  <component name=\"ProjectId\" id=\"2yjvO9p4Lhwq7BVZmWgvyKOB36c\" />\r\n  <component name=\"ProjectLevelVcsManager\" settingsEditedManually=\"true\">\r\n    <ConfirmationsSetting value=\"2\" id=\"Add\" />\r\n  </component>\r\n  <component name=\"ProjectViewState\">\r\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\r\n    <option name=\"showLibraryContents\" value=\"true\" />\r\n  </component>\r\n  <component name=\"PropertiesComponent\"><![CDATA[{\r\n  \"keyToString\": {\r\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\r\n    \"git-widget-placeholder\": \"main\",\r\n    \"last_opened_file_path\": \"C:/KhramovPavel/Project/Python/InnoLyceum/mvp1/static/mainpage\",\r\n    \"settings.editor.selected.configurable\": \"vcs.Git\"\r\n  }\r\n}]]></component>\r\n  <component name=\"RecentsManager\">\r\n    <key name=\"CopyFile.RECENT_KEYS\">\r\n      <recent name=\"C:\\KhramovPavel\\Project\\Python\\InnoLyceum\\mvp1\\static\\mainpage\" />\r\n    </key>\r\n    <key name=\"MoveFile.RECENT_KEYS\">\r\n      <recent name=\"C:\\KhramovPavel\\Project\\Python\\InnoLyceum\\mvp1\\static\\mainpage\\js\" />\r\n      <recent name=\"C:\\KhramovPavel\\Project\\Python\\InnoLyceum\\mvp1\" />\r\n      <recent name=\"C:\\KhramovPavel\\Project\\Python\\InnoLyceum\" />\r\n      <recent name=\"C:\\KhramovPavel\\Project\\Python\\InnoLyceum\\mvp1\\static\\mainpage\" />\r\n      <recent name=\"C:\\KhramovPavel\\Project\\Python\\InnoLyceum\\mvp1\\mainpage\\templates\" />\r\n    </key>\r\n  </component>\r\n  <component name=\"SharedIndexes\">\r\n    <attachedChunks>\r\n      <set>\r\n        <option value=\"bundled-python-sdk-975db3bf15a3-31b6be0877a2-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.18034.82\" />\r\n      </set>\r\n    </attachedChunks>\r\n  </component>\r\n  <component name=\"SpellCheckerSettings\" RuntimeDictionaries=\"0\" Folders=\"0\" CustomDictionaries=\"0\" DefaultDictionary=\"application-level\" UseSingleDictionary=\"true\" transferred=\"true\" />\r\n  <component name=\"TaskManager\">\r\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\r\n      <changelist id=\"277ab239-ef59-4874-8d94-974e46666e76\" name=\"Changes\" comment=\"Ready authentification for admin panel. Correct redirection in views.py in authentificate and remove print.\" />\r\n      <created>1750360764354</created>\r\n      <option name=\"number\" value=\"Default\" />\r\n      <option name=\"presentableId\" value=\"Default\" />\r\n      <updated>1750360764354</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00001\" summary=\"mvp1 ready version without js\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1750364698962</created>\r\n      <option name=\"number\" value=\"00001\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00001\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1750364698962</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00002\" summary=\"mvp1 ready version\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1750364916534</created>\r\n      <option name=\"number\" value=\"00002\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00002\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1750364916536</updated>\r\n    </task>\r\n    <option name=\"localTasksCounter\" value=\"3\" />\r\n    <servers />\r\n  </component>\r\n  <component name=\"VcsManagerConfiguration\">\r\n    <MESSAGE value=\"mvp1 ready version without js\" />\r\n    <MESSAGE value=\"mvp1 ready version\" />\r\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"mvp1 ready version\" />\r\n  </component>\r\n</project>
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	
++++ b/.idea/workspace.xml	
+@@ -4,7 +4,7 @@
+     <option name="autoReloadType" value="SELECTIVE" />
+   </component>
+   <component name="ChangeListManager">
+-    <list default="true" id="277ab239-ef59-4874-8d94-974e46666e76" name="Changes" comment="mvp1 ready version" />
++    <list default="true" id="277ab239-ef59-4874-8d94-974e46666e76" name="Changes" comment="+video" />
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+@@ -29,14 +29,14 @@
+     <option name="hideEmptyMiddlePackages" value="true" />
+     <option name="showLibraryContents" value="true" />
+   </component>
+-  <component name="PropertiesComponent"><![CDATA[{
+-  "keyToString": {
+-    "RunOnceActivity.ShowReadmeOnStart": "true",
+-    "git-widget-placeholder": "main",
+-    "last_opened_file_path": "C:/KhramovPavel/Project/Python/InnoLyceum/mvp1/static/mainpage",
+-    "settings.editor.selected.configurable": "vcs.Git"
++  <component name="PropertiesComponent">{
++  &quot;keyToString&quot;: {
++    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
++    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
++    &quot;last_opened_file_path&quot;: &quot;C:/KhramovPavel/Project/Python/InnoLyceum/mvp1/static/mainpage&quot;,
++    &quot;settings.editor.selected.configurable&quot;: &quot;vcs.Git&quot;
+   }
+-}]]></component>
++}</component>
+   <component name="RecentsManager">
+     <key name="CopyFile.RECENT_KEYS">
+       <recent name="C:\KhramovPavel\Project\Python\InnoLyceum\mvp1\static\mainpage" />
+@@ -87,6 +87,7 @@
+   <component name="VcsManagerConfiguration">
+     <MESSAGE value="mvp1 ready version without js" />
+     <MESSAGE value="mvp1 ready version" />
+-    <option name="LAST_COMMIT_MESSAGE" value="mvp1 ready version" />
++    <MESSAGE value="+video" />
++    <option name="LAST_COMMIT_MESSAGE" value="+video" />
+   </component>
+ </project>
+\ No newline at end of file
