@@ -1,0 +1,185 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+h1, h2, h3, h4, h5, h6{
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body{
+    font-family: 'Montserrat', sans-serif;
+    font-style: normal;
+    color: #1d1d1d;
+}
+
+a {
+    text-decoration: none;
+}
+
+.container{
+    max-width: 1143px;
+    margin: 0 auto;
+}
+
+.content_inside_header {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.sponsor_text{
+  color: white;
+  margin-top: 33px;
+  margin-bottom: 167px;
+}
+.sponsor_text_title{
+    font-weight: 700;
+    font-size: 36px;
+    text-align: center;
+}
+.sponsor_paragraph{
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    max-width: 522px;
+    margin-top: 20px;
+}
+
+.hero_text {
+    position: relative;
+    z-index: 3;
+    margin-top: 300px;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1143px;
+}
+
+
+.list_header {
+    display: flex;
+    list-style-type: none;
+    font-size: 45px;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation_header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700; 
+}
+.menuopen_item:hover{
+    font-weight: 700;
+}
+.contacts_header {
+    display: flex;
+    justify-content: end;
+    margin: 54px auto 0;  
+}
+
+.main_link {
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+.main_link:hover,
+.has-submenu:hover > .main_link {
+    color: #FBC600;
+    text-decoration: 2px underline;
+    text-underline-offset: 5px;
+}
+
+.contacts_header_links {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    padding-left: 10px;
+}
+
+.header {
+    position: relative;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.header .content,
+.header .contacts_header,
+.header .navigation_header {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+.has-submenu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+     padding-bottom: 10px; 
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 50%;              
+    transform: translateX(-50%); 
+    margin: 0;
+    list-style: none;
+    background: #fff;
+    z-index: 10;
+    border-radius: 6px;
+    padding: 20px 18px;
+}
+
+
+.submenu.visible {
+    display: block;
+}
+
+.menuopen_item{
+    color: black;
+    font-size: 14px;
+    font-weight: 400;
+    position: relative;
+    max-width: 146px;
+    padding-bottom: 15px;      
+    margin-bottom: 15px;  
+    text-decoration: none;
+    display: block;      
+    width: 146px;              
+    text-align: left;       
+    border-bottom: 1px solid black;
+}
+
+.submenu li:last-child > a.menuopen_item {
+    border-bottom: none;
+    margin: 0;
+    padding-bottom: 0px;
+}
+
+
+.header_sponsorship{
+    background: url('../img/sponsorship_header_bg.svg') no-repeat center top / cover;
+
+}
