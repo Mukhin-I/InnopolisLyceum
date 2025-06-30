@@ -118,7 +118,7 @@ a {
     transition: 0.3s ease;
 }
 
-.main_link:hover {
+.main_link:hover, .has-submenu:hover > .main_link {
     color: #FBC600;
     text-decoration: 2px underline;
     text-underline-offset: 5px;
@@ -152,6 +152,7 @@ a {
     align-items: center;
     justify-content: center;
     position: relative;
+    padding-bottom: 10px;
 }
 .hero_text span {
     color: #f0c000;
@@ -249,17 +250,15 @@ a {
 .submenu {
     display: none;
     position: absolute;
-    top: 150%;
-    left: 1px;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
     margin: 0;
     list-style: none;
-    background: #F8FAFC;
-    //border: 1px solid #ddd;
-    max-width: 200px;
+    background: #fff;
     z-index: 10;
-    border-radius: 10px;
-    padding: 0 25px 15px 15px;
-    box-shadow: 0 10px 20px 0 rgba(251, 198, 0, 0.1);
+    border-radius: 6px;
+    padding: 20px 18px;
 }
 
 
@@ -270,25 +269,26 @@ a {
 .menuopen_item{
     color: black;
     font-size: 14px;
+    font-weight: 400;
     position: relative;
-    max-width: 120px;
+    max-width: 146px;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    text-decoration: none;
+    display: block;
+    width: 146px;
+    text-align: left;
+    border-bottom: 1px solid black;
 }
 
-.submenu a.menuopen_item {
-    text-decoration: none;
-    display: inline-block;      /* чтобы ширину можно было задать */
-    width: 120px;               /* вот это — длина линии для всех */
-    text-align: left;         /* центрируем текст внутри */
-    padding-bottom: 25px;        /* отступ над линией, по желанию */
-    border-bottom: 1px solid rgba(0, 0, 0, 0.16);
-    font-weight: 500;
-    padding-top: 25px;
-    font-size: 13px;
-    color: rgba(0, 0, 0, 0.65);
+.menuopen_item:hover{
+    font-weight: 700;
 }
 
 .submenu li:last-child > a.menuopen_item {
     border-bottom: none;
+    margin: 0;
+    padding-bottom: 0px;
 }
 .block_container3{
     background-color: #fff;
@@ -1053,10 +1053,10 @@ color: #FBC600;
     margin-top: 22px;
 }
 .news-card-event{
-    color: #5CA241;
-    background-color: rgba(92, 162, 65, 0.16);
+    color: rgba(255, 255, 255, 0.75);
+    background-color: #5CA241;
     font-family: 'Montserrat';
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 500;
     border-radius: 19px;
     padding: 5px 11px;
@@ -1065,10 +1065,10 @@ color: #FBC600;
 }
 
 .news-card-important{
-    color: #E91E63;
-    background-color: rgba(233, 30, 99, 0.16);
+    color: rgba(255, 255, 255, 0.75);
+    background-color: #E91E63;
     font-family: 'Montserrat';
-    font-size: 11px;
+    font-size: 14px;
     font-weight: 500;
     border-radius: 19px;
     padding: 5px 11px;
@@ -1803,8 +1803,7 @@ color: #FBC600;
   background: url('../img/regularBg.svg') no-repeat center top / cover;
 }
 .roadmap__title {
-  font-size: 37.5px;
-  font-family: "GetVoIPGrotesque";
+  font-size: 50px;
   margin-bottom: 94px;
 }
 .roadmap__list {
@@ -1815,8 +1814,8 @@ color: #FBC600;
   max-width: 600px;
   display: flex;
   flex-direction: column;
-  gap: 100px;
-  margin-bottom: 120px;
+  gap: 60px;
+  margin-bottom: 50px;
 }
 .roadmap__list::before {
   content: "";
@@ -1873,34 +1872,28 @@ color: #FBC600;
   transform: translateY(-50%);
   width: auto;
   max-width: 450px;
-  padding: 28px 10px; 
-  font-size: 25px;
+  padding: 20px 30px;
+  font-size: 20px;
   font-weight: 700;
   color: #0136B5;
   background: #FFF;
   border: 1.5px solid #0136B5;
   border-radius: 25px;
   text-align: center;
-  transition: 0.6 ease;
+  transition: 0.6s ease;
 }
-
-
-.roadmap__content p small {
-    font-size: 20px;
-}
-
 
 .roadmap__content:hover {
-    box-shadow: 0 10px 20px 0 rgba(1, 54, 181, 0.1);
+    box-shadow: 0 13px 20px 0 rgba(1, 54, 181, 0.3);
 }
 
 .roadmap__content p{
-    width: 298px;
+    width: 230px;
 }
 .roadmap__content small {
   display: block;
   margin-top: 12px;
-  font-size: 30px;
+  font-size: 20px;
   font-weight: 400;
   color: #000;
 }
