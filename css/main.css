@@ -1821,7 +1821,7 @@ color: #FBC600;
 .roadmap__list::before {
   content: "";
   position: absolute;
-  top: 0; bottom: 0;
+  top: 80px; bottom: 80px;
   left: 50%;
   width: 2px;
   background: #DDD;
