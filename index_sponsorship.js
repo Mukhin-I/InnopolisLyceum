@@ -28,3 +28,25 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+document.addEventListener("DOMContentLoaded", function () {
+  const buttons = document.querySelectorAll(".choose_variant_gathered");
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", function () {
+      const card = button.closest(".sponsorship-card");
+      const title = card.querySelector(".sponsorship-card-content_title")?.innerText.trim();
+      const goal = card.querySelector(".goal_gathered")?.innerText.trim();
+
+      const variantText = document.querySelector(".paragraph_chosen_variant");
+      const goalText = document.querySelector(".goal_number_chosen");
+
+      if (variantText && goalText) {
+        variantText.textContent = `Выбран вариант: ${title}`;
+        goalText.textContent = goal;
+      }
+
+      const formSection = document.getElementById("sponsorship-form");
+      formSection.scrollIntoView({ behavior: "smooth" });
+    });
+  });
+});
