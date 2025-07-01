@@ -191,62 +191,6 @@ a {
     z-index: 2;
     color: white;
 }
-
-.text_container2{
-    color: white;
-    display: flex;
-    gap: 132px;
-    margin-bottom: 250px;
-}
-
-.text_span_container2{
-    font-size: 96px;
-    padding-bottom: 30px;
-}
-
-.text_oneblock{
-    text-align: center;
-}
-
-.logo_container2{
-    margin-bottom: 78px;
-}
-
-.text_paragraph_container2{
-    font-size: 30px;
-}
-
-.container2{
-    background-color: #0136B5;
-    padding: 80px 0;
-    position: relative;
-    height: 600px;
-    overflow: hidden;
-}
-
-.circles_container2{
-    position: absolute;
-    display: inline-block;
-    z-index:1;
-    top: 0;
-    right:-170px;
-    width: 411px;
-    height: 494px;
-}
-
-/* .square_container2{
-  position: absolute;
-  bottom: -100px;
-  left: -180px;
-  width: 500px;
-  height: 400px;
-} */
-
-.block_container2{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-}
 .submenu {
     display: none;
     position: absolute;
