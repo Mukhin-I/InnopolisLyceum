@@ -290,26 +290,10 @@ a {
     margin: 0;
     padding-bottom: 0px;
 }
-.block_container3{
-    background-color: #fff;
-    margin-bottom: 70px;
-}
-.container3{
-    position: relative;
+.director_video{
+    background: url('../img/video_background.svg') no-repeat center top / cover;
 }
 
-.orangefigure_container3{
-    position: absolute;
-    left:-50px;
-    bottom:-50px;
-}
-
-
-.greenfigure_container3{
-    position: absolute;
-    right: 0;
-    bottom:0px;
-}
 
 .video-section {
     display: flex;
@@ -321,10 +305,10 @@ a {
 .video-container {
     position: relative;
     width: 100%;
-    max-width: 1143px;
+    max-height: 530px;
     aspect-ratio: 16/9;
     overflow: hidden;
-    border-radius: 20px;
+    border-radius: 30px;
     box-shadow: 0 20px 40px rgba(0,0,0,0.15);
     cursor: pointer;
 }
@@ -351,49 +335,44 @@ a {
     opacity: 0;
 }
 
-
 .title_director{
     color: #0136B5;
     font-size: 24px;
-    margin-left: 25px;
+    margin-left: 26px;
 }
 
 .paragraph_director{
     color: gray;
-    font-size: 16px;
+    font-size: 14px;
     font-weight: 400;
     margin-left: 25px;
-    margin-bottom: 35px;
 }
 .text_director{
     border-left: 3px solid #0136B5;
+    height: 66px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.divparagraph_text_afterdirector {
+  padding: 18px 40px;
+  margin-top: 18px;
+  margin-bottom: 56px;
+  background-image:
+    url('../img/one_quote.svg'),
+    url('../img/one_quote.svg');
+  background-repeat: no-repeat, no-repeat;
+  background-position: top left, bottom right;
+  background-size: 39px 36px, 39px 36px;
+  max-width: 500px;
 }
 .paragraph_text_afterdirector{
     color: #000000;
     font-size: 20px;
-    max-width: 470px;
-    margin-left: 26px;
-    margin-bottom: 70px;
-    position: relative;
-    padding-top: 30px;
-    padding-left: 15px;
-}
+    font-weight: 500;
+} 
 
-.quotes{
-    position: absolute;
-    top: 100%;
-    left: 470px;
-}
-
-.quotes1{
-    position: absolute;
-    top: 100%;
-    left: 470px;
-}
-
-.quotes2{
-    position: absolute;
-}
 
 /*------------------------------------------------------------------------------------------*/
 
