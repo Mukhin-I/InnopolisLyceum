@@ -386,11 +386,24 @@ background-color: #0136B5;
 }
 
 .input_form_sponsorship{
-    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.23);
     width: 100%;
-    color: rgba(0, 0, 0, 0.23);
     font-family: 'Montserrat';
-    
+    padding-bottom: 13px;
+    padding-top: 13px;
+    padding-left: 6px;
+    margin-top: 36px;
+    outline: none;
+}
+
+.input_form_sponsorship:first-child{
+    margin-top: 0 !important;
+}
+
+.input_form_sponsorship::placeholder{
+    color:rgba(0, 0, 0, 0.23);
+    font-size: 14px;
+    font-weight: 400;
 }
 
 .chosen_variant{
@@ -402,6 +415,7 @@ background-color: #0136B5;
     background: #F8FAFC;
     border-radius: 10px;
     margin-bottom: 61px;
+    border-left: 6px solid #5CA241;
 }
 
 .paragraph_chosen_variant{
@@ -442,4 +456,10 @@ background-color: #0136B5;
     padding: 14px 298px;
     border-radius: 8px;
     margin-top: 56px;
+    cursor: pointer;
+    transition: 0.4s ease;
+}
+
+.send_form:hover{
+    box-shadow: 0px 5px 10px 0px #E91E63;
 }
