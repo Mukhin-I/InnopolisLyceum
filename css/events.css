@@ -20,7 +20,7 @@
 }
 
 .events-section {
-    background: url('../img/eventsBg.png') no-repeat center top;
+    background: url('../img/eventsBg.png') no-repeat center top / cover;
     padding-bottom: 85px;
 }
 
