@@ -2,6 +2,15 @@
     color: #000;
 }
 
+.new-link:hover,
+.has-submenu:hover > .new-link{
+    background: linear-gradient(90deg, #000, #0136B5 98%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    width: fit-content;
+}
+
 .schedule-section {
     padding-bottom: 40px;
     background: url("../img/fixedBg.png") no-repeat center top / cover;
