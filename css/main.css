@@ -2171,11 +2171,12 @@ color: #FBC600;
 
 .photo_footer{
      background: url('../img/footer_photo.svg') no-repeat center top / cover;
+     height: 325px;
      display: flex;
      flex-direction: column;
      justify-content: start;
      padding: 26px 0px 35px 24px;
-     margin-bottom: 65px;
+     margin-bottom: 71px;
 }
 
 .title_footer{
