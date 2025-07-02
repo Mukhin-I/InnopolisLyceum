@@ -5,6 +5,8 @@
 
 ## Acceptance Criteria
 
-GIVEN: <!-- Context / Precondition -->  
-WHEN: <!-- Action -->  
+GIVEN: <!-- Context / Precondition -->
+
+WHEN: <!-- Action -->
+
 THEN: <!-- Expected Outcome -->
