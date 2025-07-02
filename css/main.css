@@ -2246,18 +2246,16 @@ color: #FBC600;
 
 .first_list_footer{
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
    list-style-type: none;
-   margin-right: 96px;
+   justify-content: space-between;
 }
 
 .footer_tglink{
     margin-right: 17px;
 }
-
 .footer_navigation{
     display: flex;
+    flex-direction: column;
     margin-bottom: 39px;
 }
 
@@ -2271,14 +2269,18 @@ color: #FBC600;
     font-weight: 700;
     font-size: 17px;
 }
-.list_menu{
+.second_list_footer{
     display: flex;
-    flex-direction: column;
-    gap: 15px;
+    margin-top: 60px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.arrow_beginning{
+    margin-top: 20px;
 }
 .second_list_item{
     font-weight: 500;
-    font-size: 16px;
+    font-size: 18px;
     transition: 0.2s ease;
     display: inline-block;
     text-decoration: none;
