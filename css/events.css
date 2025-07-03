@@ -29,8 +29,9 @@
 }
 
 .events-section {
-    background: url('../img/eventsBg.png') no-repeat center top / cover;
+    background: url('../img/eventsBg.png') center top / cover;
     padding-bottom: 85px;
+    background-size: 100%;
 }
 
 .events-tag {
