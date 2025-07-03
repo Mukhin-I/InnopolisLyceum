@@ -125,7 +125,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 document.addEventListener('DOMContentLoaded', () => {
   const items = document.querySelectorAll('.roadmap__item');
-  const options = { threshold: 0.5 }; 
+  const options = { threshold: 0.3 }; 
 
   const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
