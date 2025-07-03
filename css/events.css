@@ -2,6 +2,15 @@
     color: #000;
 }
 
+.new-link:hover,
+.has-submenu:hover > .new-link{
+    background: linear-gradient(90deg, #000, #0136B5 98%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    width: fit-content;
+}
+
 .user-icon {
     padding: 10px;
 }
@@ -20,8 +29,9 @@
 }
 
 .events-section {
-    background: url('../img/eventsBg.png') no-repeat center top;
+    background: url('../img/eventsBg.png') center top / cover;
     padding-bottom: 85px;
+    background-size: 100%;
 }
 
 .events-tag {
