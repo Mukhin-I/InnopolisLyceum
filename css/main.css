@@ -26,6 +26,11 @@ body{
     color: #1d1d1d;
 }
 
+.out_of_header{
+    background: url('../img/main_page_background_new.svg') no-repeat center top / cover;
+     background-size: 110%;
+}
+
 a {
     text-decoration: none;
 }
@@ -251,9 +256,6 @@ a {
 .submenu li:last-child > a.menuopen_item {
     border-bottom: none;
 }
-.director_video{
-    background: url('../img/video_background.svg') no-repeat center top / cover;
-}
 
 
 .video-section {
@@ -338,7 +340,6 @@ a {
 /*------------------------------------------------------------------------------------------*/
 
 .about-block {
-    background: url('../img/aboutBlockBackground.png') no-repeat center top / cover;
     padding-top: 84px;
     padding-bottom: 47px;
 }
@@ -466,7 +467,6 @@ color: #FBC600;
     height: 600px;
     overflow: hidden;
     background: url('../img/numbers_background.svg') no-repeat center top / cover;
-
 }
 
 
@@ -670,7 +670,6 @@ color: #FBC600;
 }
 
 .coming-events {
-    background: url('../img/aboutBlockBackground.png') no-repeat center top / cover;
     padding-top: 51px;
     padding-bottom: 60px;
 }
@@ -893,7 +892,6 @@ color: #FBC600;
 }
 
 .news{
-     background: url('../img/news.svg') no-repeat center top / cover;
 }
 
 
@@ -1067,7 +1065,6 @@ color: #FBC600;
 
 
 .faq {
-    background: url('../img/FAQbg.png') no-repeat center top / cover;
     padding-top: 60px;
     padding-bottom: 210px;
 }
@@ -1291,7 +1288,6 @@ color: #FBC600;
 }
 
 .contacts {
-    background: url('../img/contactsBg.png') no-repeat center top / cover;
     padding-top: 60px;
     padding-bottom: 90px;
 }
@@ -1740,7 +1736,6 @@ color: #FBC600;
   position: relative;
   padding: 80px 0;
   text-align: center;
-  background: url('../img/regularBg.svg') no-repeat center top / cover;
 }
 .roadmap__title {
   font-size: 50px;
@@ -1988,7 +1983,6 @@ color: #FBC600;
 
 
 .lyceum-image-stats {
-    background: url('../img/aboutBlockBackground.png') no-repeat center top / cover;
     padding-top: 63px;
     padding-bottom: 27px;
 }
