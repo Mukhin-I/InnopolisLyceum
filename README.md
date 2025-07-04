@@ -168,7 +168,35 @@ To ensure consistency and traceability, follow these rules when opening a Merge 
 
 [Git Workflow Diagram in Mermaid](https://www.mermaidchart.com/app/projects/dfc650c3-3a65-4556-9b83-ab29c1f97555/diagrams/5e590f42-9b4f-4719-a449-d93ca69aa8f7/version/v0.1/edit)
 
+### Secrets Management
 
+Our project handles sensitive information such as passwords, API keys, and configuration secrets with strong security measures to prevent accidental exposure.
+
+- Secrets are stored primarily in a `.env` file containing sensitive configuration for services like PostgreSQL and Redis.
+- Before pushing code to the repository, the `.env` file is encrypted using **SOPS** with an asymmetric encryption algorithm to ensure confidentiality.
+- The **private decryption key** is securely stored in **1Password**, a trusted secrets and password management tool.
+- When developers work locally, they decrypt the `.env` file using **SOPS** and the private key retrieved from **1Password**.
+- This workflow guarantees that encrypted secrets are safe in version control while allowing secure local access for development.
+
+## Quality assurance
+
+### Quality attribute scenarios
+
+Detailed quality attribute scenarios describing the quality requirements and tests for this project can be found in the [quality attribute scenarios documentation](docs/quality-assurance/quality-attribute-scenarios.md).
+
+### Automated tests
+
+We use **Pytest** as the primary testing framework for this project.
+
+#### Types of tests implemented
+
+- **Unit tests**: 5 tests covering individual functions and components to ensure correctness at the smallest scope.
+- **Integration tests**: 5 tests verifying the interaction between components and external systems such as the CMS and database.
+
+#### Location of tests in the repository
+
+All unit and integration tests are located in the file:  
+[`innolyceum/lyceum/mainpage/tests/unit_tests.py`](innolyceum/lyceum/mainpage/tests/unit_tests.py)
 
 ## Build and deployment
 
