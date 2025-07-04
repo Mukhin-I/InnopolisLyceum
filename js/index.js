@@ -87,23 +87,29 @@ document.addEventListener('DOMContentLoaded', () => {
 
 document.addEventListener('DOMContentLoaded', () => {
   const counters = document.querySelectorAll('.text_span_numbers');
-  const duration = 2000; 
+  const duration = 2000;
 
   function startAllCounters() {
+    const startTime = performance.now();
+
     counters.forEach(counter => {
       const target = +counter.getAttribute('data-target');
-      let count = 0;
-      const stepTime = Math.max(Math.floor(duration / target), 10);
+      const start = 0;
 
-      function update() {
-        count += 1;
-        counter.textContent = count;
-        if (count < target) {
-          setTimeout(update, stepTime);
+      function update(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const value = Math.floor(progress * target);
+        counter.textContent = value;
+
+        if (progress < 1) {
+          requestAnimationFrame(update);
+        } else {
+          counter.textContent = target; 
         }
       }
 
-      update();
+      requestAnimationFrame(update);
     });
   }
 
@@ -112,14 +118,13 @@ document.addEventListener('DOMContentLoaded', () => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         startAllCounters();
-        obs.disconnect(); 
+        obs.disconnect();
       }
     });
   }, { threshold: 0.5 });
 
   io.observe(section);
 });
-
 
 
 
