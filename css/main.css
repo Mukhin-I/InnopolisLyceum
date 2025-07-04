@@ -130,7 +130,6 @@ a {
 
 .main_link:hover,
 .has-submenu:hover > .main_link {
-    /*color: #FBC600;*/
     background: linear-gradient(90deg, #fff, #FBC600 98%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -208,6 +207,13 @@ a {
     z-index: 2;
     color: white;
 }
+
+.content_inside_header{
+    position: relative;
+    z-index: 1;
+}
+
+
 .submenu {
     display: none;
     position: absolute;
@@ -216,9 +222,9 @@ a {
     margin: 0;
     list-style: none;
     background: #fff;
-    z-index: 10;
+    z-index: 10000;
     border-radius: 6px;
-    padding: 20px 18px;
+    padding: 0 20px;
 }
 
 
@@ -228,29 +234,22 @@ a {
 
 .menuopen_item{
     color: black;
-    font-size: 14px;
-    font-weight: 400;
     position: relative;
     max-width: 146px;
-    padding-bottom: 15px;
-    margin-bottom: 15px;
     text-decoration: none;
-    display: inline-block;      /* чтобы ширину можно было задать */
-    width: 120px;               /* вот это — длина линии для всех */
-    text-align: left;         /* центрируем текст внутри */
-    padding-bottom: 25px;        /* отступ над линией, по желанию */
+    display: block;      
+    width: 120px;             
+    text-align: left;        
     border-bottom: 1px solid rgba(0, 0, 0, 0.16);
     font-weight: 500;
-    padding-top: 25px;
     font-size: 13px;
     color: rgba(0, 0, 0, 0.65);
     transition: 0.3s ease;
+    padding: 20px 0;
 }
 
 .submenu li:last-child > a.menuopen_item {
     border-bottom: none;
-    margin: 0;
-    padding-bottom: 0px;
 }
 .director_video{
     background: url('../img/video_background.svg') no-repeat center top / cover;
