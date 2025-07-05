@@ -239,3 +239,28 @@ You can view all CI pipeline runs and logs in the [GitLab Pipelines page](https:
 #### Deployment Logs and Status
 
 You can track deployment logs and status in the same [GitLab Pipelines page](https://gitlab.pg.innopolis.university/p.khramov/innolyceum/-/pipelines). Look for the `deploy` stage or job at the bottom of each pipeline.
+
+## Architecture
+
+### Static view
+
+The system architecture is illustrated in a [UML Component Diagram](docs/architecture/static-view)
+
+- **Django** handles core logic, **Wagtail** manages content, and **connectors** abstract DB/cache access.
+- Components have clear responsibilities, making the codebase easy to modify, test, and analyze.
+- Loose coupling allows parts to evolve independently, improving maintainability and scalability.
+
+### Dynamic view
+
+The dynamic behavior of our system is illustrated using a [UML Sequence Diagram](docs/architecture/dynamic-view), showcasing the events page request flow. This non-trivial scenario involves Wagtail, Redis, Django, and Postgres, demonstrating multiple transactions and our cache-first strategy.
+
+**Performance (based on integration tests):**
+
+- Main page response time:
+  - With cache: ~1 second
+  - Without cache: ~2 seconds
+- Events list (AJAX): ~1 second
+
+These results confirm that our caching strategy significantly improves responsiveness and meets our performance requirements.
+
+
