@@ -245,7 +245,7 @@ You can track deployment logs and status in the same [GitLab Pipelines page](htt
 
 The system architecture is illustrated in a [UML Component Diagram](docs/architecture/static-view)
 
-- **Django** handles core logic, **Wagtail** manages content, and **connectors** abstract DB/cache access.
+- **Django** handles core logic, **Wagtail** manages content, and connectors manage access to DB/cache.**Django** handles core logic, **Wagtail** manages content, and **connectors** abstract DB/cache access.
 - Components have clear responsibilities, making the codebase easy to modify, test, and analyze.
 - Loose coupling allows parts to evolve independently, improving maintainability and scalability.
 
@@ -323,8 +323,3 @@ To add new content:
 - Click the ➕ next to **"Мероприятия" (Events)** or **"Страница новостей" (News Page)** to create a new item.
 - Fill in the fields, save, and publish.
 - The new content will appear immediately on the site.
-
-
-
-
-
