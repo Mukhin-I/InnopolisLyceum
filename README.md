@@ -1,3 +1,88 @@
+## Usage
+
+### Public User Access
+
+Once deployed, your MVP v2 is available at the main website:  
+🌐 [Visit the site](https://innolyceum.ddns.net/)
+
+Users can:
+
+- Scroll through the **main page**, which includes featured content.
+- Navigate to:
+  - **Мероприятия** (Events) – view upcoming events.
+  - **Новости** (News) – view the latest news
+  - **О лицее** (About Lyceum), which contains:
+    - **Общая информация** – General Information
+    - **Педагогический состав** – Teaching Staff
+    - **Достижения** – Achievements
+  - **Спонсорство** (Donation) – for sponsorship information.
+
+All pages are reachable via the header or footer for a seamless browsing experience.
+
+---
+
+### Admin Access (Content Editing)
+
+Administrators can log in to the Wagtail CMS to manage content:
+
+1. Go to: [https://innolyceum.ddns.net/admin](https://innolyceum.ddns.net/admin)
+2. Use the following credentials:
+   - **Login**: `pavel`
+   - **Password**: `123`
+
+3. After login:
+   - Navigate to **"Страницы" (Pages)**.
+   - Open the **"Главная" (Main)** folder.
+   - Choose a page to edit, update fields, save, and publish changes.
+
+To add new content:
+
+- Click the ➕ next to **"Мероприятия" (Events)** or **"Страница новостей" (News Page)** to create a new item.
+- Fill in the fields, save, and publish.
+- The new content will appear immediately on the site.
+
+## Architecture
+
+### Static view
+
+The system architecture is illustrated in a [UML Component Diagram](docs/architecture/static-view)
+
+- **Django** handles core logic, **Wagtail** manages content, and connectors manage access to DB/cache.**Django** handles core logic, **Wagtail** manages content, and **connectors** abstract DB/cache access.
+- Components have clear responsibilities, making the codebase easy to modify, test, and analyze.
+- Loose coupling allows parts to evolve independently, improving maintainability and scalability.
+
+### Dynamic view
+
+The dynamic behavior of our system is illustrated using a [UML Sequence Diagram](docs/architecture/dynamic-view), showcasing the events page request flow. This non-trivial scenario involves Wagtail, Redis, Django, and Postgres, demonstrating multiple transactions and our cache-first strategy.
+
+**Performance (based on integration tests):**
+
+- Main page response time:
+  - With cache: ~1 second
+  - Without cache: ~2 seconds
+- Events list (AJAX): ~1 second
+
+These results confirm that our caching strategy significantly improves responsiveness and meets our performance requirements.
+
+### Deployment view
+
+Our system is deployed using a containerized architecture to support modularity and scalability.  
+[Deployment Diagram](docs/architecture/deployment-view)
+
+**Deployment Overview:**
+
+- The application runs on a Linux Debian “Bookworm” server for stability and security.
+- The system is split into **three containers**:
+  1. **Web container** – hosts Django and Wagtail (main app logic and CMS).
+  2. **PostgreSQL container** – handles persistent data storage.
+  3. **Redis container** – manages caching to boost performance.
+
+**Deployment Notes for the Customer:**
+
+- Use Docker or Docker Compose to launch all services with isolated configurations.
+- Each service can be updated or scaled independently, reducing downtime and complexity.
+- This setup allows future infrastructure changes (e.g. moving DB to managed service) with minimal app-side changes.
+
 ## Development
 
 ### Kanban board
@@ -238,88 +323,3 @@ You can view all CI pipeline runs and logs in the [GitLab Pipelines page](https:
 #### Deployment Logs and Status
 
 You can track deployment logs and status in the same [GitLab Pipelines page](https://gitlab.pg.innopolis.university/p.khramov/innolyceum/-/pipelines). Look for the `deploy` stage or job at the bottom of each pipeline.
-
-## Architecture
-
-### Static view
-
-The system architecture is illustrated in a [UML Component Diagram](docs/architecture/static-view)
-
-- **Django** handles core logic, **Wagtail** manages content, and connectors manage access to DB/cache.**Django** handles core logic, **Wagtail** manages content, and **connectors** abstract DB/cache access.
-- Components have clear responsibilities, making the codebase easy to modify, test, and analyze.
-- Loose coupling allows parts to evolve independently, improving maintainability and scalability.
-
-### Dynamic view
-
-The dynamic behavior of our system is illustrated using a [UML Sequence Diagram](docs/architecture/dynamic-view), showcasing the events page request flow. This non-trivial scenario involves Wagtail, Redis, Django, and Postgres, demonstrating multiple transactions and our cache-first strategy.
-
-**Performance (based on integration tests):**
-
-- Main page response time:
-  - With cache: ~1 second
-  - Without cache: ~2 seconds
-- Events list (AJAX): ~1 second
-
-These results confirm that our caching strategy significantly improves responsiveness and meets our performance requirements.
-
-### Deployment view
-
-Our system is deployed using a containerized architecture to support modularity and scalability.  
-[Deployment Diagram](docs/architecture/deployment-view)
-
-**Deployment Overview:**
-
-- The application runs on a Linux Debian “Bookworm” server for stability and security.
-- The system is split into **three containers**:
-  1. **Web container** – hosts Django and Wagtail (main app logic and CMS).
-  2. **PostgreSQL container** – handles persistent data storage.
-  3. **Redis container** – manages caching to boost performance.
-
-**Deployment Notes for the Customer:**
-
-- Use Docker or Docker Compose to launch all services with isolated configurations.
-- Each service can be updated or scaled independently, reducing downtime and complexity.
-- This setup allows future infrastructure changes (e.g. moving DB to managed service) with minimal app-side changes.
-
-## Usage
-
-### Public User Access
-
-Once deployed, your MVP v2 is available at the main website:  
-🌐 [Visit the site](https://innolyceum.ddns.net/)
-
-Users can:
-
-- Scroll through the **main page**, which includes featured content.
-- Navigate to:
-  - **Мероприятия** (Events) – view upcoming events.
-  - **Новости** (News) – view the latest news
-  - **О лицее** (About Lyceum), which contains:
-    - **Общая информация** – General Information
-    - **Педагогический состав** – Teaching Staff
-    - **Достижения** – Achievements
-  - **Спонсорство** (Donation) – for sponsorship information.
-
-All pages are reachable via the header or footer for a seamless browsing experience.
-
----
-
-### Admin Access (Content Editing)
-
-Administrators can log in to the Wagtail CMS to manage content:
-
-1. Go to: [https://innolyceum.ddns.net/admin](https://innolyceum.ddns.net/admin)
-2. Use the following credentials:
-   - **Login**: `pavel`
-   - **Password**: `123`
-
-3. After login:
-   - Navigate to **"Страницы" (Pages)**.
-   - Open the **"Главная" (Main)** folder.
-   - Choose a page to edit, update fields, save, and publish changes.
-
-To add new content:
-
-- Click the ➕ next to **"Мероприятия" (Events)** or **"Страница новостей" (News Page)** to create a new item.
-- Fill in the fields, save, and publish.
-- The new content will appear immediately on the site.
