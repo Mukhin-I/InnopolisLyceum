@@ -91,8 +91,8 @@ All work begins with the creation of a GitLab issue. To ensure clarity, consiste
 
 ##### Creating Branches
 - Frontend developers create branches from the latest `FrontEnd` branch.
-- Backend developers create branches from the latest `main` branch.
-- Always sync your base branch (`frontend` or `main`) before creating a new branch to avoid conflicts.
+- Backend developers create branches from the latest `back_dev` branch.
+- Always sync your base branch (`frontend` `back_dev` or `main`) before creating a new branch to avoid conflicts.
 
 ##### Naming Branches
 - Use these branch name formats:
@@ -107,7 +107,7 @@ All work begins with the creation of a GitLab issue. To ensure clarity, consiste
 - Merge only via GitLab Merge Requests (MRs).
 - Before merging:
   - Get at least one approval from a reviewer.
-  - Update your branch with the latest changes from `FrontEnd` or `main` as applicable.
+  - Update your branch with the latest changes from `FrontEnd` `back_dev`, or `main` as applicable.
 - Delete branches after merging.
 
 
@@ -135,7 +135,7 @@ All work begins with the creation of a GitLab issue. To ensure clarity, consiste
 
 To ensure consistency and traceability, follow these rules when opening a Merge Request (MR) for an issue:
 
-- **Always create an MR from a feature or bugfix branch to the appropriate base branch** (`FrontEnd` or `main`, depending on your role).
+- **Always create an MR from a feature or bugfix branch to the appropriate base branch** (`FrontEnd`, `back_dev`, or `main`).
 - **Link the MR to the related issue** by mentioning it in the description (e.g., `Closes #123`).
 - **Use the predefined Merge Request Template** to provide structured information.
   - [View MR template here](https://gitlab.pg.innopolis.university/p.khramov/innolyceum/-/blob/main/.gitlab/merge_request_templates/Default.md)
@@ -152,7 +152,6 @@ To ensure consistency and traceability, follow these rules when opening a Merge 
 ### 8. Merging Merge Requests
 
 - MRs can be merged only after passing review and CI checks.
-- Use **Squash and merge** to keep commit history clean.
 - After merging, move the related issue to **Ready To Deploy** or close it if complete.
 
 
@@ -262,5 +261,51 @@ The dynamic behavior of our system is illustrated using a [UML Sequence Diagram]
 - Events list (AJAX): ~1 second
 
 These results confirm that our caching strategy significantly improves responsiveness and meets our performance requirements.
+
+## Usage
+
+### Public User Access
+
+Once deployed, your MVP v2 is available at the main website:  
+🌐 [Visit the site](https://innolyceum.ddns.net/)
+
+Users can:
+
+- Scroll through the **main page**, which includes featured content.
+- Navigate to:
+  - **Мероприятия** (Events) – view upcoming events.
+  - **Новости** (News) – view the latest news
+  - **О лицее** (About Lyceum), which contains:
+    - **Общая информация** – General Information
+    - **Педагогический состав** – Teaching Staff
+    - **Достижения** – Achievements
+  - **Спонсорство** (Donation) – for sponsorship information.
+
+All pages are reachable via the header or footer for a seamless browsing experience.
+
+---
+
+### Admin Access (Content Editing)
+
+Administrators can log in to the Wagtail CMS to manage content:
+
+1. Go to: [https://innolyceum.ddns.net/admin](https://innolyceum.ddns.net/admin)
+2. Use the following credentials:
+   - **Login**: `pavel`
+   - **Password**: `123`
+
+3. After login:
+   - Navigate to **"Страницы" (Pages)**.
+   - Open the **"Главная" (Main)** folder.
+   - Choose a page to edit, update fields, save, and publish changes.
+
+To add new content:
+
+- Click the ➕ next to **"Мероприятия" (Events)** or **"Страница новостей" (News Page)** to create a new item.
+- Fill in the fields, save, and publish.
+- The new content will appear immediately on the site.
+
+
+
 
 
