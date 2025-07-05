@@ -198,6 +198,11 @@ We use **Pytest** as the primary testing framework for this project.
 All unit and integration tests are located in the file:  
 [`innolyceum/lyceum/mainpage/tests/unit_tests.py`](innolyceum/lyceum/mainpage/tests/unit_tests.py)
 
+### User acceptance tests
+
+All user acceptance tests are documented in the following file:  
+- [User Acceptance Tests](docs/quality-assurance/user-acceptance-tests.md)
+
 ## Build and deployment
 
 ### Continuous Integration
