@@ -262,6 +262,25 @@ The dynamic behavior of our system is illustrated using a [UML Sequence Diagram]
 
 These results confirm that our caching strategy significantly improves responsiveness and meets our performance requirements.
 
+### Deployment view
+
+Our system is deployed using a containerized architecture to support modularity and scalability.  
+[Deployment Diagram](docs/architecture/deployment-view)
+
+**Deployment Overview:**
+
+- The application runs on a Linux Debian “Bookworm” server for stability and security.
+- The system is split into **three containers**:
+  1. **Web container** – hosts Django and Wagtail (main app logic and CMS).
+  2. **PostgreSQL container** – handles persistent data storage.
+  3. **Redis container** – manages caching to boost performance.
+
+**Deployment Notes for the Customer:**
+
+- Use Docker or Docker Compose to launch all services with isolated configurations.
+- Each service can be updated or scaled independently, reducing downtime and complexity.
+- This setup allows future infrastructure changes (e.g. moving DB to managed service) with minimal app-side changes.
+
 ## Usage
 
 ### Public User Access
