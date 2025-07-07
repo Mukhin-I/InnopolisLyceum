@@ -134,7 +134,7 @@ body{
 
 .title_educ span{
     position: relative;
-    z-index: 2;
+    z-index: 0;
 }
 .title_educ span::before{
    content: url('../img/underline_title_programs.svg');
