@@ -179,13 +179,6 @@ a {
     color: #f0c000;
 }
 
-.sticker_educ{
-    transform: rotate(8deg);
-    position: absolute;
-    right: 25%;
-    bottom: 4%;
-}
-
 .hero_paragraph_first {
     text-align: left;
     font-size: 20px;
@@ -223,13 +216,13 @@ a {
     display: none;
     position: absolute;
     top: 100%;
-    left: 1px;
     margin: 0;
     list-style: none;
     background: #fff;
     z-index: 10000;
     border-radius: 6px;
     padding: 0 20px;
+    box-shadow: 0px 10px 20px 0px rgba(1, 54, 181, 0.15);
 }
 
 
@@ -243,7 +236,7 @@ a {
     max-width: 146px;
     text-decoration: none;
     display: block;      
-    width: 120px;             
+    width: 130px;             
     text-align: left;        
     border-bottom: 1px solid rgba(0, 0, 0, 0.16);
     font-weight: 500;

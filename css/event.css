@@ -27,6 +27,22 @@ body{
 a {
     text-decoration: none;
 }
+.new-link {
+    color: #000;
+}
+
+.fa-user{
+    color: #0136B5;
+}
+
+.new-link:hover,
+.has-submenu:hover > .new-link{
+    background: linear-gradient(90deg, #000, #0136B5 98%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    width: fit-content;
+}
 
 .container{
     max-width: 1143px;
@@ -39,7 +55,8 @@ a {
     width: 100%;
     margin: 0 auto;
     background: url("../img/back-page.png") no-repeat center top/cover;
-    padding-top: 77px;
+    background-size: 100%;
+    padding-bottom: 60px;
 }
 
 .conference {
@@ -50,6 +67,7 @@ a {
     overflow: hidden;
     border-radius: 19px;
     margin-bottom: 50px;
+    margin-top: 60px;
 }
 
 .img-conference {

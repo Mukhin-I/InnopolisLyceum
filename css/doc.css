@@ -28,6 +28,22 @@ a {
     text-decoration: none;
 }
 
+.new-link {
+    color: #000;
+}
+
+.fa-user{
+    color: #0136B5;
+}
+
+.new-link:hover,
+.has-submenu:hover > .new-link{
+    background: linear-gradient(90deg, #000, #0136B5 98%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    width: fit-content;
+}
 .container{
     max-width: 1143px;
     margin: 0 auto;
@@ -36,15 +52,12 @@ a {
 }
 .doc-page {
     width: 100%;
-    min-height: 900px;
     margin: 0 auto;
-    background: url("../img/doc-back.png") no-repeat center top/cover;
-    padding-top: 60px;
-
+    padding-bottom: 60px;
 }
 .title-page{
     width: 320px;
-
+    margin-top: 90px;
 
 }
 .title-text{
@@ -55,11 +68,10 @@ a {
 }
 .title-line{
     width: 65px;
-    height: 0;
-    opacity: 100%;
-    border-radius: 0;
+    height: 3px;
+    margin-top: 15px;
+    border-radius: 500px;
     background-color: #00A2DC;
-    border: 3px solid #00A2DC;
     position: relative;
 }
 .element-page{

@@ -1,5 +1,9 @@
-.new_link{
+.new-link {
     color: #000;
+}
+
+.fa-user{
+    color: #0136B5;
 }
 
 .new-link:hover,
