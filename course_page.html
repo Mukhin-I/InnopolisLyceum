@@ -1,0 +1,121 @@
+<html lang="ru"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="icon" type="image/x-icon" href="img/x-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?jbUpdateLinksId=105&amp;family=Montserrat:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css?jbUpdateLinksId=105">
+    <link rel="stylesheet" href="http://localhost:63342/InnoLyceum/css/main.css?jbUpdateLinksId=105">
+    <link rel="stylesheet" href="http://localhost:63342/InnoLyceum/css/course_page.css?jbUpdateLinksId=105">
+    <script src="index.js" defer=""></script>
+    <title>Подготовительный курс | Лицей Иннополис</title>
+</head>
+<body>
+<header>
+    <div class="header">
+        <div class="container">
+            <div class="contacts_header">
+                <a class="contacts_header_links" href="tel:+71234567890">+7 (123) 456 78 90</a>
+                <a class="contacts_header_links" href="mailto:lyceum@mail.ru">lyceum@mail.ru</a>
+            </div>
+            <div class="content">
+                <a class="image_logo" href=""><img src="img/Logo_white.png" alt="" width="196px" height="74px"></a>
+                <nav class="navigation_header">
+                    <ul class="list_header">
+                        <li class="has-submenu">
+                            <a class="main_link" href="sponsorship.html">Спонсорство</a>
+                        </li>
+                        <li class="has-submenu">
+                            <a class="main_link" href="#about-block">О лицее</a>
+                            <ul class="submenu">
+                                <li><a href="main_information.html" class="menuopen_item">Общая информация</a></li>
+                                <li><a href="teaching_staff.html" class="menuopen_item">Педагогический состав</a></li>
+                                <li><a href="achievements.html" class="menuopen_item">Достижения</a></li>
+                            </ul></li>
+                        <li class="has-submenu">
+                            <a class="main_link" href="">Образование</a>
+                            <ul class="submenu">
+                                <li><a href="educational_programs.html" class="menuopen_item">Образовательные программы</a></li>
+                                <li><a href="day_schedule.html" class="menuopen_item">Распорядок дня</a></li>
+                                <li><a href="documents.html" class="menuopen_item">Документы</a></li>
+                            </ul></li>
+                        <li class="has-submenu">
+                            <a class="main_link" href="">Поступающим</a>
+                            <ul class="submenu">
+                                <li><a href="admission_rules.html" class="menuopen_item">Правила приема</a></li>
+                                <li><a href="entrance_examinations.html" class="menuopen_item">Вступительные испытания</a></li>
+                                <li><a href="training_courses.html" class="menuopen_item">Курсы для подготовки</a></li>
+                                <li><a href="faq.html" class="menuopen_item">FAQ</a></li>
+                            </ul></li>
+                        <li class="has-submenu"><a class="main_link" href="news.html">Новости</a></li>
+                        <li class="has-submenu"><a class="main_link" href="events.html">Мероприятия</a></li>
+                        <li class="has-submenu"><a class="main_link" href="#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="course-page-top-content">
+                <h1 class="course-page-top-title">Годовые подготовительные курсы</h1>
+                <p class="course-page-desc">Комплексная подготовка к вступительным испытаниям от преподавателей лицея с гарантией результата</p>
+                <div class="course-page-top-meta">
+                    <div class="course-page-meta-item course-meta-yellow">
+                        <i class="fa-solid fa-calendar meta-i"></i>
+                        <p>Сентябрь - Май</p>
+                    </div>
+                    <div class="course-page-meta-item course-meta-red">
+                        <i class="fa-solid fa-stopwatch meta-i"></i>
+                        <p>2 раза в неделю</p>
+                    </div>
+                    <div class="course-page-meta-item course-meta-green">
+                        <i class="fa-solid fa-ruble-sign meta-i"></i>
+                        <p>25 000 руб/мес.</p>
+                    </div>
+                </div>
+                <a href="#" class="course-enroll-btn">Записаться на курс</a>
+            </div>
+        </div>
+    </div>
+</header>
+<script src="schedule.js"></script>
+
+
+<script>
+    (function() {
+        var ws = new WebSocket('ws://' + window.location.host +
+            '/jb-server-page?reloadMode=RELOAD_ON_SAVE&'+
+            'referrer=' + encodeURIComponent(window.location.pathname));
+        ws.onmessage = function (msg) {
+            if (msg.data === 'reload') {
+                window.location.reload();
+            }
+            if (msg.data.startsWith('update-css ')) {
+                var messageId = msg.data.substring(11);
+                var links = document.getElementsByTagName('link');
+                for (var i = 0; i < links.length; i++) {
+                    var link = links[i];
+                    if (link.rel !== 'stylesheet') continue;
+                    var clonedLink = link.cloneNode(true);
+                    var newHref = link.href.replace(/(&|\?)jbUpdateLinksId=\d+/, "$1jbUpdateLinksId=" + messageId);
+                    if (newHref !== link.href) {
+                        clonedLink.href = newHref;
+                    }
+                    else {
+                        var indexOfQuest = newHref.indexOf('?');
+                        if (indexOfQuest >= 0) {
+                            // to support ?foo#hash
+                            clonedLink.href = newHref.substring(0, indexOfQuest + 1) + 'jbUpdateLinksId=' + messageId + '&' +
+                                newHref.substring(indexOfQuest + 1);
+                        }
+                        else {
+                            clonedLink.href += '?' + 'jbUpdateLinksId=' + messageId;
+                        }
+                    }
+                    link.replaceWith(clonedLink);
+                }
+            }
+        };
+    })();
+</script>
+</body>
+</html>
