@@ -1,0 +1,32 @@
+.title_achievements_section{
+    font-weight: 700;
+    font-size: 23px;
+}
+
+
+.desc_achievements_section{
+    font-weight: 500;
+    font-size: 28px;
+    background: linear-gradient(90deg, #000000, #0136B5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 43px;
+}
+
+.underline_title_achievements_section{
+     width: 78px;
+    height: 3px;
+    margin-top: 10px;
+    border-radius: 500px;
+    background: linear-gradient(90deg, #0136B5 62%, #E91E63);
+}
+
+.texttitle_achievements_section{
+    margin-top: 80px;
+}
+
+
+.achievements_section{
+    background: url('../img/achievements_section_bg.svg') no-repeat center top/cover;
+    background-size: 100%;
+}
