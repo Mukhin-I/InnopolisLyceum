@@ -1379,7 +1379,7 @@ color: #FBC600;
 .contacts-content-wrapper {
     margin-top: 62px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 60px;
 }
 
@@ -1414,7 +1414,7 @@ color: #FBC600;
 .contacts-left {
     display: flex;
     flex-direction: column;
-    gap: 36px;
+    gap: 90px;
 }
 
 .educ-dept-wrap {
@@ -1714,7 +1714,7 @@ color: #FBC600;
 .contacts-right {
     display: flex;
     flex-direction: column;
-    gap: 66px;
+    gap: 40px;
 }
 
 .contacts-info-text {
