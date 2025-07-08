@@ -4,11 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Created top part of the page">
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Created full course page">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/course_page.html" beforeDir="false" afterPath="$PROJECT_DIR$/course_page.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/course_page.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/course_page.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/for_abiturients.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/for_abiturients.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -178,7 +175,15 @@
       <option name="project" value="LOCAL" />
       <updated>1751888639083</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Created full course page">
+      <option name="closed" value="true" />
+      <created>1751904879642</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1751904879642</updated>
+    </task>
+    <option name="localTasksCounter" value="11" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -206,6 +211,7 @@
     <MESSAGE value="New images were added" />
     <MESSAGE value="Changed roadmap + fixed header + changed color of tags in news section" />
     <MESSAGE value="Created top part of the page" />
-    <option name="LAST_COMMIT_MESSAGE" value="Created top part of the page" />
+    <MESSAGE value="Created full course page" />
+    <option name="LAST_COMMIT_MESSAGE" value="Created full course page" />
   </component>
 </project>
