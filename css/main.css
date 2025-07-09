@@ -728,6 +728,7 @@ color: #FBC600;
 
 .event-image {
     display: block;
+    width: 486px;
     height: 100%;
     filter: brightness(0.57);
     transition: 0.4s ease;
