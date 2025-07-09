@@ -944,7 +944,7 @@ td span{
 .address_container{
     padding: 12px 0;
     display: flex;
-    background: #EBEBEB;
+    background: #f9f9f9f9;
     align-items: center;
     justify-content: center;
     width: 100%;
