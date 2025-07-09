@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix news post tags and added some bg to footer">
-      <change beforePath="$PROJECT_DIR$/css/newspost.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/newspost.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/news_post.html" beforeDir="false" afterPath="$PROJECT_DIR$/news_post.html" afterDir="false" />
-    </list>
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix news post photo animations" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -208,7 +205,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752056903793</updated>
     </task>
-    <option name="localTasksCounter" value="14" />
+    <task id="LOCAL-00014" summary="fix news post photo animations">
+      <option name="closed" value="true" />
+      <created>1752057214981</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1752057214981</updated>
+    </task>
+    <option name="localTasksCounter" value="15" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -240,6 +245,7 @@
     <MESSAGE value="Crop staff images" />
     <MESSAGE value="Add footer to each page except educ programs" />
     <MESSAGE value="fix news post tags and added some bg to footer" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix news post tags and added some bg to footer" />
+    <MESSAGE value="fix news post photo animations" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix news post photo animations" />
   </component>
 </project>
