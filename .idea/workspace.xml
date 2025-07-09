@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix news post photo animations" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Save progress before fetching">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/achievements_section.html" beforeDir="false" afterPath="$PROJECT_DIR$/achievements_section.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/achievements_section.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/achievements_section.css" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -57,7 +61,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "Contacts",
+    "git-widget-placeholder": "FrontEnd",
     "last_opened_file_path": "C:/KhramovPavel/Project/Python/InnoLyceum",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
@@ -108,6 +112,7 @@
       <workItem from="1750758859821" duration="12067000" />
       <workItem from="1750871899351" duration="2069000" />
       <workItem from="1750921986317" duration="14702000" />
+      <workItem from="1752059132623" duration="2122000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -213,7 +218,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752057214981</updated>
     </task>
-    <option name="localTasksCounter" value="15" />
+    <task id="LOCAL-00015" summary="Save progress before fetching">
+      <option name="closed" value="true" />
+      <created>1752059171561</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1752059171561</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -246,6 +259,7 @@
     <MESSAGE value="Add footer to each page except educ programs" />
     <MESSAGE value="fix news post tags and added some bg to footer" />
     <MESSAGE value="fix news post photo animations" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix news post photo animations" />
+    <MESSAGE value="Save progress before fetching" />
+    <option name="LAST_COMMIT_MESSAGE" value="Save progress before fetching" />
   </component>
 </project>

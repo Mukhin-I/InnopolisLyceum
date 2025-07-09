@@ -3,7 +3,6 @@
     font-size: 23px;
 }
 
-
 .desc_achievements_section{
     font-weight: 500;
     font-size: 28px;
@@ -38,12 +37,12 @@
     flex-wrap: wrap;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    gap: 33px;
+    align-items: flex-start;
+    gap: 18px;
 }
 .achievements_section_oneblock{
     display: flex;
-    margin-bottom: 35px;
+    margin-bottom: 33px;
 }
 .achievements_section-cards-row_even{
     justify-content: center;
@@ -51,19 +50,20 @@
      display: flex;
     flex-wrap: wrap;
     flex-direction: column;
-    gap: 33px;
+    gap: 18px;
 }
 
 .achievements_section-card{
    width: 380px;
    border-radius: 16px;
-   box-shadow: 0px 10px 20px 0px rgba(0,0,0,0.16);
+   /*box-shadow: 0px 10px 20px 0px rgba(0,0,0,0.16);*/
     overflow: hidden;
     position: relative;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    background-color: white;
+    /*background-color: white;*/
+    padding: 15px 15px 0 15px;
     transition: 0.6s ease;
 }
 
@@ -75,22 +75,27 @@
     width: 317px;
     overflow: hidden;
      border-radius: 16px;
-   box-shadow: 0px 10px 20px 0px rgba(0,0,0,0.1);
+   /*box-shadow: 0px 10px 20px 0px rgba(0,0,0,0.1);*/
     position: relative;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    background-color: white;
       transition: 0.6s ease;
+    padding: 15px 15px 0 15px;
+}
+
+.row-last {
+    align-items: flex-end;
 }
 
 .achievements_section-card-content{
     box-sizing: border-box;
     padding: 20px;
     width: 100%;
-    background: #fff;
     flex: 1 1 auto;
     overflow: hidden;
+    padding-left: 0;
+    padding-right: 0;
 }
 
 .achievements_section-card-image-wrapper {
@@ -200,4 +205,19 @@
 
 .fa-medal{
     color: #FBC600;
+}
+
+.badge-light {
+    background: rgba(0, 162, 220, 0.16);
+    color: #00A2DC;
+}
+
+.date-badge-orange {
+    color: #EC7D00;
+    background: rgba(236, 125, 0, 0.16);
+}
+
+.date-badge-green {
+    color: #5CA241;
+    background: rgba(92, 162, 65, 0.16);
 }
