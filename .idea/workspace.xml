@@ -4,17 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Crop staff images">
-      <change beforePath="$PROJECT_DIR$/aboutlyceum_achievements.html" beforeDir="false" afterPath="$PROJECT_DIR$/aboutlyceum_achievements.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/achievements_section.html" beforeDir="false" afterPath="$PROJECT_DIR$/achievements_section.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/doc.html" beforeDir="false" afterPath="$PROJECT_DIR$/doc.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/event.html" beforeDir="false" afterPath="$PROJECT_DIR$/event.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/events.html" beforeDir="false" afterPath="$PROJECT_DIR$/events.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/news.html" beforeDir="false" afterPath="$PROJECT_DIR$/news.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/news_post.html" beforeDir="false" afterPath="$PROJECT_DIR$/news_post.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/schedule.html" beforeDir="false" afterPath="$PROJECT_DIR$/schedule.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sponsorship.html" beforeDir="false" afterPath="$PROJECT_DIR$/sponsorship.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/staff.html" beforeDir="false" afterPath="$PROJECT_DIR$/staff.html" afterDir="false" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Add footer to each page except educ programs">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/newspost.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/newspost.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -200,7 +193,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752055752998</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Add footer to each page except educ programs">
+      <option name="closed" value="true" />
+      <created>1752056234150</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1752056234150</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -230,6 +231,7 @@
     <MESSAGE value="Save progress before changing branches" />
     <MESSAGE value="Fix event image width" />
     <MESSAGE value="Crop staff images" />
-    <option name="LAST_COMMIT_MESSAGE" value="Crop staff images" />
+    <MESSAGE value="Add footer to each page except educ programs" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add footer to each page except educ programs" />
   </component>
 </project>

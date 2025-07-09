@@ -2295,7 +2295,6 @@ color: #FBC600;
 .footer_navigation{
     display: flex;
     flex-direction: column;
-    margin-bottom: 39px;
 }
 
 .second_list_footer{
@@ -2376,4 +2375,8 @@ color: #FBC600;
 
 .footer_mail:hover {
     color: #FBC600;
+}
+.footer {
+    background: url("../img/fixedBg.png") no-repeat center top / cover;
+    background-size: 100%;
 }
