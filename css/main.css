@@ -6,7 +6,10 @@ html{
    font-family: 'GetVoIPGrotesque';
    src: url("../fonts/GetVoIPGrotesque.woff2") format("woff2");
 }
-
+@font-face {
+   font-family: 'Montserrat';
+   src: url("../fonts/Montserrat/stylesheet.css");
+}
 *{
     box-sizing: border-box;
     margin: 0;
