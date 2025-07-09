@@ -28,7 +28,7 @@ body{
 
 .out_of_header{
     background: url('../img/main_page_background_new.svg') no-repeat center top / cover;
-     background-size: 110%;
+     background-size: 100%;
 }
 
 a {
@@ -2202,7 +2202,7 @@ color: #FBC600;
      flex-direction: column;
      justify-content: start;
      padding: 26px 0px 35px 24px;
-     margin-bottom: 71px;
+    margin-bottom: 71px;
 }
 
 .title_footer{
