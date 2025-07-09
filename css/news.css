@@ -229,9 +229,16 @@
 .main_news_card_imgcontainer{
     width: 491px;
     height: 343px;
+    overflow: hidden;
+    position: relative;
 }
 .main_news_card_photo{
+    width: 491px;
+    height: 343px;
     border-radius: 13px;
+    position: absolute;
+    top: 0;
+    left: 0;
 }
 
 .main_news__card_text{

@@ -28,7 +28,7 @@ body{
 
 .out_of_header{
     background: url('../img/main_page_background_new.svg') no-repeat center top / cover;
-     background-size: 110%;
+     background-size: 100%;
 }
 
 a {
@@ -174,16 +174,10 @@ a {
     justify-content: center;
     position: relative;
     padding-bottom: 10px;
+    padding-top: 10px;
 }
 .hero_text span {
     color: #f0c000;
-}
-
-.sticker_educ{
-    transform: rotate(8deg);
-    position: absolute;
-    right: 25%;
-    bottom: 4%;
 }
 
 .hero_paragraph_first {
@@ -223,27 +217,42 @@ a {
     display: none;
     position: absolute;
     top: 100%;
-    left: 1px;
     margin: 0;
     list-style: none;
     background: #fff;
     z-index: 10000;
     border-radius: 6px;
     padding: 0 20px;
+    box-shadow: 0px 10px 20px 0px rgba(1, 54, 181, 0.15);
+}
+
+.submenu_up{
+    display: none;
+    position: absolute;
+    margin: 0;
+    list-style: none;
+    background: #fff;
+    z-index: 10000;
+    border-radius: 6px;
+    padding: 0 20px;
+    box-shadow: 0px 10px 20px 0px rgba(1, 54, 181, 0.15);
+    bottom:100%;
 }
 
 
 .submenu.visible {
     display: block;
 }
+.submenu_up.visible{
+    display: block;
+}
 
 .menuopen_item{
     color: black;
     position: relative;
-    max-width: 146px;
     text-decoration: none;
     display: block;      
-    width: 120px;             
+    min-width: 130px;             
     text-align: left;        
     border-bottom: 1px solid rgba(0, 0, 0, 0.16);
     font-weight: 500;
@@ -253,7 +262,12 @@ a {
     padding: 20px 0;
 }
 
+
 .submenu li:last-child > a.menuopen_item {
+    border-bottom: none;
+}
+
+.submenu_up li:last-child > a.menuopen_item {
     border-bottom: none;
 }
 
@@ -714,6 +728,7 @@ color: #FBC600;
 
 .event-image {
     display: block;
+    width: 486px;
     height: 100%;
     filter: brightness(0.57);
     transition: 0.4s ease;
@@ -1365,7 +1380,7 @@ color: #FBC600;
 .contacts-content-wrapper {
     margin-top: 62px;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     gap: 60px;
 }
 
@@ -1400,7 +1415,7 @@ color: #FBC600;
 .contacts-left {
     display: flex;
     flex-direction: column;
-    gap: 36px;
+    gap: 90px;
 }
 
 .educ-dept-wrap {
@@ -1700,7 +1715,7 @@ color: #FBC600;
 .contacts-right {
     display: flex;
     flex-direction: column;
-    gap: 66px;
+    gap: 40px;
 }
 
 .contacts-info-text {
@@ -2187,7 +2202,7 @@ color: #FBC600;
      flex-direction: column;
      justify-content: start;
      padding: 26px 0px 35px 24px;
-     margin-bottom: 71px;
+    margin-bottom: 71px;
 }
 
 .title_footer{
@@ -2219,6 +2234,19 @@ color: #FBC600;
     cursor: pointer;
     transition: 0.4s ease;
     border-radius: 5px;
+}
+.new-link {
+    color: #000;
+}
+
+
+.new-link:hover,
+.has-submenu:hover > .new-link{
+    background: linear-gradient(90deg, #000, #0136B5 98%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    width: fit-content;
 }
 
 
@@ -2267,7 +2295,6 @@ color: #FBC600;
 .footer_navigation{
     display: flex;
     flex-direction: column;
-    margin-bottom: 39px;
 }
 
 .second_list_footer{
@@ -2288,18 +2315,6 @@ color: #FBC600;
 }
 .arrow_beginning{
     margin-top: 20px;
-}
-.second_list_item{
-    font-weight: 500;
-    font-size: 18px;
-    transition: 0.2s ease;
-    display: inline-block;
-    text-decoration: none;
-    color: black;
-}
-
-.second_list_item:hover{
-    color: #FBC600;
 }
 
 .third_list_footer{
@@ -2360,4 +2375,8 @@ color: #FBC600;
 
 .footer_mail:hover {
     color: #FBC600;
+}
+.footer {
+    background: url("../img/fixedBg.png") no-repeat center top / cover;
+    background-size: 100%;
 }

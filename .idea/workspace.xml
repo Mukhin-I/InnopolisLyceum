@@ -4,11 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Created top part of the page">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/course_page.html" beforeDir="false" afterPath="$PROJECT_DIR$/course_page.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/course_page.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/course_page.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/for_abiturients.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/for_abiturients.css" afterDir="false" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix news post tags and added some bg to footer">
+      <change beforePath="$PROJECT_DIR$/css/newspost.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/newspost.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/news_post.html" beforeDir="false" afterPath="$PROJECT_DIR$/news_post.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,7 +43,7 @@
   <component name="GitLabMergeRequestsSettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;first&quot;: &quot;https://gitlab.pg.innopolis.university/p.khramov/innolyceum&quot;,
-    &quot;second&quot;: &quot;fe28a757-91b7-4eb3-bc7d-e56691dbc17b&quot;
+    &quot;second&quot;: &quot;e405f67f-5629-4d0d-8379-af5405abf8f9&quot;
   }
 }</component>
   <component name="ProjectColorInfo">{
@@ -62,7 +60,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "course__page",
+    "git-widget-placeholder": "Contacts",
     "last_opened_file_path": "C:/KhramovPavel/Project/Python/InnoLyceum",
     "list.type.of.created.stylesheet": "CSS",
     "node.js.detected.package.eslint": "true",
@@ -170,15 +168,47 @@
       <option name="project" value="LOCAL" />
       <updated>1751301880698</updated>
     </task>
-    <task id="LOCAL-00009" summary="Created top part of the page">
+    <task id="LOCAL-00009" summary="Save progress before changing branches">
       <option name="closed" value="true" />
-      <created>1751888639083</created>
+      <created>1752054883366</created>
       <option name="number" value="00009" />
       <option name="presentableId" value="LOCAL-00009" />
       <option name="project" value="LOCAL" />
-      <updated>1751888639083</updated>
+      <updated>1752054883366</updated>
     </task>
-    <option name="localTasksCounter" value="10" />
+    <task id="LOCAL-00010" summary="Fix event image width">
+      <option name="closed" value="true" />
+      <created>1752055083465</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1752055083465</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Crop staff images">
+      <option name="closed" value="true" />
+      <created>1752055752998</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1752055752998</updated>
+    </task>
+    <task id="LOCAL-00012" summary="Add footer to each page except educ programs">
+      <option name="closed" value="true" />
+      <created>1752056234150</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1752056234150</updated>
+    </task>
+    <task id="LOCAL-00013" summary="fix news post tags and added some bg to footer">
+      <option name="closed" value="true" />
+      <created>1752056903793</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1752056903793</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -205,7 +235,11 @@
     <MESSAGE value="Moved js to another directories" />
     <MESSAGE value="New images were added" />
     <MESSAGE value="Changed roadmap + fixed header + changed color of tags in news section" />
-    <MESSAGE value="Created top part of the page" />
-    <option name="LAST_COMMIT_MESSAGE" value="Created top part of the page" />
+    <MESSAGE value="Save progress before changing branches" />
+    <MESSAGE value="Fix event image width" />
+    <MESSAGE value="Crop staff images" />
+    <MESSAGE value="Add footer to each page except educ programs" />
+    <MESSAGE value="fix news post tags and added some bg to footer" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix news post tags and added some bg to footer" />
   </component>
 </project>

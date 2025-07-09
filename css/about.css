@@ -7,6 +7,10 @@
     color: #000;
 }
 
+.fa-user{
+    color: #0136B5;
+}
+
 .new-link:hover,
 .has-submenu:hover > .new-link{
     background: linear-gradient(90deg, #000, #0136B5 98%);
