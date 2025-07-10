@@ -4,11 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Save progress before fetching">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/achievements_section.html" beforeDir="false" afterPath="$PROJECT_DIR$/achievements_section.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/achievements_section.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/achievements_section.css" afterDir="false" />
-    </list>
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Fixes of achievements page" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -112,7 +108,7 @@
       <workItem from="1750758859821" duration="12067000" />
       <workItem from="1750871899351" duration="2069000" />
       <workItem from="1750921986317" duration="14702000" />
-      <workItem from="1752059132623" duration="2122000" />
+      <workItem from="1752059132623" duration="2345000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -226,7 +222,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752059171561</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="Fixes of achievements page">
+      <option name="closed" value="true" />
+      <created>1752061484462</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1752061484462</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -260,6 +264,7 @@
     <MESSAGE value="fix news post tags and added some bg to footer" />
     <MESSAGE value="fix news post photo animations" />
     <MESSAGE value="Save progress before fetching" />
-    <option name="LAST_COMMIT_MESSAGE" value="Save progress before fetching" />
+    <MESSAGE value="Fixes of achievements page" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixes of achievements page" />
   </component>
 </project>
