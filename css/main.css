@@ -2383,3 +2383,361 @@ color: #FBC600;
     background: url("../img/fixedBg.png") no-repeat center top / cover;
     background-size: 100%;
 }
+/* Small: 576px - 767px */
+@media (max-width: 767px) {
+    .container {
+        max-width: 540px;
+    }
+    .navigation_header {
+        display: none;
+    }
+
+    .hero_paragraph_first {
+        font-size: 16px;
+    }
+
+    .hero_text h1 {
+        font-size: 24px;
+        width: 540px;
+    }
+
+    .hero_text {
+        width: 100%;
+        margin-top: 120px;
+    }
+
+    .hero_paragraph_second {
+        font-size: 18px;
+        width: 540px;
+    }
+    .header {
+        padding-bottom: 120px;
+    }
+
+    .premium-tag {
+        width: 340px;
+        margin-left: 25px;
+    }
+
+    .premium-tag p {
+        font-size: 14px;
+    }
+
+    .offer-wrapper {
+        padding: 0 25px;
+    }
+
+    .offer-title {
+        font-size: 28px;
+        width: 400px;
+    }
+
+    .offer-text {
+        font-size: 14px;
+        margin-top: 28px;
+    }
+
+    .photo-collage {
+        display: none;
+    }
+
+    .stat-box {
+        height: fit-content;
+        padding-bottom: 20px;
+    }
+
+    .numbers h2 {
+        font-size: 24px;
+    }
+
+    .stat-desc {
+        font-size: 11px;
+    }
+
+    .want-learn {
+        font-size: 14px;
+        width: 170px;
+        padding: 10px 20px;
+    }
+
+    .offer-stats {
+        padding-bottom: 23px;
+    }
+
+    .left h3 {
+        font-size: 14px;
+    }
+
+    .left p {
+        font-size: 12px;
+        width: 100px;
+    }
+
+    .stats-row {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-left: 25px;
+        width: fit-content;
+    }
+
+    .stats-section {
+        flex-direction: row;
+    }
+
+    .text_numbers {
+        flex-direction: column;
+        margin-bottom: 0;
+    }
+
+    .numbers_section {
+        height: fit-content;
+        padding-bottom: 60px;
+    }
+
+    .lyceum-stat-block {
+        margin: 0 auto;
+        margin-bottom: 30px;
+    }
+
+    .middle-left img {
+        display: none;
+    }
+
+    .image-row {
+        display: none;
+    }
+
+    .lines-row {
+        display: none;
+    }
+
+    .bottom-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .coming-events h1 {
+        font-size: 24px !important;
+    }
+
+    .event-offer-text {
+        font-size: 18px;
+        margin-top: 23px;
+    }
+
+    .event-cards-row {
+        flex-direction: column;
+        gap: 30px;
+        justify-content: normal;
+    }
+
+    .event-title {
+        font-size: 18px;
+    }
+
+    .event-desc {
+        font-size: 14px;
+    }
+
+    .event-time {
+        gap: 13px;
+    }
+
+    .telegram-text-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .telegram-cta {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .news-offer-text {
+        font-size: 18px;
+    }
+
+    .news-cards-row {
+        flex-direction: column;
+        margin-top: 40px;
+        gap: 30px;
+    }
+
+    .news-card {
+        width: 540px;
+    }
+
+    .news-card-maintext {
+        font-size: 16px;
+    }
+
+    .director_video {
+        width: 540px;
+        margin: 0 auto;
+    }
+
+    .roadmap__item:nth-child(odd) .roadmap__content {
+        left: calc(50% + 80px);
+        padding: 20px;
+    }
+
+    .roadmap__item:nth-child(odd) .roadmap__content::before {
+        left: -80px;
+        width: 80px;
+    }
+
+    .roadmap__content p {
+        font-size: 14px;
+        width: fit-content;
+    }
+
+    .roadmap__content small {
+        font-size: 16px;
+    }
+
+    .roadmap__item:nth-child(even) .roadmap__content {
+        right: calc(50% + 80px);
+    }
+
+    .roadmap__item:nth-child(even) .roadmap__content::before {
+        right: -80px;
+        width: 80px;
+    }
+
+    .button_enrollment {
+        font-size: 15px;
+        padding: 20px 40px;
+        border-radius: 15px;
+    }
+
+    .faq-sec-title {
+        font-size: 30px;
+    }
+
+    .faq-section-wrapper img {
+        display: none;
+    }
+
+    .faq-cards-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .faq-card {
+        width: 540px;
+        gap: 30px;
+        height: fit-content;
+    }
+
+    .faq-title {
+        font-size: 24px;
+        width: 100%;
+    }
+
+    .faq-desc {
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .faq-section-wrapper label img {
+        display: block;
+    }
+
+    .faq-popup {
+        width: 540px;
+    }
+
+    .popup-top {
+        gap: 0;
+    }
+
+    .popup-meta {
+        width: 100%;
+    }
+
+    .popup-title {
+        width: fit-content;
+    }
+
+    .popup-answer p {
+        width: fit-content;
+    }
+
+    .more-questions-banner {
+        width: 540px;
+    }
+
+    .banner-desc {
+        font-size: 12px;
+    }
+
+    .faq {
+        padding-bottom: 0;
+    }
+
+    .contacts-sec-title {
+        font-size: 28px;
+    }
+
+    .map {
+        width: 540px;
+    }
+
+    .map iframe {
+        width: 540px;
+    }
+
+    .contacts-content-wrapper {
+        flex-direction: column;
+    }
+
+    .educ-dept-wrap {
+        width: 540px;
+    }
+
+    .contact-right-wrap {
+        width: 540px;
+    }
+
+    .enroll-documents {
+        flex-direction: row;
+    }
+
+    .first_list_footer {
+        flex-direction: column;
+        margin: 0 auto;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .contacts_footer {
+        align-items: center;
+    }
+
+    .second_list_footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .event-image {
+        width: 100%;
+    }
+
+    .event-card {
+        width: 500px;
+    }
+
+    .event-card-content {
+        padding-left: 40px;
+    }
+}
+
+/* Extra small: 0px (320px) - 575px */
+@media (max-width: 575px) {
+    .container {
+        padding: 0 15px;
+    }
+}
+
+
+
