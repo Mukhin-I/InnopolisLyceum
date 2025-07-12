@@ -105,7 +105,6 @@ a {
 }
 .menuopen_item:hover{
     font-weight: 700;
-    /*color: #0136B5;*/
     background: linear-gradient(90deg, #000000, #00A2DC 90%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -170,6 +169,7 @@ a {
     justify-content: center;
     position: relative;
     padding-bottom: 10px;
+    padding-top: 10px;
 }
 .hero_text span {
     color: #f0c000;
@@ -235,10 +235,9 @@ a {
 .menuopen_item{
     color: black;
     position: relative;
-    max-width: 146px;
     text-decoration: none;
     display: block;      
-    width: 130px;             
+    min-width: 130px;             
     text-align: left;        
     border-bottom: 1px solid rgba(0, 0, 0, 0.16);
     font-weight: 500;
@@ -951,3 +950,212 @@ td span{
     border-bottom-left-radius: 12px;
     border-bottom-right-radius: 12px;
 }
+
+
+.photo_footer{
+     background: url('../img/footer_photo.svg') no-repeat center top / cover;
+     height: 325px;
+     display: flex;
+     flex-direction: column;
+     justify-content: start;
+     padding: 26px 0px 35px 24px;
+    margin-bottom: 71px;
+}
+
+.title_footer{
+    font-weight: 700;
+    color: white;
+    font-size: 37.5px;
+}
+
+.paragraph_footer{
+    font-weight: 700;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.paragraph2_footer{
+     font-weight: 500;
+     margin-top: 8px;
+    font-size: 16px;
+    max-width: 390px;
+    opacity: 61%;
+}
+
+.checkin_footer{
+    background-color: #fff;
+    padding: 8px 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 0.4s ease;
+    border-radius: 5px;
+}
+.new-link {
+    color: #000;
+}
+
+
+.new-link:hover,
+.has-submenu:hover > .new-link{
+    background: linear-gradient(90deg, #000, #0136B5 98%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    width: fit-content;
+}
+
+
+.checkin_footer:hover{
+    box-shadow: 0 10px 20px 0 rgba(0, 0, 0, 0.25);
+} 
+
+.input_container{
+    margin-top: 20px;
+}
+
+
+.enter-email_footer{
+    background-color: #00A2DC;
+    border-bottom: 1px solid white;
+    opacity: 50%;
+    padding: 5px 194px 7px 0px;
+    margin-right: 20px;
+    transition: 0.3s ease;
+}
+
+.enter-email_footer::placeholder{
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.enter-email_footer:focus{
+   outline: none;
+   font-family: 'Montserrat', sans-serif;
+   color: #fff;
+   font-size: 15px;
+   opacity: 80%;
+}
+
+.first_list_footer{
+    display: flex;
+   list-style-type: none;
+   justify-content: space-between;
+}
+
+.footer_tglink{
+    margin-right: 17px;
+}
+.footer_navigation{
+    display: flex;
+    flex-direction: column;
+}
+
+.second_list_footer{
+    display: flex;
+    gap: 52px;
+   list-style-type: none;
+}
+
+.title_second_list_footer{
+    font-weight: 700;
+    font-size: 17px;
+}
+.second_list_footer{
+    display: flex;
+    margin-top: 60px;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.arrow_beginning{
+    margin-top: 20px;
+}
+
+.third_list_footer{
+   list-style-type: none;
+   margin-left: 97px;
+}
+
+.make_call{
+    background-color: #fff;
+    padding: 10px 22px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: 0.4s ease;
+    border: 1px solid #FBC600;
+    border-radius: 5px;
+}
+
+
+.make_call:hover{
+    background-color: #FBC600;
+    border: 1px solid #fff;
+}
+
+.contacts_footer{
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    align-items: end;
+    margin-top: 0px;
+}
+
+
+.footer_phone{
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: 5%;
+    color: #1d1d1d;
+    opacity: 75%;
+    transition: 0.3s ease;
+}
+
+.footer_mail{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: 5%;
+    color: #1d1d1d;
+    opacity: 75%;
+    transition: 0.3s ease;
+}
+
+.footer_phone:hover {
+    color: #FBC600;
+}
+
+.footer_mail:hover {
+    color: #FBC600;
+}
+.footer {
+    background: url("../img/fixedBg.png") no-repeat center top / cover;
+    background-size: 100%;
+}
+
+.submenu_up{
+    display: none;
+    position: absolute;
+    margin: 0;
+    list-style: none;
+    background: #fff;
+    z-index: 10000;
+    border-radius: 6px;
+    padding: 0 20px;
+    box-shadow: 0px 10px 20px 0px rgba(1, 54, 181, 0.15);
+    bottom:100%;
+}
+
+.submenu_up.visible{
+    display: block;
+}
+
+.submenu_up li:last-child > a.menuopen_item {
+    border-bottom: none;
+}
+
