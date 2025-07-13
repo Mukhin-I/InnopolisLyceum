@@ -69,11 +69,11 @@
     background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(1, 54, 181, 0.5) 90%);
     top: 0;
     left: 0;
-    transition: transform 0.3s ease, background 0.3s ease;
+    transition: 0.3s ease;
 }
 
 .staff-card-content:hover::before {
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0), rgba(1, 54, 181, 0.76) 0%);
+    background: rgba(1, 54, 181, 0.76);
 }
 
 .staff-card-content {
