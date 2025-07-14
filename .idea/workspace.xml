@@ -4,9 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="Commit before fetching">
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix background color of a teacher card">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/main.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/staff.html" beforeDir="false" afterPath="$PROJECT_DIR$/staff.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,7 +112,10 @@
       <workItem from="1750871899351" duration="2069000" />
       <workItem from="1750921986317" duration="14702000" />
       <workItem from="1752059132623" duration="2345000" />
-      <workItem from="1752134070684" duration="4972000" />
+      <workItem from="1752134070684" duration="5381000" />
+      <workItem from="1752217776323" duration="1493000" />
+      <workItem from="1752233979766" duration="136000" />
+      <workItem from="1752400118855" duration="929000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -242,7 +245,23 @@
       <option name="project" value="LOCAL" />
       <updated>1752134087511</updated>
     </task>
-    <option name="localTasksCounter" value="18" />
+    <task id="LOCAL-00018" summary="Added responsiveness to certain width">
+      <option name="closed" value="true" />
+      <created>1752139482573</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1752139482573</updated>
+    </task>
+    <task id="LOCAL-00019" summary="fix background color of a teacher card">
+      <option name="closed" value="true" />
+      <created>1752400438091</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1752400438091</updated>
+    </task>
+    <option name="localTasksCounter" value="20" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -278,6 +297,8 @@
     <MESSAGE value="Save progress before fetching" />
     <MESSAGE value="Fixes of achievements page" />
     <MESSAGE value="Commit before fetching" />
-    <option name="LAST_COMMIT_MESSAGE" value="Commit before fetching" />
+    <MESSAGE value="Added responsiveness to certain width" />
+    <MESSAGE value="fix background color of a teacher card" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix background color of a teacher card" />
   </component>
 </project>
