@@ -2737,6 +2737,373 @@ color: #FBC600;
     .container {
         padding: 0 15px;
     }
+
+    .contacts_header {
+        justify-content: center;
+    }
+
+    .content {
+        margin-top: 50px;
+        justify-content: center;
+    }
+
+    .hero_paragraph_first {
+        font-size: 14px;
+    }
+
+    .hero_text h1 {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .hero_paragraph_second {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .header {
+        height: auto;
+    }
+
+    .premium-tag {
+        width: 100%;
+        margin-left: 0;
+        text-align: center;
+        padding: 8px 24px;
+    }
+
+    .offer-wrapper {
+        padding: 0;
+        padding-left: 15px;
+    }
+
+    .offer-title {
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .offer-text {
+        width: 100%;
+        font-size: 13px;
+    }
+
+    .offer-stats {
+        flex-direction: column;
+    }
+
+    .stat-box {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .stat-desc {
+        text-align: left;
+        font-weight: 700;
+    }
+
+    .want-learn {
+        font-size: 12px;
+        width: 150px;
+    }
+
+    .stats-section {
+        flex-direction: column;
+    }
+
+    .stat-middle-row {
+        flex-direction: column;
+    }
+
+    .lyceum-stat-block {
+        width: 232px;
+    }
+
+    .lyceum-stat-block p {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .shadow-red {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .shadow-blue {
+        display: flex;
+        justify-content: center;
+    }
+
+    .shadow-green p {
+        width: 100%;
+    }
+
+    .event-card {
+        width: 100%;
+    }
+
+    .event-card-content {
+        padding: 20px;
+        height: fit-content;
+    }
+
+    .event-title {
+        width: 100%;
+    }
+
+    .event-desc {
+        width: 100%;
+    }
+
+    .event-meta {
+        margin-top: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .event-more {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .news-card {
+        width: 100%;
+    }
+
+    .news-card-content {
+        padding: 20px;
+    }
+
+    .news_card_title {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .news_card_paragraph {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .news-card-event {
+        font-size: 12px;
+    }
+
+    .news-more {
+        margin: 0;
+        margin-top: 30px;
+    }
+
+    .button-all-news {
+        margin-left: 15%;
+    }
+
+    .video-section {
+        width: 290px;
+        justify-content: normal;
+    }
+
+    .paragraph_director {
+        margin-left: 16px;
+        margin-top: 5px;
+        width: 290px;
+    }
+
+    .title_director {
+        width: 290px;
+        margin-left: 16px;
+    }
+
+    .divparagraph_text_afterdirector {
+        margin-top: 38px;
+        width: 290px;
+        background-size: 30px;
+    }
+
+    .roadmap__title {
+        font-size: 23px;
+        width: 100%;
+    }
+
+    .roadmap__dot {
+        margin-left: -25px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .roadmap__item:nth-child(odd) .roadmap__content {
+        left: calc(50% + 40px);
+        padding: 8px;
+    }
+
+    .roadmap__content p {
+        font-size: 12px;
+    }
+
+    .roadmap__content small {
+        font-size: 14px;
+    }
+
+    .roadmap__item:nth-child(odd) .roadmap__content::before {
+        left: -40px;
+        width: 40px;
+    }
+
+    .roadmap__item:nth-child(even) .roadmap__content {
+        right: calc(50% + 40px);
+        padding: 15px;
+    }
+
+    .roadmap__item:nth-child(even) .roadmap__content::before {
+        right: -40px;
+        width: 40px;
+    }
+
+    .roadmap__item:nth-child(last) .roadmap__content {
+        left: calc(50% + 40px);
+        padding: 12px;
+    }
+
+    .roadmap__content small:last-child {
+        font-size: 12px;
+    }
+
+    .faq-card {
+        width: 100%;
+    }
+
+    .faq-side {
+        width: 100%;
+    }
+
+    .faq-title {
+        font-size: 20px;
+    }
+
+    .faq-desc {
+        font-size: 14px;
+    }
+
+    .faq-popups {
+        width: 100%;
+    }
+
+    .faq-popup {
+        width: 100%;
+    }
+
+    .more-questions-banner {
+        width: 100%;
+    }
+
+    .banner-desc {
+        width: 95%;
+    }
+
+    .banner-btn {
+        width: fit-content;
+        font-size: 12px;
+    }
+
+    .contacts-subhead {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .contacts-left {
+        width: 100%;
+    }
+
+    .map {
+        width: 100%;
+    }
+
+    .map iframe {
+        width: 100%;
+    }
+
+    .map-legend a {
+        display: none;
+    }
+
+    .address {
+        gap: 15px;
+    }
+
+    .map-address {
+        font-size: 14px;
+    }
+
+    .educ-dept-wrap {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .educ-title {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .educ-staff-wrap {
+        width: 100%;
+    }
+
+    .educ-meta-wrap {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 20px;
+        align-items: flex-start;
+    }
+
+    .contacts-right {
+        width: 100%;
+    }
+
+    .contact-right-wrap {
+        width: 100%;
+    }
+
+    .enroll-documents {
+        flex-direction: column;
+    }
+
+    .title_footer {
+        font-size: 20px;
+    }
+
+    .paragraph2_footer {
+        font-size: 14px;
+        width: 90%;
+        text-align: center;
+        margin: 8px auto;
+    }
+
+    .paragraph_footer {
+        width: 90%;
+        font-size: 18px;
+        text-align: center;
+        margin: 40px auto 10px auto;
+    }
+
+    .photo_footer {
+        width: 100%;
+        background-size: 100%;
+        padding: 10px;
+    }
+
+    .enter-email_footer {
+        display: none;
+    }
+
+    .checkin_footer {
+        background: #0136B5;
+        color: #fff;
+        font-size: 14px;
+    }
+
+    .input_container {
+        text-align: center;
+    }
 }
 
 
