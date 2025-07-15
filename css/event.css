@@ -85,7 +85,7 @@ a {
 .img-conference {
     width: 1143px;
     margin: 0 auto;
-    height: 100%;
+    height: auto;
     object-fit: cover;
     filter: brightness(0.5);
 }
@@ -99,13 +99,14 @@ a {
     box-sizing: border-box;
    padding-top: 270px;
    padding-left: 98px;
+    padding-right: 98px;
 }
 
 .title-conference {
     color: #fff;
     font-weight: 700;
     font-size: 32px;
-    width: 704px;
+    width: 100%;
     margin-bottom: 16px;
 }
 .conference-meta{

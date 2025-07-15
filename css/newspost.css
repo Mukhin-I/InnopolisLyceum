@@ -108,7 +108,7 @@
 
 .newspost-main-image img {
     width: 100%;
-    height: 100%;
+    height: auto;
 }
 
 .newspost-text {
@@ -176,7 +176,7 @@
 
 .gallery-item img {
     width: 100%;
-    height: 100%;
+    height: auto;
 
 }
 
