@@ -67,7 +67,19 @@ a {
     overflow: hidden;
     border-radius: 19px;
     margin-bottom: 50px;
-    margin-top: 60px;
+    margin-top: 40px;
+}
+
+.goback-btn {
+    background: #0136B5;
+    width: fit-content;
+    padding: 8px 20px;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.goback-btn:hover {
+    box-shadow: 0 10px 20px 0 rgba(1, 54, 181, 0.25);
 }
 
 .img-conference {
@@ -183,6 +195,10 @@ a {
     height: 29px;
     position: relative;
     margin-bottom: 44px;
+}
+
+.content {
+    padding-bottom: 90px;
 }
 .program-title {
     font-size: 24px;
