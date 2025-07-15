@@ -958,9 +958,10 @@ td span{
      display: flex;
      flex-direction: column;
      justify-content: start;
-     padding: 26px 0px 35px 24px;
+     padding: 26px 0px 35px 35px;
     margin-bottom: 71px;
 }
+
 
 .title_footer{
     font-weight: 700;
@@ -984,11 +985,12 @@ td span{
 
 .checkin_footer{
     background-color: #fff;
-    padding: 8px 20px;
+    padding: 10px 20px;
     font-family: 'Montserrat', sans-serif;
     font-size: 16px;
     font-weight: 400;
     cursor: pointer;
+    margin-top: 10px;
     transition: 0.4s ease;
     border-radius: 5px;
 }

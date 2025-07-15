@@ -30,14 +30,21 @@ body{
 }
 
 .out_of_header{
-    background: url('../img/main_page_background_new.svg') no-repeat center top / cover;
+    background: url('../img/bg_main_123.png') no-repeat center top / cover;
      background-size: 100%;
 }
 
 a {
     text-decoration: none;
 }
+.container_director{
+    display: flex;
+    gap: 200px;
+}
 
+.sticker_dire{
+    transform: rotate(10deg);
+}
 .container{
     max-width: 1143px;
     margin: 0 auto;
@@ -2230,7 +2237,7 @@ color: #FBC600;
      display: flex;
      flex-direction: column;
      justify-content: start;
-     padding: 26px 0px 35px 24px;
+     padding: 26px 0px 35px 35px;
     margin-bottom: 71px;
 }
 
@@ -2256,10 +2263,11 @@ color: #FBC600;
 
 .checkin_footer{
     background-color: #fff;
-    padding: 8px 20px;
+    padding: 10px 40px;
     font-family: 'Montserrat', sans-serif;
     font-size: 16px;
     font-weight: 400;
+    margin-top: 15px;
     cursor: pointer;
     transition: 0.4s ease;
     border-radius: 5px;
