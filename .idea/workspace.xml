@@ -4,10 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="add &quot;back&quot; btn in event.html">
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix photos sizes to make them responsive">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/event.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/event.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/newspost.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/newspost.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/achievements_section.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/achievements_section.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -119,7 +118,7 @@
       <workItem from="1752400118855" duration="929000" />
       <workItem from="1752501376286" duration="6449000" />
       <workItem from="1752569961519" duration="16000" />
-      <workItem from="1752569998784" duration="3042000" />
+      <workItem from="1752569998784" duration="3673000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -329,7 +328,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752572553240</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="fix photos sizes to make them responsive">
+      <option name="closed" value="true" />
+      <created>1752573271241</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1752573271241</updated>
+    </task>
+    <option name="localTasksCounter" value="29" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -347,7 +354,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Refactored mainpage. Video with principal + about..." />
     <MESSAGE value="Completed news post page + fixed top nav bar and submenu" />
     <MESSAGE value="fixed submenu and added Diliya's picture to the mainpage" />
     <MESSAGE value="Changed main.css" />
@@ -372,6 +378,7 @@
     <MESSAGE value="fix button problem in the event block on main page" />
     <MESSAGE value="fix news card size" />
     <MESSAGE value="add &quot;back&quot; btn in event.html" />
-    <option name="LAST_COMMIT_MESSAGE" value="add &quot;back&quot; btn in event.html" />
+    <MESSAGE value="fix photos sizes to make them responsive" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix photos sizes to make them responsive" />
   </component>
 </project>
