@@ -6,6 +6,7 @@
 .news-card {
     background: url('../img/news_card_bgc.svg') no-repeat center top / cover;
     width: 359px;
+    height: 641px;
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
@@ -159,8 +160,16 @@
    font-weight: 700;
    font-size: 18px;
    color: #000;
+    width: 100%;
+    height: 68px;
    margin-bottom: 21px;
      word-break: break-word;
+    /* Свойства для обрезания текста с многоточием */
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 .news-card-content, .news-card-text {
     overflow-wrap: break-word;

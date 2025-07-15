@@ -771,11 +771,19 @@ color: #FBC600;
 
 .event-title {
     width: 300px;
+    height: 58px;
     font-weight: 700;
     font-size: 20px;
     line-height: 144%;
     color: #fff;
     margin-top: 34px;
+
+    /* Свойства для обрезания текста с многоточием */
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .event-desc {
@@ -924,6 +932,7 @@ color: #FBC600;
 .news-card {
     background: url('../img/news_card_bgc.svg') no-repeat center top / cover;
     width: 359px;
+    height: 641px;
     border-radius: 20px;
     overflow: hidden;
     box-shadow: 0px 5px 12px rgba(0,0,0,0.15);
@@ -1075,9 +1084,18 @@ color: #FBC600;
 .news_card_title{
    font-weight: 700;
    font-size: 18px;
+    width: 100%;
+    height: 68px;
    color: #000;
    margin-bottom: 21px;
      word-break: break-word;
+
+    /* Свойства для обрезания текста с многоточием */
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 .news-card-content, .news-card-text {
     overflow-wrap: break-word;
