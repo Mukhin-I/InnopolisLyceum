@@ -780,7 +780,7 @@ color: #FBC600;
 
     /* Свойства для обрезания текста с многоточием */
     display: -webkit-box;
-    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-line-clamp: 2; /* Количество строк (рассчитано исходя из line-height и высоты) */
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -1092,7 +1092,7 @@ color: #FBC600;
 
     /* Свойства для обрезания текста с многоточием */
     display: -webkit-box;
-    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-line-clamp: 3; /* Количество строк (рассчитано исходя из line-height и высоты) */
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
