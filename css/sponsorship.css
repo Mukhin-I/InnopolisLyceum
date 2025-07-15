@@ -304,3 +304,31 @@ background-color: #0136B5;
 .send_form:hover{
     box-shadow: 0px 5px 10px 0px #E91E63;
 }
+
+ #successModal{
+  display: none;
+  position: fixed;
+  border-radius: 20px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border: 1px solid #ccc;
+  padding: 30px 40px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+  .successModalButton{
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-size: 16px;
+    text-align: center;
+    color: white;
+    background-color: #0136B5;
+    padding: 8px 80px;
+    border-radius: 8px;
+    margin-top: 56px;
+    cursor: pointer;
+    transition: 0.4s ease;
+  }

@@ -153,7 +153,7 @@
         <p class="paragraph_chosen_variant">Выбран вариант:</p>
         <p class="goal_number_chosen">Цель:</p>
       </div>
-      <form action="" class="form_for_sponsorship">
+      <form action="" class="form_for_sponsorship" id="form_for_sponsorship">
         <input type="text" placeholder="Ваше имя / Название организации" class="input_form_sponsorship">
         <input type="text" placeholder="Электронная почта" class="input_form_sponsorship">
         <input type="text" placeholder="Телефон" class="input_form_sponsorship">
@@ -211,5 +211,11 @@
     </div>
   </div>
 </section>
+<div id="successModal">
+  Заявка успешно отправлена
+  <br><br>
+  <button class="successModalButton" onclick="document.getElementById('successModal').style.display='none'">Закрыть</button>
+</div>
+
 </body>
 </html>

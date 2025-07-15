@@ -271,14 +271,11 @@ a {
     height: 73px;
     padding: 12px 1075px 12px 20px;
     margin-bottom: 16px;
-    overflow: hidden; /* Clip content если нужно */
+    overflow: hidden; 
     position: relative;
     margin-top: 0;
-    opacity: 1; /* 100% */
-    border-radius: 10px; /* Corner radius (укажите нужное значение) */
-    background-color: #F8FAFC;
+    border-radius: 10px;
     border-left: 5px solid #5CA241;
-
     box-sizing: border-box;
 
 }

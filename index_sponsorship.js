@@ -63,3 +63,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 });
+
+
+  document.querySelector('.send_form').addEventListener('click', function() {
+    document.getElementById('successModal').style.display = 'block';
+  });
+  document.getElementById('form_for_sponsorship').addEventListener('submit', function(event) {
+    event.preventDefault(); 
+  });
