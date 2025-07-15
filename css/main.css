@@ -725,7 +725,7 @@ color: #FBC600;
     margin-top: 75px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
 }
 
 .event-card {
@@ -2562,7 +2562,7 @@ color: #FBC600;
     .event-cards-row {
         flex-direction: column;
         gap: 30px;
-        justify-content: normal;
+        justify-content: center;
     }
 
     .event-title {
