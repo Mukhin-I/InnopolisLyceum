@@ -786,6 +786,14 @@ color: #FBC600;
     color: #fff;
     opacity: 82%;
     margin-top: 20px;
+    height: 93px;
+
+    /* Свойства для обрезания текста с многоточием */
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .event-meta {

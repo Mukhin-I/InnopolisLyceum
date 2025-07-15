@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="mobile responsiveness for main page without top menu">
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix about page bottom photo size">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/main.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/main.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -117,6 +118,7 @@
       <workItem from="1752400118855" duration="929000" />
       <workItem from="1752501376286" duration="6449000" />
       <workItem from="1752569961519" duration="16000" />
+      <workItem from="1752569998784" duration="671000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -286,7 +288,23 @@
       <option name="project" value="LOCAL" />
       <updated>1752507874627</updated>
     </task>
-    <option name="localTasksCounter" value="23" />
+    <task id="LOCAL-00023" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752570043420</created>
+      <option name="number" value="00023" />
+      <option name="presentableId" value="LOCAL-00023" />
+      <option name="project" value="LOCAL" />
+      <updated>1752570043420</updated>
+    </task>
+    <task id="LOCAL-00024" summary="fix about page bottom photo size">
+      <option name="closed" value="true" />
+      <created>1752570208011</created>
+      <option name="number" value="00024" />
+      <option name="presentableId" value="LOCAL-00024" />
+      <option name="project" value="LOCAL" />
+      <updated>1752570208011</updated>
+    </task>
+    <option name="localTasksCounter" value="25" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -324,9 +342,10 @@
     <MESSAGE value="Commit before fetching" />
     <MESSAGE value="Added responsiveness to certain width" />
     <MESSAGE value="fix background color of a teacher card" />
-    <MESSAGE value="commit before fetching" />
     <MESSAGE value="fixed overlaping text in event page" />
     <MESSAGE value="mobile responsiveness for main page without top menu" />
-    <option name="LAST_COMMIT_MESSAGE" value="mobile responsiveness for main page without top menu" />
+    <MESSAGE value="commit before fetching" />
+    <MESSAGE value="fix about page bottom photo size" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix about page bottom photo size" />
   </component>
 </project>
