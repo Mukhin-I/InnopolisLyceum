@@ -563,7 +563,8 @@ td span{
     flex-direction: column;
 }
 .abitur-card-image-wrapper_courses img{
-    height: 100%;
+    width: 365px;
+    height: 450px;
 }
 
 .title_card_abitur_preparation{
