@@ -725,6 +725,7 @@ color: #FBC600;
     margin-top: 75px;
     display: flex;
     align-items: center;
+    gap: 50px;
     justify-content: center;
 }
 
