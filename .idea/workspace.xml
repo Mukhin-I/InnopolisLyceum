@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="add background to achievements cards" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix title widths">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -115,7 +118,7 @@
       <workItem from="1752400118855" duration="929000" />
       <workItem from="1752501376286" duration="6449000" />
       <workItem from="1752569961519" duration="16000" />
-      <workItem from="1752569998784" duration="4533000" />
+      <workItem from="1752569998784" duration="5580000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -341,7 +344,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752573907237</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="fix title widths">
+      <option name="closed" value="true" />
+      <created>1752575096694</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1752575096694</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -359,7 +370,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="fixed submenu and added Diliya's picture to the mainpage" />
     <MESSAGE value="Changed main.css" />
     <MESSAGE value="Moved js to another directories" />
     <MESSAGE value="New images were added" />
@@ -384,6 +394,7 @@
     <MESSAGE value="add &quot;back&quot; btn in event.html" />
     <MESSAGE value="fix photos sizes to make them responsive" />
     <MESSAGE value="add background to achievements cards" />
-    <option name="LAST_COMMIT_MESSAGE" value="add background to achievements cards" />
+    <MESSAGE value="fix title widths" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix title widths" />
   </component>
 </project>
