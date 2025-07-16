@@ -167,6 +167,7 @@
 .course-about-left img {
     width: 555px;
     height: 834px;
+    background-size: contain;
 }
 
 .course-about-right {

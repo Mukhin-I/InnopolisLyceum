@@ -293,17 +293,13 @@ a {
   left: calc(87px);
 }
 .custom-button {
-    width: 255px;
-    height: 59px;
     background-color: #0136B5; /* Fill color */
-    padding: 18px 15px 17px 14px;
+    padding: 18px 15px;
     color: white; /* Text color */
-    border: none; /* Remove default border */
     border-radius: 9px; /* Or set border radius if needed */
     font-size: 16px; /* Adjust font size */
     cursor: pointer;
-    clip: rect(auto, auto, auto, auto); /* Clip content if needed */
-    /* Add other effects if required */
+    font-family: 'Montserrat';
 }
 .button-text {
     width: 226px;
