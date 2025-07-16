@@ -13,7 +13,7 @@
 
 .header {
     position: relative;
-    background: url("img/course-top.svg") center top / cover no-repeat;
+    background: url("../img/course-top.svg") center top / cover no-repeat;
 }
 
 .header::before {
