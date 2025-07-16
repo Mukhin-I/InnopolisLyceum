@@ -317,6 +317,7 @@ background-color: #0136B5;
   padding: 30px 40px;
   box-shadow: 0 10px 20px rgba(0,0,0,0.3);
   z-index: 1000;
+  transition: 0.6s ease;
 }
 
   .successModalButton{

@@ -65,9 +65,22 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 
-  document.querySelector('.send_form').addEventListener('click', function() {
-    document.getElementById('successModal').style.display = 'block';
-  });
-  document.getElementById('form_for_sponsorship').addEventListener('submit', function(event) {
+document.addEventListener("DOMContentLoaded", function () {
+  const form = document.getElementById("form_for_sponsorship");
+  const modal = document.getElementById("successModal");
+  const variantText = document.querySelector(".paragraph_chosen_variant");
+  const goalText = document.querySelector(".goal_number_chosen");
+
+  form.addEventListener("submit", function(event) {
     event.preventDefault(); 
+    // Показываем модальное окно
+    modal.style.display = "block";
+    
+    // Сбрасываем текст выбора
+    variantText.textContent = "Выбран вариант:";
+    goalText.textContent = "Цель:";
+    
+    // По желанию можно сбросить и саму форму
+    form.reset();
   });
+});
