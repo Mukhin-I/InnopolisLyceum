@@ -430,7 +430,7 @@
 .teacher-card-img img {
     width: 100%;
     position: absolute;
-    top: 0;
+    top: -20%;
 }
 
 .teacher-card-content {
