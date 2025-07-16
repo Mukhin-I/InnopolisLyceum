@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix for abiturient photo, now it is squeezed">
-      <change beforePath="$PROJECT_DIR$/css/course_page.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/course_page.css" afterDir="false" />
-    </list>
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix coursepage photo, now it is squeezed" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -118,7 +116,7 @@
       <workItem from="1752501376286" duration="6449000" />
       <workItem from="1752569961519" duration="16000" />
       <workItem from="1752569998784" duration="5580000" />
-      <workItem from="1752661537742" duration="662000" />
+      <workItem from="1752661537742" duration="802000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -368,7 +366,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752661907162</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="fix coursepage photo, now it is squeezed">
+      <option name="closed" value="true" />
+      <created>1752662258885</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1752662258885</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -386,7 +392,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Moved js to another directories" />
     <MESSAGE value="New images were added" />
     <MESSAGE value="Changed roadmap + fixed header + changed color of tags in news section" />
     <MESSAGE value="Save progress before changing branches" />
@@ -411,6 +416,7 @@
     <MESSAGE value="fix title widths" />
     <MESSAGE value="commit before fetching" />
     <MESSAGE value="fix for abiturient photo, now it is squeezed" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix for abiturient photo, now it is squeezed" />
+    <MESSAGE value="fix coursepage photo, now it is squeezed" />
+    <option name="LAST_COMMIT_MESSAGE" value="fix coursepage photo, now it is squeezed" />
   </component>
 </project>
