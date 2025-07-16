@@ -165,15 +165,17 @@
 }
 
 .course-about-left img {
-    height: 100%;
+    width: 555px;
+    height: 834px;
 }
 
 .course-about-right {
     width: 555px;
-    height: 843px;
     box-shadow: 0 10px 20px 0 rgba(233, 30, 99, 0.1);
     background: #fff;
-    padding: 40px 99px 0 44px;
+    padding: 40px 99px 44px 44px;
+    border-radius: 10px;;
+    height: fit-content;
 }
 
 .about-course-title {
@@ -235,6 +237,7 @@
     display: flex;
     align-items: center;
     gap: 33px;
+    height: fit-content;
 }
 
 .course-program-wrap {
