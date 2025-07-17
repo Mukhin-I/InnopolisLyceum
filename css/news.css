@@ -154,6 +154,14 @@
    font-size: 18px;
    color: #000;
    opacity: 56%;
+    height: 90px;
+
+    /* Свойства для обрезания текста с многоточием */
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .news_card_title{
