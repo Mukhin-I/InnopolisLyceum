@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="changed background positioning and processing in course_page + size" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="commit before fetching">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/news.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/news.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/news.html" beforeDir="false" afterPath="$PROJECT_DIR$/news.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -120,6 +124,7 @@
       <workItem from="1752673474441" duration="1007000" />
       <workItem from="1752741868838" duration="363000" />
       <workItem from="1752742967391" duration="1667000" />
+      <workItem from="1752754805642" duration="657000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -449,7 +454,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752744598025</updated>
     </task>
-    <option name="localTasksCounter" value="43" />
+    <task id="LOCAL-00043" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752754851619</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1752754851619</updated>
+    </task>
+    <option name="localTasksCounter" value="44" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -487,11 +500,11 @@
     <MESSAGE value="fix title widths" />
     <MESSAGE value="fix for abiturient photo, now it is squeezed" />
     <MESSAGE value="fix coursepage photo, now it is squeezed" />
-    <MESSAGE value="commit before fetching" />
     <MESSAGE value="fix news desc length" />
     <MESSAGE value="commit before fetch" />
     <MESSAGE value="changed background positioning and processing in course_page" />
     <MESSAGE value="changed background positioning and processing in course_page + size" />
-    <option name="LAST_COMMIT_MESSAGE" value="changed background positioning and processing in course_page + size" />
+    <MESSAGE value="commit before fetching" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit before fetching" />
   </component>
 </project>
