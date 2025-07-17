@@ -73,14 +73,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   form.addEventListener("submit", function(event) {
     event.preventDefault(); 
-    // Показываем модальное окно
     modal.style.display = "block";
-    
-    // Сбрасываем текст выбора
-    variantText.textContent = "Выбран вариант:";
+        variantText.textContent = "Выбран вариант:";
     goalText.textContent = "Цель:";
-    
-    // По желанию можно сбросить и саму форму
     form.reset();
   });
 });
