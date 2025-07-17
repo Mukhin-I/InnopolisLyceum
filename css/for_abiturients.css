@@ -252,7 +252,30 @@ a {
 }
 
 .header_abitur{
-    background: url('../img/news_page_new.svg') no-repeat center top / cover;
+    /*background: url('../img/news_page_new.svg') no-repeat center top / cover;*/
+}
+
+.header_abitur::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.39);
+}
+
+.abitur-top-img-wrap {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.abitur-top-img-wrap img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
 }
 
 .abitur_text{
@@ -475,6 +498,7 @@ a {
 
 .for_abiturients{
     background: url('../img/background_for_abiturients.svg') no-repeat center top/cover;
+    background-size: 100%;
 }
 
 table{

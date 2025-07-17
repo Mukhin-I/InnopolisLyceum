@@ -20,9 +20,36 @@
 }
 
 
-.header_sponsorship{
-    background: url('../img/sponsorship_header_bg.svg') no-repeat center top / cover;
+.header_sponsorship {
+    /*background: url('../img/sponsorship_header_bg.svg') no-repeat center top / cover;*/
+
 }
+
+.header_sponsorship::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.39);
+}
+
+.sponsor_top_img_wrap {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.sponsor_top_img_wrap img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
 .sponsorship{
      background: url('../img/sponsor_bg_new.svg') no-repeat center top / cover;
 }

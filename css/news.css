@@ -154,6 +154,14 @@
    font-size: 18px;
    color: #000;
    opacity: 56%;
+    height: 90px;
+
+    /* Свойства для обрезания текста с многоточием */
+    display: -webkit-box;
+    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .news_card_title{
@@ -182,7 +190,30 @@
 }
 
 .header_news{
-    background: url('../img/news_page_new.svg') no-repeat center top / cover;
+    /*background: url('../img/news_page_new.svg') no-repeat center top / cover;*/
+}
+
+.header_news::before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.39);
+}
+
+.news-top-img-wrap {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.news-top-img-wrap img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
 }
 
 .news_newpage{

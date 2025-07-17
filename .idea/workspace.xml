@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix for abiturient photo, now it is squeezed">
-      <change beforePath="$PROJECT_DIR$/css/course_page.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/course_page.css" afterDir="false" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="commit before fetching">
+      <change beforePath="$PROJECT_DIR$/css/sponsorship.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/sponsorship.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponsorship.html" beforeDir="false" afterPath="$PROJECT_DIR$/sponsorship.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -118,7 +119,12 @@
       <workItem from="1752501376286" duration="6449000" />
       <workItem from="1752569961519" duration="16000" />
       <workItem from="1752569998784" duration="5580000" />
-      <workItem from="1752661537742" duration="662000" />
+      <workItem from="1752661537742" duration="802000" />
+      <workItem from="1752673474441" duration="1007000" />
+      <workItem from="1752741868838" duration="363000" />
+      <workItem from="1752742967391" duration="1667000" />
+      <workItem from="1752754805642" duration="1247000" />
+      <workItem from="1752765337793" duration="302000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -368,7 +374,119 @@
       <option name="project" value="LOCAL" />
       <updated>1752661907162</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="fix coursepage photo, now it is squeezed">
+      <option name="closed" value="true" />
+      <created>1752662258885</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1752662258885</updated>
+    </task>
+    <task id="LOCAL-00034" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752673490603</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1752673490603</updated>
+    </task>
+    <task id="LOCAL-00035" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752673854464</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1752673854464</updated>
+    </task>
+    <task id="LOCAL-00036" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752741873194</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1752741873194</updated>
+    </task>
+    <task id="LOCAL-00037" summary="fix news desc length">
+      <option name="closed" value="true" />
+      <created>1752742175424</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1752742175424</updated>
+    </task>
+    <task id="LOCAL-00038" summary="commit before fetch">
+      <option name="closed" value="true" />
+      <created>1752743012006</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1752743012006</updated>
+    </task>
+    <task id="LOCAL-00039" summary="changed background positioning and processing in course_page">
+      <option name="closed" value="true" />
+      <created>1752744262399</created>
+      <option name="number" value="00039" />
+      <option name="presentableId" value="LOCAL-00039" />
+      <option name="project" value="LOCAL" />
+      <updated>1752744262399</updated>
+    </task>
+    <task id="LOCAL-00040" summary="changed background positioning and processing in course_page + size">
+      <option name="closed" value="true" />
+      <created>1752744504783</created>
+      <option name="number" value="00040" />
+      <option name="presentableId" value="LOCAL-00040" />
+      <option name="project" value="LOCAL" />
+      <updated>1752744504783</updated>
+    </task>
+    <task id="LOCAL-00041" summary="changed background positioning and processing in course_page + size">
+      <option name="closed" value="true" />
+      <created>1752744533509</created>
+      <option name="number" value="00041" />
+      <option name="presentableId" value="LOCAL-00041" />
+      <option name="project" value="LOCAL" />
+      <updated>1752744533509</updated>
+    </task>
+    <task id="LOCAL-00042" summary="changed background positioning and processing in course_page + size">
+      <option name="closed" value="true" />
+      <created>1752744598025</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1752744598025</updated>
+    </task>
+    <task id="LOCAL-00043" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752754851619</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1752754851619</updated>
+    </task>
+    <task id="LOCAL-00044" summary="brought ptop image from css to html">
+      <option name="closed" value="true" />
+      <created>1752755518790</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1752755518790</updated>
+    </task>
+    <task id="LOCAL-00045" summary="brought top image from css to html in abiturients and news pages">
+      <option name="closed" value="true" />
+      <created>1752756023330</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1752756023330</updated>
+    </task>
+    <task id="LOCAL-00046" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752765364021</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1752765364021</updated>
+    </task>
+    <option name="localTasksCounter" value="47" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -386,13 +504,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Moved js to another directories" />
-    <MESSAGE value="New images were added" />
-    <MESSAGE value="Changed roadmap + fixed header + changed color of tags in news section" />
-    <MESSAGE value="Save progress before changing branches" />
-    <MESSAGE value="Fix event image width" />
-    <MESSAGE value="Crop staff images" />
-    <MESSAGE value="Add footer to each page except educ programs" />
     <MESSAGE value="fix news post tags and added some bg to footer" />
     <MESSAGE value="fix news post photo animations" />
     <MESSAGE value="Save progress before fetching" />
@@ -409,8 +520,15 @@
     <MESSAGE value="fix photos sizes to make them responsive" />
     <MESSAGE value="add background to achievements cards" />
     <MESSAGE value="fix title widths" />
-    <MESSAGE value="commit before fetching" />
     <MESSAGE value="fix for abiturient photo, now it is squeezed" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix for abiturient photo, now it is squeezed" />
+    <MESSAGE value="fix coursepage photo, now it is squeezed" />
+    <MESSAGE value="fix news desc length" />
+    <MESSAGE value="commit before fetch" />
+    <MESSAGE value="changed background positioning and processing in course_page" />
+    <MESSAGE value="changed background positioning and processing in course_page + size" />
+    <MESSAGE value="brought ptop image from css to html" />
+    <MESSAGE value="brought top image from css to html in abiturients and news pages" />
+    <MESSAGE value="commit before fetching" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit before fetching" />
   </component>
 </project>
