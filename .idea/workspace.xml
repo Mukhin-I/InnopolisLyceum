@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="brought top image from css to html in abiturients and news pages" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="commit before fetching">
+      <change beforePath="$PROJECT_DIR$/css/sponsorship.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/sponsorship.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sponsorship.html" beforeDir="false" afterPath="$PROJECT_DIR$/sponsorship.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -121,6 +124,7 @@
       <workItem from="1752741868838" duration="363000" />
       <workItem from="1752742967391" duration="1667000" />
       <workItem from="1752754805642" duration="1247000" />
+      <workItem from="1752765337793" duration="302000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -474,7 +478,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752756023330</updated>
     </task>
-    <option name="localTasksCounter" value="46" />
+    <task id="LOCAL-00046" summary="commit before fetching">
+      <option name="closed" value="true" />
+      <created>1752765364021</created>
+      <option name="number" value="00046" />
+      <option name="presentableId" value="LOCAL-00046" />
+      <option name="project" value="LOCAL" />
+      <updated>1752765364021</updated>
+    </task>
+    <option name="localTasksCounter" value="47" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -514,9 +526,9 @@
     <MESSAGE value="commit before fetch" />
     <MESSAGE value="changed background positioning and processing in course_page" />
     <MESSAGE value="changed background positioning and processing in course_page + size" />
-    <MESSAGE value="commit before fetching" />
     <MESSAGE value="brought ptop image from css to html" />
     <MESSAGE value="brought top image from css to html in abiturients and news pages" />
-    <option name="LAST_COMMIT_MESSAGE" value="brought top image from css to html in abiturients and news pages" />
+    <MESSAGE value="commit before fetching" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit before fetching" />
   </component>
 </project>
