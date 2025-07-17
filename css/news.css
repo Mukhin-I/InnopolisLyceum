@@ -155,10 +155,8 @@
    color: #000;
    opacity: 56%;
     height: 90px;
-
-    /* Свойства для обрезания текста с многоточием */
     display: -webkit-box;
-    -webkit-line-clamp: 4; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-line-clamp: 4; 
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -172,9 +170,8 @@
     height: 68px;
    margin-bottom: 21px;
      word-break: break-word;
-    /* Свойства для обрезания текста с многоточием */
     display: -webkit-box;
-    -webkit-line-clamp: 3; /* Количество строк (рассчитано исходя из line-height и высоты) */
+    -webkit-line-clamp: 3; 
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;

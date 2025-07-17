@@ -337,6 +337,7 @@ a {
     overflow: hidden;
     box-shadow: 0px 10px 20px rgba(0,0,0,0.1);
     position: relative;
+    height: 100%;
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
@@ -353,6 +354,7 @@ a {
     flex-wrap: wrap;
     align-items: center;
     gap: 33px;
+    justify-content: start;
     margin-bottom: 96px;
 }
 
@@ -381,6 +383,10 @@ a {
     font-weight: 400;
     font-size: 13px;
     color: rgba(0,0,0,0.75)
+}
+
+.list_card_abitur{
+    min-height: 250px;
 }
 
 .item_card_abitur::marker {
@@ -480,6 +486,7 @@ a {
 }
 .abitur-card{
     transition: 0.6s ease;
+    max-height: 690px;
 }
 
 .abitur-card:hover{
