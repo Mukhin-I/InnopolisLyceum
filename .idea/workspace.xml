@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="commit before fetching">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/news.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/news.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/news.html" beforeDir="false" afterPath="$PROJECT_DIR$/news.html" afterDir="false" />
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="brought ptop image from css to html">
+      <change beforePath="$PROJECT_DIR$/css/for_abiturients.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/for_abiturients.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -124,7 +122,7 @@
       <workItem from="1752673474441" duration="1007000" />
       <workItem from="1752741868838" duration="363000" />
       <workItem from="1752742967391" duration="1667000" />
-      <workItem from="1752754805642" duration="657000" />
+      <workItem from="1752754805642" duration="983000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -462,7 +460,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752754851619</updated>
     </task>
-    <option name="localTasksCounter" value="44" />
+    <task id="LOCAL-00044" summary="brought ptop image from css to html">
+      <option name="closed" value="true" />
+      <created>1752755518790</created>
+      <option name="number" value="00044" />
+      <option name="presentableId" value="LOCAL-00044" />
+      <option name="project" value="LOCAL" />
+      <updated>1752755518790</updated>
+    </task>
+    <option name="localTasksCounter" value="45" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -480,7 +486,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Crop staff images" />
     <MESSAGE value="Add footer to each page except educ programs" />
     <MESSAGE value="fix news post tags and added some bg to footer" />
     <MESSAGE value="fix news post photo animations" />
@@ -505,6 +510,7 @@
     <MESSAGE value="changed background positioning and processing in course_page" />
     <MESSAGE value="changed background positioning and processing in course_page + size" />
     <MESSAGE value="commit before fetching" />
-    <option name="LAST_COMMIT_MESSAGE" value="commit before fetching" />
+    <MESSAGE value="brought ptop image from css to html" />
+    <option name="LAST_COMMIT_MESSAGE" value="brought ptop image from css to html" />
   </component>
 </project>
