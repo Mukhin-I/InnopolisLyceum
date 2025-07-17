@@ -4,8 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fix news desc length">
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="commit before fetch">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/course_page.html" beforeDir="false" afterPath="$PROJECT_DIR$/course_page.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/css/course_page.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/course_page.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -121,6 +123,7 @@
       <workItem from="1752661537742" duration="802000" />
       <workItem from="1752673474441" duration="1007000" />
       <workItem from="1752741868838" duration="363000" />
+      <workItem from="1752742967391" duration="1010000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -410,7 +413,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752742175424</updated>
     </task>
-    <option name="localTasksCounter" value="38" />
+    <task id="LOCAL-00038" summary="commit before fetch">
+      <option name="closed" value="true" />
+      <created>1752743012006</created>
+      <option name="number" value="00038" />
+      <option name="presentableId" value="LOCAL-00038" />
+      <option name="project" value="LOCAL" />
+      <updated>1752743012006</updated>
+    </task>
+    <option name="localTasksCounter" value="39" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -428,7 +439,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Changed roadmap + fixed header + changed color of tags in news section" />
     <MESSAGE value="Save progress before changing branches" />
     <MESSAGE value="Fix event image width" />
     <MESSAGE value="Crop staff images" />
@@ -453,6 +463,7 @@
     <MESSAGE value="fix coursepage photo, now it is squeezed" />
     <MESSAGE value="commit before fetching" />
     <MESSAGE value="fix news desc length" />
-    <option name="LAST_COMMIT_MESSAGE" value="fix news desc length" />
+    <MESSAGE value="commit before fetch" />
+    <option name="LAST_COMMIT_MESSAGE" value="commit before fetch" />
   </component>
 </project>
