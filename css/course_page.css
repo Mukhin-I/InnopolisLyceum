@@ -200,8 +200,8 @@
     box-shadow: 0 10px 20px 0 rgba(233, 30, 99, 0.1);
     background: #fff;
     padding: 40px 99px 44px 44px;
-    border-radius: 10px;;
-    height: fit-content;
+    border-radius: 10px;
+    height: -webkit-fill-available;
 }
 
 .about-course-title {
