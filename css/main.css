@@ -2784,6 +2784,10 @@ color: #FBC600;
     .event-card-content {
         padding-left: 40px;
     }
+
+    .director_image_wrapper {
+        display: none;
+    }
 }
 
 /* Extra small: 0px (320px) - 575px */
@@ -2864,6 +2868,8 @@ color: #FBC600;
 
     .stats-section {
         flex-direction: column;
+        justify-content: center;
+
     }
 
     .stat-middle-row {
@@ -2871,7 +2877,9 @@ color: #FBC600;
     }
 
     .lyceum-stat-block {
-        width: 232px;
+        /*width: 232px;*/
+        width: 100%;
+
     }
 
     .lyceum-stat-block p {
@@ -2879,9 +2887,14 @@ color: #FBC600;
         text-align: center;
     }
 
+    .middle-left {
+        width: 100%;
+    }
+
     .shadow-red {
         flex-direction: column;
         padding: 20px;
+        width: 100%;
     }
 
     .shadow-blue {
@@ -2900,6 +2913,10 @@ color: #FBC600;
     .event-card-content {
         padding: 20px;
         height: fit-content;
+    }
+
+    .logo_numbers img {
+        width: 260px;
     }
 
     .event-title {
@@ -3137,6 +3154,7 @@ color: #FBC600;
         font-size: 18px;
         text-align: center;
         margin: 40px auto 10px auto;
+        margin-top: 70px;
     }
 
     .photo_footer {
@@ -3157,6 +3175,16 @@ color: #FBC600;
 
     .input_container {
         text-align: center;
+    }
+
+    .director_image_wrapper {
+        display: none;
+    }
+
+    .abt-video-wrap {
+        width: 290px;
+        display: flex;
+        justify-content: center;
     }
 }
 
