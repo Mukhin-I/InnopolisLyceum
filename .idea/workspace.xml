@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="commit before fetching">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/css/course_page.css" beforeDir="false" afterPath="$PROJECT_DIR$/css/course_page.css" afterDir="false" />
-    </list>
+    <list default="true" id="d6df43b2-babb-4db2-ba06-f9dee5870d4f" name="Changes" comment="fixed course info height" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -125,7 +122,7 @@
       <workItem from="1752742967391" duration="1667000" />
       <workItem from="1752754805642" duration="1247000" />
       <workItem from="1752765337793" duration="467000" />
-      <workItem from="1752832563796" duration="611000" />
+      <workItem from="1752832563796" duration="817000" />
     </task>
     <task id="LOCAL-00002" summary="about lyceum + events + faq + contacts on the mainpage. Fully completed.">
       <option name="closed" value="true" />
@@ -503,7 +500,15 @@
       <option name="project" value="LOCAL" />
       <updated>1752832591137</updated>
     </task>
-    <option name="localTasksCounter" value="49" />
+    <task id="LOCAL-00049" summary="fixed course info height">
+      <option name="closed" value="true" />
+      <created>1752833199405</created>
+      <option name="number" value="00049" />
+      <option name="presentableId" value="LOCAL-00049" />
+      <option name="project" value="LOCAL" />
+      <updated>1752833199405</updated>
+    </task>
+    <option name="localTasksCounter" value="50" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -521,7 +526,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="fix news post photo animations" />
     <MESSAGE value="Save progress before fetching" />
     <MESSAGE value="Fixes of achievements page" />
     <MESSAGE value="Commit before fetching" />
@@ -546,6 +550,7 @@
     <MESSAGE value="brought top image from css to html in abiturients and news pages" />
     <MESSAGE value="fix sponsorship img positioning, from css to html" />
     <MESSAGE value="commit before fetching" />
-    <option name="LAST_COMMIT_MESSAGE" value="commit before fetching" />
+    <MESSAGE value="fixed course info height" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixed course info height" />
   </component>
 </project>
